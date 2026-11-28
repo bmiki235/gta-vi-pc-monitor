@@ -1,14 +1,15 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-28T20:53:51Z",
-  "analyzed_at": "2026-11-28T20:53:51Z",
+  "checked_at": "2026-11-28T21:54:43Z",
+  "analyzed_at": "2026-11-28T21:54:43Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
-  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény, csak kisebb ranglista-pontosítások. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
+  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény, csak a KLBF Lab v26.11.6 kiadás. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
   "changes_since_last_run": [
     "Nincs új, riasztásra alkalmas fejlemény; az előző következtetések érvényesek.",
-    "doesleonidaboot (2026-11-28 20:51 UTC) és gta6index (nov. 28. 00:45 UTC), UFD Media (nov. 27.) a korábbi állapotot mutatja; ranglista változatlan (VIctory-NVIDIA 84%, AnyXboxX 83%), egyik projekt sem végig játszható.",
+    "doesleonidaboot (2026-11-28 21:51 UTC): KLBF Lab stabil kiadás v26.11.6 (nov. 28.) és változatlan ranglista (VIctory-NVIDIA 84%, AnyXboxX 83%); egyik projekt sem végig játszható. A kiadás önbejelentett, nem reprodukált.",
+    "gta6index (nov. 28. 00:45 UTC) és UFD Media (nov. 27.) változatlan: nincs játszható projekt, nincs előrejelzés.",
     "Hivatalos PC-bejelentést egyik forrás sem említ; a Rockstar Newswire tartalma nem volt olvasható, a Take-Two oldalakat nem ellenőriztem."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
@@ -367,7 +368,6 @@
     "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: csak a doesleonidaboot, gta6index és UFD Media WebFetch-kivonata lett újraolvasva; a többi adat az előző elemzésből származik.",
     "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Rockstar Newswire WebFetch-kivonatát olvastam; a Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás adata az előző elemzésből származik.",
     "GitHub, Reddit, YouTube és Take-Two források közvetlenül nem lettek ellenőrizve; a hivatalos státusz nem megerősített.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
@@ -879,9 +879,9 @@
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-28T20:53:51Z",
+        "checked_at": "2026-11-28T21:54:43Z",
         "source_date": "2026-11-28",
-        "detail": "Oldal-időbélyeg 2026-11-28 18:51 UTC; nincs játszható projekt; ranglista változatlan; időtartamot az oldal nem közöl."
+        "detail": "Oldal-időbélyeg 2026-11-28 21:51 UTC; nincs játszható projekt; ranglista változatlan; KLBF Lab v26.11.6 kiadás; időtartamot az oldal nem közöl."
       },
       {
         "url": "https://gta6recomp.com/",
@@ -900,21 +900,21 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-28T20:53:51Z",
+        "checked_at": "2026-11-28T21:54:43Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-28T20:53:51Z",
+        "checked_at": "2026-11-28T21:54:43Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26)."
       },
       {
         "url": "https://www.rockstargames.com/newswire",
         "status": "no_data",
-        "checked_at": "2026-11-28T20:53:51Z",
+        "checked_at": "2026-11-28T21:54:43Z",
         "source_date": null,
         "detail": "A Newswire oldalon nem volt olvasható tartalom; a hivatalos státuszt nem sikerült közvetlenül ellenőrizni."
       },
