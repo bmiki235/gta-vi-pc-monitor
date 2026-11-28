@@ -1,16 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-28T22:53:50Z",
-  "analyzed_at": "2026-11-28T22:53:50Z",
+  "checked_at": "2026-11-28T23:58:00Z",
+  "analyzed_at": "2026-11-28T23:58:00Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
-  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény, csak a KLBF Lab v26.11.6 kiadás. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
+  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Új fejlemény nem történt; az egyetlen 30 perces mérést (Vice-Tay, ~21 FPS) a fejlesztő szüneteltette november 30-ig. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
   "changes_since_last_run": [
-    "Nincs új, riasztásra alkalmas fejlemény; az előző következtetések érvényesek.",
-    "doesleonidaboot (2026-11-28 22:51 UTC): változatlan ranglista (VIctory-NVIDIA 84%, AnyXboxX 83%, victory-fork 82%, Vice-Tay 82%, KLBF Lab 82%); a KLBF Lab v26.11.6 kiadás korábban már szerepelt. Nincs játszható build; az adatok önbejelentettek.",
-    "gta6index (nov. 28. 00:45 UTC) és UFD Media (legutóbbi módosítás nov. 27–28.) változatlan: nincs játszható projekt, nincs előrejelzés.",
-    "Hivatalos PC-bejelentést egyik forrás sem említ; a Rockstar Newswire tartalma nem volt olvasható."
+    "Nincs érdemi új fejlemény az előző elemzés óta (kb. 1 óra); a trackerek állapota lényegében változatlan."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -368,7 +365,7 @@
     "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: a doesleonidaboot, gta6index és UFD Media WebFetch-kivonatát olvastam; a Rockstar Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás adata az előző elemzésből származik.",
+    "Könnyített futás: a vuyp tracker, a doesleonidaboot és az UFD Media WebFetch-kivonatát olvastam; a Rockstar Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás adata az előző elemzésből származik.",
     "GitHub, Reddit, YouTube és Take-Two források közvetlenül nem lettek ellenőrizve; a hivatalos státusz nem megerősített.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
     "A jsonschema validátor nem volt elérhető; csak a JSON-szintaxis, a kötelező mezők és a tiltott extra mezők ellenőrzése történt.",
