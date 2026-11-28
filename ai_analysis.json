@@ -1,16 +1,16 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-28T15:54:25Z",
-  "analyzed_at": "2026-11-28T15:54:25Z",
+  "checked_at": "2026-11-28T16:54:33Z",
+  "analyzed_at": "2026-11-28T16:54:33Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény, csak kisebb ranglista-pontosítások. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
   "changes_since_last_run": [
     "Nincs új érdemi fejlemény; az előző következtetések érvényesek.",
-    "doesleonidaboot (2026-11-28 15:51 UTC): a ranglista számai változatlanok (VIctory-NVIDIA 26-30 FPS DLSS-sel, AnyXboxX 20-29, Vice-Tay 19-23, victory-fork 8-17, KLBF Lab 16-18,5, ScarlettPort 12-22 FPS); Leonida letiltva.",
-    "A gta6index (utolsó frissítés 2026-11-28 00:45 UTC) és az UFD Media (utolsó naplózott változás nov. 27.) oldala változatlan; előrejelzést egyik sem közöl, egyik projekt sem játszható.",
-    "Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire kivonata ismét üres volt, ezért a hivatalos státusz közvetlenül nem ellenőrzött."
+    "doesleonidaboot (2026-11-28 16:51 UTC): a ranglista számai változatlanok (VIctory-NVIDIA 26-30 FPS DLSS-sel, AnyXboxX 20-29, victory-fork 8-17, Vice-Tay 19-23, KLBF Lab 16-18,5; ScarlettPort 12-22 FPS); egyik projekt sem játszható.",
+    "gta6index (2026-11-28 00:45 UTC) és UFD Media (utolsó naplózott változás nov. 27.) változatlan; előrejelzést egyik sem közöl. A ScarlettPort tárolója most a 0.5.7-es verziót említi (önbejelentett, 3060-on kb. 12-14 FPS), ez nem áttörés.",
+    "A portwatch-vi.xyz kivonata üres volt (a ranglista nem töltődött be); a Rockstar Newswire kivonata ismét üres, a hivatalos státusz közvetlenül nem ellenőrzött."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -368,7 +368,7 @@
     "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: a doesleonidaboot, a gta6index, az UFD Media és a Rockstar Newswire WebFetch-kivonatát olvastam; a Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás (vuyp, portwatch, gta6recomp, sixonpc, GitHub, Reddit, YouTube, Take-Two) adata az előző elemzésből származik.",
+    "Könnyített futás: a doesleonidaboot, gta6index, UFD Media, portwatch-vi, ScarlettPort-tároló és Rockstar Newswire WebFetch-kivonatát olvastam; a portwatch és a Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás adata az előző elemzésből származik.",
     "GitHub, Reddit, YouTube és Take-Two források közvetlenül nem lettek ellenőrizve; a hivatalos státusz nem megerősített.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
     "A jsonschema validátor nem volt elérhető; csak a JSON-szintaxis, a kötelező mezők és a tiltott extra mezők ellenőrzése történt.",
@@ -871,15 +871,15 @@
       },
       {
         "url": "https://portwatch-vi.xyz/",
-        "status": "partial",
-        "checked_at": "2026-11-28T11:54:26Z",
+        "status": "no_data",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": null,
-        "detail": "Az oldal 0% előrehaladást és betöltés alatti ranglistát mutat; nem használható adatforrásként. Megjegyzés: a két kivonat hozzárendelése a vuyp/portwatch oldalakhoz bizonytalan lehet."
+        "detail": "A kivonat üres volt (a ranglista nem töltődött be); adat nem nyerhető ki."
       },
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-28T14:54:17Z",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 14:51 UTC; nincs játszható projekt; ranglista számai változatlanok; időtartamot az oldal nem közöl."
       },
@@ -900,30 +900,30 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-28T14:54:17Z",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-28T14:54:17Z",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26)."
       },
       {
         "url": "https://www.rockstargames.com/newswire",
         "status": "no_data",
-        "checked_at": "2026-11-28T14:54:17Z",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": null,
         "detail": "A Newswire oldalon nem volt olvasható tartalom; a hivatalos státuszt nem sikerült közvetlenül ellenőrizni."
       },
       {
         "url": "https://github.com/ZigZagBoi1/ScarlettPort",
         "status": "ok",
-        "checked_at": "2026-11-27T13:00:44Z",
+        "checked_at": "2026-11-28T16:54:33Z",
         "source_date": null,
-        "detail": "README: 90%, 0.5.3 említve, cél 30 FPS, hosszú futás nincs rögzítve, játszhatóság 'nem igazolt'; a kivonat commitdátumot nem mutat; letiltási értesítés nem látszik."
+        "detail": "README: 90%, 0.5.7 említve, cél 30 FPS, 3060-on kb. 12-14 FPS önbejelentve, hosszú futás nincs rögzítve; letiltási értesítés nincs."
       },
       {
         "url": "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/",
