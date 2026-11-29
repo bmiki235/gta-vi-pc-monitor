@@ -11,6 +11,8 @@
 #news .newsitem p{font-size:16px}
 #raceView .status .bigstatus{font-size:39px}
 #raceFps{font-size:64px;margin:10px 0 6px}
+#raceAssessment a{color:inherit}
+#raceFpsContext{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .hero .readiness{--readiness-track:#4b3266;--readiness-fill:linear-gradient(90deg,#aa7cff,#ec74d4 58%,#ff9ec5);display:grid;align-content:start;gap:7px;border-color:#583d78;border-top:3px solid #ee8add;background:radial-gradient(ellipse at 92% 4%,#6b387d 0,transparent 61%),linear-gradient(138deg,#322052,#1a142d 82%)}
 .readiness .label{color:#f5ceff;letter-spacing:1.8px}
 .readiness-value{color:#ffa2d7;font-family:Impact,'Arial Black',Arial,sans-serif;font-size:93px;font-weight:900;line-height:1;letter-spacing:-2px;filter:drop-shadow(3px 4px 0 #211137) drop-shadow(0 0 10px #e173d950);font-variant-numeric:tabular-nums}
@@ -178,7 +180,7 @@
     <div class="label">Az éllovas közölt sebessége</div>
     <div class="count" id="raceFps">—</div>
     <div class="date" id="raceAssessment">—</div>
-    <div class="sub">PortWatch-adat. Az eredmény a buildtől, a hardvertől és a tesztjelenettől függ.</div>
+    <div class="sub" id="raceFpsContext">Várakozás a ranglistára.</div>
   </div>
   <div class="panel status">
     <div class="label">Elért mérföldkő</div>
@@ -370,11 +372,7 @@ function render() {
   meter.value = leader?.score ?? 0;
   $('readinessValue').textContent = leader ? percent(leader.score) : '—';
   $('readinessProject').textContent = leader?.name ?? (data ? 'Nincs éllovas' : 'Várakozás a ranglistára');
-  const fps = $('raceFps');
-  fps.replaceChildren(leader?.fps == null ? '—' : SCORE_FORMAT.format(leader.fps));
-  if (leader?.fps != null) fps.append(el('small', '', 'FPS'));
-  $('raceAssessment').textContent = validDate(leader?.assessedAt)
-    ? 'Értékelve: ' + fmt(leader.assessedAt, { month: 'short', day: 'numeric' }) : '—';
+  renderLeaderFps(leader);
   $('total').textContent = data ? projects.length : '—';
   $('watchlist').textContent = data?.watchlist ?? '—';
   $('ingame').textContent = data ? projects.filter(project => project.stage >= 5).length : '—';
@@ -750,6 +748,45 @@ function metricLabel(metric) {
   return low !== null ? displayNum(low) + '+' : '—';
 }
 
+function renderLeaderFps(leader) {
+  const fps = $('raceFps'), assessment = $('raceAssessment'), context = $('raceFpsContext');
+  const reports = new Set([ai, window.gtaMonitorBundledAnalysis]);
+  const repository = leader?.url?.toLowerCase();
+  const candidates = [];
+  if (repository) {
+    for (const report of reports) {
+      for (const metric of list(report?.dashboard_data?.project_metrics)) {
+        if (!metric || metric.measurement_context !== 'gameplay'
+          || metric.evidence_level !== 'dokumentált fejlesztői'
+          || !recentEvidence(evidenceDate(metric)) || metricLabel(metric) === '—') continue;
+        const source = list(metric.source_urls).map(https).find(url =>
+          url.toLowerCase() === repository || url.toLowerCase().startsWith(repository + '/'));
+        if (source) candidates.push({ metric, source });
+      }
+    }
+  }
+  const newest = candidates.sort((a, b) => Date.parse(evidenceDate(b.metric)) - Date.parse(evidenceDate(a.metric)))[0];
+  if (newest) {
+    const { metric, source } = newest;
+    fps.replaceChildren(metricLabel(metric), el('small', '', 'FPS'));
+    assessment.replaceChildren(link(source, 'Fejlesztői közlés'), ' · ' + evidenceLabel(evidenceDate(metric)));
+    context.textContent = str(metric.test_conditions);
+    context.title = context.textContent;
+    return;
+  }
+  const fallback = leader?.fps;
+  const fresh = fallback != null && recentEvidence(leader.assessedAt);
+  fps.replaceChildren(fresh ? SCORE_FORMAT.format(fallback) : '—');
+  if (fresh) fps.append(el('small', '', 'FPS'));
+  assessment.textContent = fresh ? 'PortWatch · ' + evidenceLabel(leader.assessedAt)
+    : leader ? 'Nincs friss, dátumozott FPS-adat' : '—';
+  context.textContent = fresh ? 'A PortWatch közölt értéke.'
+    : fallback != null && validDate(leader.assessedAt)
+      ? 'Korábbi PortWatch-adat: ' + SCORE_FORMAT.format(fallback) + ' FPS · ' + evidenceLabel(leader.assessedAt)
+      : 'A ranglistához nincs friss, forrással és dátummal ellátott mérés.';
+  context.title = '';
+}
+
 function pager(parent,index,count,change){const d=el('div','pager');const prev=el('button','','‹ Előző');const next=el('button','','Következő ›');prev.onclick=()=>change((index+count-1)%count);next.onclick=()=>change((index+1)%count);d.append(prev,el('span','',`${index+1}/${count} oldal`),next);parent.append(d)}
 
 function visibleMetrics() {
@@ -853,7 +890,7 @@ function captureHistory(report) {
 function svgNode(n,attrs={},txt){const e=document.createElementNS('http://www.w3.org/2000/svg',n);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,String(v)));if(txt!==undefined)e.textContent=txt;return e}
 function historyChart(kind,goal){const entries=history.slice(-48), valid=entries.filter(x=>num(x[kind]?.value)!==null);const svg=svgNode('svg',{viewBox:'0 0 780 252',class:'chart',role:'img','aria-label':kind==='fps'?'Jelzett átlag FPS előzménye':'Jelzett futásidő előzménye'});const top=20,bottom=208,left=53,right=758;const max=Math.max(goal*1.25,...valid.map(x=>x[kind].value))*1.08;const y=v=>bottom-v/max*(bottom-top);const first=Date.parse(entries[0]?.at),last=Date.parse(entries.at(-1)?.at);const x=i=>last>first?left+(Date.parse(entries[i].at)-first)/(last-first)*(right-left):(left+right)/2;for(let i=0;i<=4;i++){const val=max*i/4;svg.append(svgNode('line',{x1:left,x2:right,y1:y(val),y2:y(val),class:'gridline'}),svgNode('text',{x:left-8,y:y(val)+4,'text-anchor':'end'},displayNum(Math.round(val))))}svg.append(svgNode('line',{x1:left,x2:right,y1:y(goal),y2:y(goal),class:'goal'}),svgNode('text',{x:right-4,y:y(goal)-5,'text-anchor':'end',class:'goaltext'},'Cél: '+goal+(kind==='fps'?' FPS':' perc')));let path='',prev=false;entries.forEach((v,i)=>{const n=num(v[kind]?.value);if(n===null){prev=false;return}path+=(prev?' L':' M')+x(i)+' '+y(n);prev=true});if(path)svg.append(svgNode('path',{d:path,class:'line'}));entries.forEach((v,i)=>{if(num(v[kind]?.value)===null)return;const c=svgNode('circle',{cx:x(i),cy:y(v[kind].value),r:4,class:'dot'});c.append(svgNode('title',{},dt(v.at)+' · '+v[kind].project+' · '+displayNum(v[kind].value)));svg.append(c)});if(entries.length){svg.append(svgNode('text',{x:left,y:235},dt(entries[0].at)));if(entries.length>1)svg.append(svgNode('text',{x:right,y:235,'text-anchor':'end'},dt(entries.at(-1).at)))}return svg}
 function renderHistory(){const v=$('historyView');title(v,'Fejlődési előzmények','Helyi napló · dátumozott jelentésekből','Mentett megfigyelések: '+history.length);const g=el('div','historyGrid');v.append(g);const [p,a]=panel('Mérési jelentések időbeli alakulása','accent'),[q,b]=panel('Rögzített mérési jelentések','teal');g.append(p,q);a.append(el('div','subhead','Legmagasabb közölt játékmenet-átlag FPS'),historyChart('fps',20),el('div','subhead','Leghosszabb közölt játékmenet-futás'),historyChart('duration',30));a.append(el('div','noteLine','Különböző projektek / tesztek; nem egységes benchmark. A grafikon vízszintes tengelyén a jelentés időpontja szerepel. Az azonos egymást követő eredmény egyszer kerül a naplóba. Ellentmondásos és cáfolt mérés kizárva. A két görbe nem kapcsolható össze egyetlen futássá.'));if(!history.length)b.append(el('p','empty','Az első sikeres AI-adatlekérés után indul az előzmények gyűjtése. Nincs kitalált történeti adat.'));for(const h of history.slice(-20).reverse()){const z=item(b,dt(h.at),h.changed?'Az AI változást jelzett.':'Nem jelzett érdemi változást.',statusLabels[h.status]||'Ismeretlen');z.append(el('div','small',h.fps?`${h.fps.project} · ${displayNum(h.fps.value)} átlag FPS · ${h.fps.evidence}`:'Nincs átlag FPS'),el('div','small',h.duration?`${h.duration.project} · ${displayNum(h.duration.value)} perc · ${h.duration.evidence}`:'Nincs futásidő'))}b.append(el('div','noteLine','Az előzmények ebben a böngészőben tárolódnak. A törölt böngészőadatokkal elvesznek; másik eszközön külön gyűlnek.'))}
-function renderAI(){renderOverview();renderMetrics();renderDetails();renderHistory();renderNews();updateAIStatus()}
+function renderAI(){renderOverview();renderMetrics();renderDetails();renderHistory();renderNews();renderLeaderFps(data?.projects[0]);updateAIStatus()}
 function updateAIStatus(){const n=$('aiBadge');const future=ai&&Date.parse(ai.checked_at)>Date.now()+300000;const stale=!ai||future||Date.now()-Date.parse(ai.checked_at)>STALE_AI;const partial=ai&&ai.dashboard_data.analysis_status!=='ok';const fresh=aiMode==='live'&&!stale&&!partial;n.className='pill '+(fresh?'live':'stale');n.textContent=!ai?(aiBusy?'AI · LEKÉRÉS':'AI · NINCS ADAT'):aiMode==='error'?'AI · LEKÉRÉSI HIBA':stale?'JELENTÉS · RÉGI FUTÁS':!recentEvidence(sourceEvidenceAt(ai))?'JELENTÉS · RÉGI ADAT':aiMode==='bundle'?'JELENTÉS · HELYI':aiMode==='cache'?'AI · MENTETT ADAT':partial?'AI · '+(ai.dashboard_data.analysis_status==='failed'?'SIKERTELEN':'RÉSZLEGES'):'AI · FRISS';n.title=(ai?aiMeta():'Nincs érvényes AI-fájl')+' · '+(aiBusy?'Lekérés folyamatban':aiError||aiSource||'')}
 function eventId(e){return typeof e?.id==='string'&&e.id.length>0?e.id:null}
 function freshEvent(e,previous,current){if(!previous||!e||!e.teljes_kepernyo_javaslat||!eventId(e)||typeof e.idopont!=='string'||!validDate(e.idopont)||!current.data_changed)return false; // date-only events cannot be safely ordered within a day
