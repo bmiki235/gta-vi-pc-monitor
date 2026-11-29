@@ -1,17 +1,16 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T20:55:30Z",
-  "analyzed_at": "2026-11-29T20:55:30Z",
-  "data_changed": true,
+  "checked_at": "2026-11-29T21:54:09Z",
+  "analyzed_at": "2026-11-29T21:54:09Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A doesleonidaboot.com szerint a játék elindul, de nem játszható. Vezető: VIctory-NVIDIA. Minden érték önbejelentett",
-  "executive_summary": "A doesleonidaboot.com 20:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 26–30 FPS nyitó termekben, egy gépen). Új kiadási címke nem jelent meg. Több projekt kapott apró commitot. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "executive_summary": "A doesleonidaboot.com 21:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új mérési adat vagy kiadás nem jelent meg, csak apró commitok. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "A pillanatkép (20:51 UTC) szerint a VIctory-NVIDIA 20:35 UTC-kor memóriakezelési (XMem) commitot kapott. Új FPS-érték nem jelent meg.",
-    "A KLBF Lab verziószáma ellentmondásos: a leírásban v26.11.16, egy commitcímben v26.11.17 RC szerepel. Új mérés nincs.",
-    "Új mérési tételek a pillanatképben: VIctory-RDNA 20,8–23,1 FPS medián natív 4K-n, ScarlettPort 22,0 FPS medián RX 9060 XT-n. Mindkettő önbejelentett, nem ellenőrzött.",
-    "A ProjectLeonida/mandy, XCL, VI-BR-PORT és Xbox2Windows projektekben PR-összevonások történtek, teljesítményadat-változás nélkül.",
-    "A portwatch-vi.xyz tracker-JSON állapota változatlanul 19:08 UTC. Külső előrejelzésként továbbra is csak egy Cyberleek-nyilatkozat szerepel, ez nem mérésen alapul.",
+    "Nincs új teljesítménymérés vagy kiadás. A pillanatkép (21:51 UTC) értékei megegyeznek az előző futáséval.",
+    "Új commitok: VIctory-NVIDIA (21:44 UTC, munkafolyamat-módosítás), VI-BR-PORT (21:22 UTC, indító-frissítés), KLBF Lab (20:30 UTC, README a v26.11.17 RC-hez). FPS-adat nem változott.",
+    "A portwatch-vi.xyz tracker-JSON állapota változatlanul 19:08 UTC. Külső előrejelzés nincs, a tracker csak önbejelentett és saját ellenőrzésű értékeket közöl.",
+    "A doesleonidaboot.com szerint öt repó 404-et ad (köztük az eredeti ItsNotRexed/Leonida, állítólagos Take-Two DMCA nyomán, nov. 24.). Ez a forrás állítása, hivatalosan nem ellenőriztem.",
     "Natív PC-bejelentés nem került elő. A Rockstar Newswire tartalma nem olvasható."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
@@ -257,7 +256,8 @@
     "Ebben a futásban a doesleonidaboot.com pillanatképét (utolsó kb. 2800 karaktert nem olvastam), a portwatch-vi.xyz tracker-JSON elejét és a Rockstar Newswire oldalt kérdeztem le. A GitHub-projektoldalakat nem olvastam újra. Take-Two és a többi tracker ebben a futásban nem lett újraellenőrizve.",
     "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
     "A tracker-oldalak hosszú tartalmát csak részben olvastam.",
-    "A pillanatkép utolsó kb. 2900 karakterét és a tracker-JSON nagy részét nem olvastam."
+    "A pillanatkép utolsó kb. 2900 karakterét és a tracker-JSON nagy részét nem olvastam.",
+    "Ebben a futásban csak a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-t és a Rockstar Newswire-t kérdeztem le. A többi forrás állapota az előző ellenőrzésből származik."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -507,10 +507,10 @@
       },
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
-        "status": "partial",
-        "checked_at": "2026-11-29T19:54:34Z",
+        "status": "no_data",
+        "checked_at": "2026-11-29T21:54:09Z",
         "source_date": "2026-11-23",
-        "detail": "Az oldal szkriptalapú, a hírlista tartalmát nem tudtam kiolvasni. Az előző ellenőrzés: natív PC-bejelentés nem szerepelt."
+        "detail": "A Newswire oldal tartalma szkriptalapú, cím és dátum nem volt kiolvasható."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
@@ -528,17 +528,17 @@
       },
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
-        "status": "ok",
-        "checked_at": "2026-11-29T19:54:34Z",
+        "status": "partial",
+        "checked_at": "2026-11-29T21:54:09Z",
         "source_date": "2026-11-29",
-        "detail": "A tracker-JSON 19:08 UTC állapotú. A tartalom nagy részét (kb. 240 ezer karakter) nem olvastam."
+        "detail": "Tracker-JSON állapota 2026-11-29T19:08:43Z, a tartalom nagy részét nem olvastam."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
-        "status": "ok",
-        "checked_at": "2026-11-29T19:54:34Z",
+        "status": "partial",
+        "checked_at": "2026-11-29T21:54:09Z",
         "source_date": "2026-11-29",
-        "detail": "A pillanatkép 19:51 UTC-s. RAZDA4A XEN ~31 natív FPS egy gépen, KLBF RC v26.11.16. A szöveg utolsó kb. 2900 karakterét nem olvastam."
+        "detail": "Pillanatkép 2026-11-29T21:51:50Z, az utolsó kb. 2700 karaktert nem olvastam."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
