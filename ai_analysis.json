@@ -1,16 +1,17 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T01:54:45Z",
-  "analyzed_at": "2026-11-29T01:54:45Z",
+  "checked_at": "2026-11-29T02:54:31Z",
+  "analyzed_at": "2026-11-29T02:54:31Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény, csak a KLBF Lab v26.11.6 kiadás. Hivatalos PC-bejelentés nincs ismert; a Rockstar Newswire nem olvasható, a státusz közvetlenül nem ellenőrzött.",
   "changes_since_last_run": [
     "Nincs új, riasztásra alkalmas fejlemény; az előző következtetések érvényesek.",
-    "doesleonidaboot (2026-11-29 01:51 UTC): 'még nem játszható'; ranglista változatlan (VIctory-NVIDIA 84%, AnyXboxX 83%, victory-fork 82%, Vice-Tay 82%, KLBF Lab 82%). Az önbejelentett FPS-értékek 8-30 közöttiek, részben DLSS-sel/képkockagenerálással.",
-    "gta6index (nov. 28. 00:45 UTC) és UFD Media (utolsó módosítás nov. 27.) változatlan: nincs játszható projekt, nincs előrejelzés.",
-    "Hivatalos PC-bejelentést egyik forrás sem említ; a Rockstar Newswire tartalma ismét nem volt olvasható."
+    "doesleonidaboot (2026-11-29 02:51 UTC): 'még nem játszható'; ranglista változatlan (VIctory-NVIDIA 84%, AnyXboxX 83%, victory-fork 82%, Vice-Tay 82%, KLBF Lab 82%); a Leonida Vulkan-ág 6/8 készültségi szinten, az első világkockák kb. 0,17 FPS-sel (Linux/AMD), NVIDIA/Windows alatt nyitott Xid-hibákkal (önbejelentett).",
+    "Az AnyXboxX-hez a doesleonidaboot most 20-29 FPS-t, képkockagenerálással 58 FPS-t közöl (önbejelentett; a képkockagenerált érték nem valódi renderelt FPS).",
+    "PortWatch tracker.json (frissítve nov. 29. 01:27 UTC) most részben olvasható: a Belobug és az AvatarManz nov. 27-én GitHub-eltávolítást kapott; előrejelzést nem közöl.",
+    "Take-Two befektetői közlemények (legfrissebb: nov. 20.) közvetlenül ellenőrizve: PC-verzióról nincs szó. A Rockstar Newswire továbbra sem olvasható."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -340,7 +341,7 @@
       ]
     }
   ],
-  "official_pc_status": "Hivatalos Rockstar vagy Take-Two PC-bejelentést a trackerek nem említenek. A Rockstar Newswire oldalt közvetlenül nem sikerült ellenőrizni, a Take-Two közleményeit nem néztem, ezért a hivatalos státusz nem megerősített.",
+  "official_pc_status": "A Take-Two befektetői közleményeit közvetlenül ellenőriztem (legfrissebb nov. 20., a konzolos megjelenésről): GTA VI PC-verziót nem említenek. A Rockstar Newswire tartalma nem volt olvasható, ezért a hivatalos státusz teljes körűen nem ellenőrzött; a trackerek sem említenek hivatalos PC-bejelentést.",
   "cloud_gaming_status": "Hivatalos felhőalapú vagy konzol nélküli PC-s lehetőségről nincs ellenőrzött információ.",
   "confidence": "Alacsony-közepes: az adatok többsége önbejelentett és egymásnak részben ellentmond.",
   "source_health": {
@@ -353,7 +354,8 @@
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/": "ok",
     "https://www.rockstargames.com/newswire": "no_data",
     "https://github.com/ZigZagBoi1/ScarlettPort": "ok",
-    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/": "ok"
+    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/": "ok",
+    "https://www.take2games.com/ir/press-releases/": "ok"
   },
   "sources": [
     "https://portwatch-vi.xyz/",
@@ -365,15 +367,17 @@
     "https://vuyp.github.io/gta6-pc-race/",
     "https://www.rockstargames.com/newswire",
     "https://github.com/ZigZagBoi1/ScarlettPort",
-    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/"
+    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/",
+    "https://www.take2games.com/ir/press-releases/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: a doesleonidaboot, gta6index és UFD Media WebFetch-kivonatát olvastam (nov. 29.); a Rockstar Newswire kivonata üres volt, így a hivatalos státusz közvetlenül nem ellenőrzött. A többi forrás adata az előző elemzésből származik.",
-    "GitHub, Reddit, YouTube és Take-Two források közvetlenül nem lettek ellenőrizve; a hivatalos státusz nem megerősített.",
+    "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és PortWatch tracker.json (csak az első 100 000 karakter) WebFetch-kivonatát olvastam (nov. 29.); a gta6recomp, sixonpc, vuyp és ScarlettPort források adata az előző elemzésből származik.",
+    "A Take-Two közleményeit közvetlenül ellenőriztem, de a Rockstar Newswire kivonata üres volt, így a hivatalos státusz nem teljesen ellenőrzött.",
+    "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
-    "A teljes 1.1-es sémavalidálás ebben a futásban nem volt elérhető (a jsonschema modul nem telepíthető); a JSON szintaxisát, a kötelező és a tiltott legfelső szintű mezőket ellenőriztem.",
+    "A teljes 1.1-es sémavalidálás nem volt elérhető (a jsonschema modul hiányzik); a JSON szintaxisát, a kötelező és a tiltott legfelső szintű mezőket ellenőriztem.",
     "Forrásdátumok és mérések pontatlanok lehetnek; a trackerek eltérő számokat közölnek ugyanarra a projektre.",
-    "A ScarlettPort tárolót és az eteknix cikket csak az előző futás WebFetch-kivonataként ismerem; letöltés, futtatás és kódellenőrzés nem történt."
+    "A ScarlettPort tárolót és az eteknix cikket csak korábbi WebFetch-kivonatként ismerem; letöltés, futtatás és kódellenőrzés nem történt."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -858,6 +862,22 @@
           "https://doesleonidaboot.com/"
         ],
         "observed_at": null
+      },
+      {
+        "project": "AnyXboxX",
+        "fps_min": null,
+        "fps_max": null,
+        "fps_average": 58,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": true,
+        "test_conditions": "doesleonidaboot szerint: képkockagenerálással elért érték (a renderelt tartomány 20-29 FPS); önbejelentett, hardver és időtartam nem ismert",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/"
+        ],
+        "observed_at": null
       }
     ],
     "external_estimates": [],
@@ -871,17 +891,17 @@
       },
       {
         "url": "https://portwatch-vi.xyz/",
-        "status": "no_data",
-        "checked_at": "2026-11-28T16:54:33Z",
-        "source_date": null,
-        "detail": "A kivonat üres volt (a ranglista nem töltődött be); adat nem nyerhető ki."
+        "status": "partial",
+        "checked_at": "2026-11-29T02:54:31Z",
+        "source_date": "2026-11-29",
+        "detail": "A főoldal betöltetlen (üres ranglista), de a data/tracker.json (frissítve 2026-11-29 01:27 UTC) részben olvasható (az első 100 000 karakter): előrejelzés nincs; Belobug és AvatarManz nov. 27-én GitHub-eltávolítás alatt."
       },
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-29T01:54:45Z",
-        "source_date": "2026-11-28",
-        "detail": "Oldal-időbélyeg 2026-11-28 21:51 UTC; nincs játszható projekt; ranglista változatlan; KLBF Lab v26.11.6 kiadás; időtartamot az oldal nem közöl."
+        "checked_at": "2026-11-29T02:54:31Z",
+        "source_date": "2026-11-29",
+        "detail": "Oldal-időbélyeg 2026-11-29 02:51 UTC; nincs játszható projekt; ranglista változatlan; KLBF Lab v26.11.6 (nov. 28.); AnyXboxX 20-29 FPS (58 képkockagenerálással); Leonida Vulkan-ág 6/8 szint, kb. 0,17 FPS."
       },
       {
         "url": "https://gta6recomp.com/",
@@ -900,21 +920,21 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-29T01:54:45Z",
+        "checked_at": "2026-11-29T02:54:31Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T01:54:45Z",
+        "checked_at": "2026-11-29T02:54:31Z",
         "source_date": "2026-11-27",
-        "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26)."
+        "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
       },
       {
         "url": "https://www.rockstargames.com/newswire",
         "status": "no_data",
-        "checked_at": "2026-11-29T01:54:45Z",
+        "checked_at": "2026-11-29T02:54:31Z",
         "source_date": null,
         "detail": "A Newswire oldalon nem volt olvasható tartalom; a hivatalos státuszt nem sikerült közvetlenül ellenőrizni."
       },
@@ -931,11 +951,19 @@
         "checked_at": "2026-11-27T13:00:44Z",
         "source_date": "2026-11-27",
         "detail": "Másodlagos beszámoló a ScarlettPort 0.5.2-ről: kb. 20 FPS általában, kb. 7 FPS a nyílt világban RX 9060 XT-n; tesztelő és beállítások nem ismertek."
+      },
+      {
+        "url": "https://www.take2games.com/ir/press-releases/",
+        "status": "ok",
+        "checked_at": "2026-11-29T02:54:31Z",
+        "source_date": "2026-11-20",
+        "detail": "Legfrissebb közlemények: nov. 20. (első napi eladások), nov. 19. (GTA VI megjelent); PC-verzióra nincs utalás."
       }
     ],
     "official_verification": "inconclusive",
     "official_source_urls": [
-      "https://www.rockstargames.com/newswire"
+      "https://www.rockstargames.com/newswire",
+      "https://www.take2games.com/ir/press-releases/"
     ]
   }
 }
