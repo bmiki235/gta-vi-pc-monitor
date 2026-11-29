@@ -1,17 +1,17 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T18:54:37Z",
-  "analyzed_at": "2026-11-29T18:54:37Z",
+  "checked_at": "2026-11-29T19:54:34Z",
+  "analyzed_at": "2026-11-29T19:54:34Z",
   "data_changed": true,
-  "overall_status": "Natív PC-kiadás nincs. Új: AnyXboxX 29,4 renderelt FPS DLSS-sel, VIctory-NVIDIA hotfix. Minden érték önbejelentett",
-  "executive_summary": "A doesleonidaboot.com 18:51 UTC-s pillanatképe szerint a VIctory-NVIDIA v2026.11.29.02 hotfixet kapott (8 GB VRAM-hiba nyitott). Az AnyXboxX ~24 FPS mediánt közöl, DLSS-sel 29,4 renderelt FPS-t (RTX 4070 SUPER, RT ki). A KLBF Lab 40 FPS-e képkockagenerálással értendő. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "overall_status": "Natív PC-kiadás nincs. Új: RAZDA4A XEN ~31 natív FPS egy gépen, KLBF RC v26.11.16. Minden érték önbejelentett",
+  "executive_summary": "A doesleonidaboot.com 19:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 8 GB VRAM-hiba nyitott). A RAZDA4A XEN ~31 natív FPS-t közöl egy 7800X3D-s gépen, más gépen 12,9–20 natívat. A KLBF Lab RC v26.11.16 verziót kapott. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "A pillanatkép (18:51 UTC) szerint a VIctory-NVIDIA v2026.11.29.02 hotfixet kapott. A 8 GB VRAM-hiba és a lombvillogás RT-vel nyitott.",
-    "Az AnyXboxX közlése pontosabb: DLSS-sel és 2x képkockagenerálással 29,4 renderelt, kb. 58 megjelenített FPS, RT kikapcsolva. Önbejelentett.",
-    "A KLBF Lab, a VI-BR-PORT és a VIctory-NVIDIA 30 FPS-es értéke az előző futáshoz képest nem változott.",
-    "A portwatch-vi.xyz tracker-JSON továbbra is 15:57 UTC állapotú.",
-    "Natív PC-bejelentés nem került elő. A Take-Two oldal elérhető volt, a Rockstar Newswire tartalma szkriptalapú, részlegesen olvasható."
+    "A pillanatkép (19:51 UTC) szerint a RAZDA4A XEN Wave 15 ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat. Önbejelentett.",
+    "A KLBF Lab release candidate v26.11.16 jelent meg. Új mérést nem közöltek hozzá.",
+    "A portwatch-vi.xyz tracker-JSON 19:08 UTC állapotú. Szerinte a VIctory-NVIDIA 20 FPS, a CGBJ privát build 25 FPS. Ezek tracker-értékek.",
+    "A Vice-Tay fejlesztése a pillanatkép szerint hétfőig szünetel. Újabb adatlap-szintű mérés nem jelent meg.",
+    "Natív PC-bejelentés nem került elő. A Take-Two oldal elérhető, legutóbbi címe 2026-06-24. A Rockstar Newswire tartalma nem olvasható."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -24,11 +24,13 @@
       "A VIctory-NVIDIA közölt értéke alsó határ, közölt átlag nélkül.",
       "Az MJ26 dokumentuma külön oszlopban adja meg a tipikus és a legjobb FPS-t.",
       "A KLBF v26.11.13 kiadási jegyzete az indító ellenőrzését írja le.",
-      "A portwatch-vi.xyz tracker-JSON-ja 13:14 UTC állapotú, az előző ellenőrzés óta nem frissült.",
       "A VIctory-NVIDIA kiadási jegyzete szerint a ray tracing korábbi 9–14 FPS-ről 25+ FPS-re nőtt. Ismert hiba: enyhe lombvillogás RT-vel.",
       "A doesleonidaboot.com szerint a ProjectLeonida/mandy D3D12 futtatókörnyezete 16–18 FPS-t közöl. NVIDIA/Windows alatt Xid-hibák jelentkeznek.",
       "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.15 kiadása 40 FPS-t közöl képkockagenerálással, az alap kb. 20 FPS.",
-      "A doesleonidaboot.com szerint az AnyXboxX kb. 24 FPS mediánt közöl, 2x képkockagenerálással kb. 58 FPS-t."
+      "A doesleonidaboot.com szerint az AnyXboxX kb. 24 FPS mediánt közöl, 2x képkockagenerálással kb. 58 FPS-t.",
+      "A portwatch-vi.xyz tracker-JSON-ja 19:08 UTC állapotú. A közölt FPS-értékek tracker-megjelenítések, a lista csonkolt.",
+      "A doesleonidaboot.com szerint a RAZDA4A XEN ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat.",
+      "A doesleonidaboot.com szerint több repó (LeonidaReforge, ztrx, Belobug, avatarmanz) november 24–27. között 404-et ad. Az ok nincs megadva."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
@@ -72,6 +74,16 @@
       "projekt": "VI-BR-PORT",
       "allapot": "26,6–29,1 FPS börtönsétán és hajózási küldetésen, RTX 4060 Ti 8 GB, Series S, 1080p. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "RAZDA4A XEN",
+      "allapot": "Wave 15. ~31 natív FPS 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natív. Képkockagenerálással 26–40 és 62–63 FPS. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "Vice-Tay",
+      "allapot": "A fejlesztés hétfőig szünetel. Utolsó mért érték 21,1 FPS medián (RTX 4090). Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
   "performance_records": [],
@@ -84,6 +96,21 @@
   },
   "forecast_changes": "Az ellenőrzött forrásokból nincs megbízható új megjelenési becslés.",
   "breakthrough_events": [
+    {
+      "id": "razda4a-2026-11-29-native31",
+      "idopont": "2026-11-29",
+      "tipus": "Új FPS-rekord (önbejelentett)",
+      "cim": "RAZDA4A XEN: ~31 natív FPS egy gépen",
+      "leiras": "A pillanatkép szerint a Wave 15 ~31 natív FPS-t közöl 7800X3D-s gépen. RX 9060 XT-n 12,9–20 natív FPS.",
+      "projekt": "RAZDA4A XEN",
+      "jelentoseg": "Egy gép, időtartam és stabilitás nélkül. Nem stabil 30 FPS, a GPU nincs megadva.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás",
+      "eredeti_forras": "A szerző közlése, a doesleonidaboot.com közvetítésében",
+      "teljes_kepernyo_javaslat": false,
+      "source_urls": [
+        "https://doesleonidaboot.com/api/snapshot"
+      ]
+    },
     {
       "id": "klbf-2026-11-29-v26-11-15-fg40",
       "idopont": "2026-11-29",
@@ -218,7 +245,7 @@
     "Ebben a futásban a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-t, a Take-Two oldalt és a Rockstar Newswire oldalt olvastam. A GitHub API-t a proxy tiltotta, a projektoldalakat nem olvastam újra.",
     "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
     "A tracker-oldalak hosszú tartalmát csak részben olvastam.",
-    "A pillanatkép szövegének utolsó kb. 2500 karakterét és a tracker-JSON nagy részét nem olvastam."
+    "A pillanatkép utolsó kb. 2900 karakterét és a tracker-JSON nagy részét nem olvastam."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -402,6 +429,24 @@
         ],
         "observed_at": null,
         "reported_at": "2026-11-29"
+      },
+      {
+        "project": "RAZDA4A XEN",
+        "fps_min": 12.9,
+        "fps_max": 31,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "unknown",
+        "frame_generation": false,
+        "test_conditions": "Wave 15. RX 9060 XT-n 12,9–20 natív FPS, 7800X3D-s gépen ~31 natív (GPU nincs megadva). A képkockagenerálásos értékek külön vannak, itt nem szerepelnek.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29"
       }
     ],
     "external_estimates": [],
@@ -451,16 +496,16 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "partial",
-        "checked_at": "2026-11-29T18:54:37Z",
+        "checked_at": "2026-11-29T19:54:34Z",
         "source_date": "2026-11-23",
         "detail": "Az oldal szkriptalapú, a hírlista tartalmát nem tudtam kiolvasni. Az előző ellenőrzés: natív PC-bejelentés nem szerepelt."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
         "status": "ok",
-        "checked_at": "2026-11-29T18:54:37Z",
+        "checked_at": "2026-11-29T19:54:34Z",
         "source_date": "2026-06-24",
-        "detail": "A Take-Two sajtóközlemény-címei ellenőrizve (legutóbb 2026-11-20). PC-említés a címekben nincs, a szövegeket nem olvastam."
+        "detail": "Legutóbbi sajtóközlemény-cím: 2026-06-24 (előrendelés). PC-említés nincs, a szövegeket nem olvastam."
       },
       {
         "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
@@ -472,16 +517,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-29T18:54:37Z",
+        "checked_at": "2026-11-29T19:54:34Z",
         "source_date": "2026-11-29",
-        "detail": "A tracker-JSON továbbra is 15:57 UTC állapotú."
+        "detail": "A tracker-JSON 19:08 UTC állapotú. A tartalom nagy részét (kb. 240 ezer karakter) nem olvastam."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-29T18:54:37Z",
+        "checked_at": "2026-11-29T19:54:34Z",
         "source_date": "2026-11-29",
-        "detail": "A pillanatkép 18:51 UTC-s. VIctory-NVIDIA v2026.11.29.02 hotfix, AnyXboxX DLSS-es 29,4 renderelt FPS. Többi önbejelentett érték változatlan."
+        "detail": "A pillanatkép 19:51 UTC-s. RAZDA4A XEN ~31 natív FPS egy gépen, KLBF RC v26.11.16. A szöveg utolsó kb. 2900 karakterét nem olvastam."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
