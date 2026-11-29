@@ -1,16 +1,16 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T21:54:09Z",
-  "analyzed_at": "2026-11-29T21:54:09Z",
-  "data_changed": false,
-  "overall_status": "Natív PC-kiadás nincs. A doesleonidaboot.com szerint a játék elindul, de nem játszható. Vezető: VIctory-NVIDIA. Minden érték önbejelentett",
-  "executive_summary": "A doesleonidaboot.com 21:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új mérési adat vagy kiadás nem jelent meg, csak apró commitok. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "checked_at": "2026-11-29T22:53:33Z",
+  "analyzed_at": "2026-11-29T22:53:33Z",
+  "data_changed": true,
+  "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.04). Minden érték önbejelentett",
+  "executive_summary": "A VIctory-NVIDIA két újabb javítócsomagot adott ki ma este (v2026.11.29.03 19:40 UTC, .04 20:35 UTC): fák villogása, indítási összeomlás (nem megerősített javítás). A doesleonidaboot.com 22:51 UTC-s pillanatképe szerint a projekt vezet (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új FPS-mérés nem jelent meg. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "Nincs új teljesítménymérés vagy kiadás. A pillanatkép (21:51 UTC) értékei megegyeznek az előző futáséval.",
-    "Új commitok: VIctory-NVIDIA (21:44 UTC, munkafolyamat-módosítás), VI-BR-PORT (21:22 UTC, indító-frissítés), KLBF Lab (20:30 UTC, README a v26.11.17 RC-hez). FPS-adat nem változott.",
-    "A portwatch-vi.xyz tracker-JSON állapota változatlanul 19:08 UTC. Külső előrejelzés nincs, a tracker csak önbejelentett és saját ellenőrzésű értékeket közöl.",
-    "A doesleonidaboot.com szerint öt repó 404-et ad (köztük az eredeti ItsNotRexed/Leonida, állítólagos Take-Two DMCA nyomán, nov. 24.). Ez a forrás állítása, hivatalosan nem ellenőriztem.",
+    "VIctory-NVIDIA v2026.11.29.03 (19:40 UTC): fák villogásának javítása, mentés és kilépés opció az F1 menüben. A szerző szerint gyengébb hardveren romolhat a teljesítmény. 8 GB-os kártyákon a memóriahiba (0x8007000E) nyitott.",
+    "VIctory-NVIDIA v2026.11.29.04 (20:35 UTC): indítási összeomlás (XMemVirtualAlloc refused) kezelése 8 GB címtartomány előzetes lefoglalásával. A szerző nem tudta reprodukálni a hibát, ezért a javítás nem megerősített.",
+    "A doesleonidaboot.com 22:51 UTC-s pillanatképe: ranglista változatlan (VIctory-NVIDIA 26–30 FPS, RAZDA4A XEN 13–20 FPS, AnyXboxX 20–29 FPS képkockagenerálással). Új FPS-mérés nincs.",
+    "A Leonida Vulkan sáv a forrás szerint 6/8 szakasznál tart. Az első világképkockák Linux/AMD alatt kb. 0,17 FPS-t mutattak. Önbejelentett, nem ellenőrzött.",
     "Natív PC-bejelentés nem került elő. A Rockstar Newswire tartalma nem olvasható."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
@@ -43,7 +43,7 @@
   "project_analysis": [
     {
       "projekt": "VIctory-NVIDIA",
-      "allapot": "v2026.11.29.02 hotfix a pillanatkép szerint. A jegyzet 25+ FPS-t közöl RTX 5070-en, Series X, DLSS, RT mellett. A szerző szerint 30 FPS az első hajózási szakaszon. 8 GB VRAM-hiba nyitott.",
+      "allapot": "v2026.11.29.04 a legfrissebb kiadás. A jegyzet 25+ FPS-t közöl RTX 5070-en, Series X, DLSS, RT mellett (v.01). Az utóbbi kiadások javítások (villogás, indítási összeomlás). 8 GB VRAM-hiba nyitott.",
       "hitelesseg": "Közvetlen fejlesztői közlés"
     },
     {
@@ -231,7 +231,10 @@
     "https://gta6-port-timeline.vercel.app/data/timeline.json": "unreachable",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/": "ok",
     "https://gtapcport.org/": "unreachable",
-    "https://vuyp.github.io/gta6-pc-race/": "no_data"
+    "https://vuyp.github.io/gta6-pc-race/": "no_data",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases": "ok",
+    "https://doesleonidaboot.com/": "ok",
+    "https://www.rockstargames.com/newswire": "partial"
   },
   "sources": [
     "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
@@ -248,16 +251,15 @@
     "https://gta6-port-timeline.vercel.app/data/timeline.json",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
     "https://gtapcport.org/",
-    "https://vuyp.github.io/gta6-pc-race/"
+    "https://vuyp.github.io/gta6-pc-race/",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases",
+    "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
     "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
-    "Ebben a futásban a doesleonidaboot.com pillanatképét (utolsó kb. 2800 karaktert nem olvastam), a portwatch-vi.xyz tracker-JSON elejét és a Rockstar Newswire oldalt kérdeztem le. A GitHub-projektoldalakat nem olvastam újra. Take-Two és a többi tracker ebben a futásban nem lett újraellenőrizve.",
-    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
-    "A tracker-oldalak hosszú tartalmát csak részben olvastam.",
-    "A pillanatkép utolsó kb. 2900 karakterét és a tracker-JSON nagy részét nem olvastam.",
-    "Ebben a futásban csak a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-t és a Rockstar Newswire-t kérdeztem le. A többi forrás állapota az előző ellenőrzésből származik."
+    "Ebben a futásban a doesleonidaboot.com főoldalát, a VIctory-NVIDIA kiadási oldalát (az utolsó kb. 13 000 karaktert nem olvastam) és a Rockstar Newswire oldalt kérdeztem le. A Take-Two, a tracker-oldalak és a többi projekt állapota az előző ellenőrzésből származik.",
+    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges, a hivatalos státuszt nem ellenőriztem közvetlenül."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
