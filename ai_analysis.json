@@ -1,14 +1,16 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T15:53:37Z",
-  "analyzed_at": "2026-11-29T15:53:37Z",
-  "data_changed": false,
-  "overall_status": "Nincs új érdemi fejlemény, a korábbi következtetések érvényesek",
-  "executive_summary": "Az előző elemzés (14:04 UTC) óta nem találtam új, megerősített mérföldkövet. A VIctory-NVIDIA fejlesztői közlése továbbra is 25+ FPS RTX 5070-en, ray tracinggel és DLSS-sel. A tracker-oldalak ugyanezt 26–30 FPS-ként jelenítik meg. A Rockstar és a Take-Two közleményeiben nem találtam natív PC-kiadást. A GitHub-oldalakat ebben a futásban nem tudtam közvetlenül újraellenőrizni.",
+  "checked_at": "2026-11-29T16:54:30Z",
+  "analyzed_at": "2026-11-29T16:54:30Z",
+  "data_changed": true,
+  "overall_status": "Kisebb új részlet: a VIctory-NVIDIA szerzője 30 FPS-t közöl az első hajózási szakaszon. Natív PC-kiadás nincs",
+  "executive_summary": "A VIctory-NVIDIA szerzője az első hajózási szakaszon 30 FPS-t közöl (RTX 5070, 1440p, DLSS Quality). Ez önbejelentett érték, egy gépen. A kiadási jegyzet továbbra is 25+ FPS-t ír ray tracinggel. A szerző a hajózási szakasznál tovább nem tesztelt. A Take-Two közlemény-címei között nincs PC-említés. A Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "Nem történt új, megerősített fejlemény. Az előző elemzés következtetéseit megőriztem.",
-    "A doesleonidaboot.com pillanatképe (15:51 UTC) a VIctory-NVIDIA-t vezetőnek mutatja, 26–30 FPS-es (DLSS) saját címkével. Ez a tracker értelmezése, a fejlesztői közlés 25+ FPS."
+    "A doesleonidaboot.com pillanatképe szerint a VIctory-NVIDIA szerzője az első hajózási szakaszon 30 FPS-t közöl 2560x1440-en, DLSS Quality mellett. Független megerősítés nincs.",
+    "A doesleonidaboot.com szerint az ItsNotRexed/Leonida tárolót 2026-11-24-én Take-Two DMCA-felszólítás nyomán letiltották. Közvetlenül nem ellenőriztem.",
+    "A portwatch-vi.xyz tracker 15:57 UTC-s állapota a VIctory-NVIDIA-t 20 FPS-sel jelzi (2026-11-27). Ez régebbi értékelés, mint a fejlesztői közlés.",
+    "A GitHub kiadási oldal ebben a futásban elérhető volt. A v2026.11.29.01 tartalma egyezik az előző elemzéssel."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -21,17 +23,20 @@
       "A VIctory-NVIDIA közölt értéke alsó határ, közölt átlag nélkül.",
       "Az MJ26 dokumentuma külön oszlopban adja meg a tipikus és a legjobb FPS-t.",
       "A KLBF v26.11.13 kiadási jegyzete az indító ellenőrzését írja le.",
-      "A portwatch-vi.xyz tracker-JSON-ja 13:14 UTC állapotú, az előző ellenőrzés óta nem frissült."
+      "A portwatch-vi.xyz tracker-JSON-ja 13:14 UTC állapotú, az előző ellenőrzés óta nem frissült.",
+      "A VIctory-NVIDIA kiadási jegyzete szerint a ray tracing korábbi 9–14 FPS-ről 25+ FPS-re nőtt. Ismert hiba: enyhe lombvillogás RT-vel.",
+      "A doesleonidaboot.com szerint a ProjectLeonida/mandy D3D12 futtatókörnyezete 16–18 FPS-t közöl. NVIDIA/Windows alatt Xid-hibák jelentkeznek."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
-      "A trackerek számai külső megjelenítések. Önálló mérésnek nem tekinthetők."
+      "A trackerek számai külső megjelenítések. Önálló mérésnek nem tekinthetők.",
+      "A 30 FPS az egyetlen szerzői mérés, egyetlen jelenetre és nem jelent stabil 30 FPS-es játékmenetet."
     ]
   },
   "project_analysis": [
     {
       "projekt": "VIctory-NVIDIA",
-      "allapot": "v2026.11.29.01. RTX 5070 12 GB, Series X, DLSS, RT: 25+ FPS a kiadás készítői szerint.",
+      "allapot": "v2026.11.29.01. RTX 5070 12 GB, Series X, DLSS, RT: 25+ FPS a jegyzet szerint. A szerző szerint 30 FPS az első hajózási szakaszon, 1440p, DLSS Quality.",
       "hitelesseg": "Közvetlen fejlesztői közlés"
     },
     {
@@ -43,6 +48,11 @@
       "projekt": "KLBF Lab",
       "allapot": "v26.11.13 tesztkiadás javított indítóval. A shader-előkészítésig ellenőrizték, új játékmenetmérést ehhez nem közöltek.",
       "hitelesseg": "Közvetlen fejlesztői közlés"
+    },
+    {
+      "projekt": "ProjectLeonida/mandy",
+      "allapot": "Egy tracker szerint 16–18 FPS D3D12 alatt. Linux/AMD Vulkan úton az első világképkockák megvannak. NVIDIA/Windows alatt hibák. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
   "performance_records": [],
@@ -55,6 +65,36 @@
   },
   "forecast_changes": "Az ellenőrzött forrásokból nincs megbízható új megjelenési becslés.",
   "breakthrough_events": [
+    {
+      "id": "victory-nvidia-2026-11-29-boat-30fps",
+      "idopont": "2026-11-29",
+      "tipus": "Új FPS-rekord (önbejelentett)",
+      "cim": "VIctory-NVIDIA: 30 FPS az első hajózási szakaszon",
+      "leiras": "A szerző szerint az első hajózási szakasz 30 FPS-sel fut RTX 5070-en, 1440p-n, DLSS Quality mellett. A szerző tovább nem tesztelt.",
+      "projekt": "VIctory-NVIDIA",
+      "jelentoseg": "Egyetlen jelenet, egy gép, időtartam és átlag nélkül. Nem stabil 30 FPS.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás",
+      "eredeti_forras": "A szerző közlése, a doesleonidaboot.com közvetítésében",
+      "teljes_kepernyo_javaslat": false,
+      "source_urls": [
+        "https://doesleonidaboot.com/api/snapshot"
+      ]
+    },
+    {
+      "id": "leonida-2026-11-24-dmca",
+      "idopont": "2026-11-24",
+      "tipus": "Fontos projekt megszűnése",
+      "cim": "Az ItsNotRexed/Leonida tárolót letiltották",
+      "leiras": "A doesleonidaboot.com szerint Take-Two DMCA-felszólítás nyomán letiltották. Közvetlenül nem ellenőriztem.",
+      "projekt": "Leonida",
+      "jelentoseg": "A fejlesztési ökoszisztéma jogi kockázatát jelzi.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás",
+      "eredeti_forras": "doesleonidaboot.com",
+      "teljes_kepernyo_javaslat": false,
+      "source_urls": [
+        "https://doesleonidaboot.com/api/snapshot"
+      ]
+    },
     {
       "id": "klbf-2026-11-29-v26-11-13",
       "idopont": "2026-11-29T13:48:25Z",
@@ -101,11 +141,11 @@
       ]
     }
   ],
-  "official_pc_status": "A Rockstar platformtájékoztatója (előző ellenőrzés) PS5-öt és Xbox Series X|S-t sorol. A Take-Two közleményében ebben a futásban sem találtam PC-említést. A Rockstar Newswire oldala szkriptalapú, tartalmát ebben a futásban nem tudtam kiolvasni, ezért natív PC-bejelentést nem állítok és nem zárok ki.",
+  "official_pc_status": "A Rockstar platformtájékoztatója (korábbi ellenőrzés) PS5-öt és Xbox Series X|S-t sorol. A Take-Two sajtóközlemény-listájának (legutóbb 2026-11-20) címei között nincs PC-említés. A közlemények szövegét nem olvastam. A Newswire tartalmát nem tudtam kiolvasni, ezért natív PC-bejelentést nem állítok és nem zárok ki.",
   "cloud_gaming_status": "Az Xbox Cloud Gaming Xbox One és Xbox Series X|S konzolon dokumentált. PC-n a Microsoft az Xbox alkalmazáson keresztüli Remote Playt írja le, saját Xbox Series X|S konzolról. A GTA VI magyarországi, konzol nélküli PC-s streamelését külön nem sikerült megerősíteni.",
-  "confidence": "Közepes-alacsony. A GitHub-források ebben a futásban nem voltak közvetlenül elérhetők, ezért az elsődleges adatok az előző ellenőrzésből származnak. A teljesítményadatok a projektek saját közlései.",
+  "confidence": "Közepes-alacsony. A teljesítményadatok a projektek saját közlései. Független megismétlés és hosszú futásidő nincs.",
   "source_health": {
-    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01": "not_checked",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01": "ok",
     "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md": "not_checked",
     "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.13": "not_checked",
     "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9": "not_checked",
@@ -141,8 +181,9 @@
   "analysis_limitations": [
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
     "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
-    "A github.com oldalak ebben a futásban 403-at adtak, ezért a projektadatok az előző ellenőrzésből származnak.",
-    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges."
+    "Ebben a futásban csak a VIctory-NVIDIA GitHub-oldalát ellenőriztem közvetlenül. A többi projekt adata az előző ellenőrzésből vagy trackerekből származik.",
+    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
+    "A tracker-oldalak hosszú tartalmát csak részben olvastam."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -200,6 +241,24 @@
         ],
         "observed_at": null,
         "reported_at": "2026-11-29T11:18:42Z"
+      },
+      {
+        "project": "VIctory-NVIDIA · első hajózási szakasz",
+        "fps_min": null,
+        "fps_max": null,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": null,
+        "test_conditions": "RTX 5070 12 GB, Ryzen 7 9800X3D, 1440p, Series X profil, DLSS Quality. A szerző szerint 30 FPS, átlag és időtartam nélkül. A szerző a szakasznál tovább nem tesztelt.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29"
       },
       {
         "project": "VIctory-NVIDIA",
@@ -260,10 +319,10 @@
     "source_checks": [
       {
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
-        "status": "not_checked",
-        "checked_at": "2026-11-29T14:04:32Z",
+        "status": "ok",
+        "checked_at": "2026-11-29T16:54:30Z",
         "source_date": "2026-11-29",
-        "detail": "Ebben a futásban nem ellenőriztem újra. A v2026.11.29.01 kiadási jegyzete 25+ FPS-t közöl játékmenetben RTX 5070 12 GB-on, Series X profillal, ray tracinggel és DLSS-sel. Időtartamot és átlagot itt nem ad meg."
+        "detail": "Közvetlenül ellenőrizve. A v2026.11.29.01 (08:27) 25+ FPS-t közöl játékmenetben RTX 5070 12 GB-on, Series X profillal, RT-vel és DLSS-sel. Időtartam és átlag nincs."
       },
       {
         "url": "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md",
@@ -310,9 +369,9 @@
       {
         "url": "https://ir.take2games.com/node/32311",
         "status": "ok",
-        "checked_at": "2026-11-29T15:53:37Z",
+        "checked_at": "2026-11-29T16:54:30Z",
         "source_date": "2026-06-24",
-        "detail": "A Take-Two közleménye ellenőrizve, PC-említést nem találtam."
+        "detail": "A Take-Two sajtóközlemény-címei ellenőrizve (legutóbb 2026-11-20). PC-említés a címekben nincs, a szövegeket nem olvastam."
       },
       {
         "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
@@ -324,16 +383,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-29T15:53:37Z",
+        "checked_at": "2026-11-29T16:54:30Z",
         "source_date": "2026-11-29",
-        "detail": "A weboldalt kiszolgáló JSON november 29. 13:14 UTC állapotot és 45 bejegyzést tartalmaz. A projektértékelések dátuma ettől eltérhet."
+        "detail": "A tracker-JSON 15:57 UTC állapotú. A VIctory-NVIDIA 20 FPS (2026-11-27)."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-29T15:53:37Z",
+        "checked_at": "2026-11-29T16:54:30Z",
         "source_date": "2026-11-29",
-        "detail": "A strukturált pillanatkép a VIctory-NVIDIA-t jelöli vezetőnek, saját mérföldkövekkel és közösségi állításokkal."
+        "detail": "A pillanatkép 16:51 UTC-s. A VIctory-NVIDIA vezető, 26–30 FPS (DLSS) saját címkével. A szerző 30 FPS-t közöl a hajózási szakaszon."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
