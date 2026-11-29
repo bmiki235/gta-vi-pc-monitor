@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T07:53:55Z",
-  "analyzed_at": "2026-11-29T07:53:55Z",
+  "checked_at": "2026-11-29T08:53:54Z",
+  "analyzed_at": "2026-11-29T08:53:54Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta (kb. 1 óra) nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs ismert; a Take-Two közleményeiben nincs PC-utalás, a Rockstar Newswire nem volt olvasható.",
   "changes_since_last_run": [
-    "Nem történt érdemi új fejlemény: a doesleonidaboot (oldal-időbélyeg nov. 29. 07:51 UTC), a gta6index (nov. 28.) és az UFD Media (nov. 27., 30 projekt, 0 végig játszható) változatlan; a doesleonidaboot szerint a KLBF Lab új stabil kiadást (v26.11.9, nov. 29.) jelölt, ez érdemi áttörést nem jelent. Nincs új rekord, megszűnés vagy előrejelzés."
+    "Nem történt érdemi új fejlemény: a doesleonidaboot (nov. 29. 08:51 UTC; 22 projekt, VIctory-NVIDIA 26-30 FPS a nyitó szobákban, DLSS-sel, önbejelentve), a gta6index (nov. 28.) és az UFD Media (nov. 27.; 30 projekt, 0 végig játszható, 5 részben játszható) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
