@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T06:53:58Z",
-  "analyzed_at": "2026-11-29T06:53:58Z",
+  "checked_at": "2026-11-29T07:53:55Z",
+  "analyzed_at": "2026-11-29T07:53:55Z",
   "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta (kb. 1 óra) nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs ismert; a Take-Two közleményeiben nincs PC-utalás, a Rockstar Newswire nem volt olvasható.",
   "changes_since_last_run": [
-    "Nem történt érdemi új fejlemény: a doesleonidaboot (oldal-időbélyeg nov. 29. 06:51 UTC), a gta6index (nov. 28.), az UFD Media (nov. 27., 30 projekt, 0 végig játszható) és a Take-Two közlemények (legfrissebb nov. 20.) változatlan állapotot mutatnak; nincs új rekord, kiadás, megszűnés vagy előrejelzés."
+    "Nem történt érdemi új fejlemény: a doesleonidaboot (oldal-időbélyeg nov. 29. 07:51 UTC), a gta6index (nov. 28.) és az UFD Media (nov. 27., 30 projekt, 0 végig játszható) változatlan; a doesleonidaboot szerint a KLBF Lab új stabil kiadást (v26.11.9, nov. 29.) jelölt, ez érdemi áttörést nem jelent. Nincs új rekord, megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -367,8 +367,8 @@
     "https://www.take2games.com/ir/press-releases/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Take-Two oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik, nem lett újraellenőrizve.",
-    "A Take-Two közleményeit közvetlenül ellenőriztem (csak címek és összefoglalók), a Rockstar Newswire ebben a futásban nem lett újra lekérve, így a hivatalos státusz nem teljesen ellenőrzött.",
+    "Könnyített futás: a doesleonidaboot, gta6index és UFD Media oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik, nem lett újraellenőrizve.",
+    "A Rockstar Newswire lekérése ebben a futásban nem adott olvasható tartalmat, a Take-Two közleményeit nem kértem le újra; a hivatalos státuszt ezért nem ellenőriztem közvetlenül ebben a futásban.",
     "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
     "A teljes 1.1-es sémavalidálás csak akkor történt meg, ha a jsonschema modul elérhető volt; ellenkező esetben a JSON szintaxisát és a kötelező mezőket ellenőriztem.",
