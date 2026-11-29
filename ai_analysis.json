@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T08:53:54Z",
-  "analyzed_at": "2026-11-29T08:53:54Z",
-  "data_changed": false,
+  "checked_at": "2026-11-29T09:54:24Z",
+  "analyzed_at": "2026-11-29T09:54:24Z",
+  "data_changed": true,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta (kb. 1 óra) nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs ismert; a Take-Two közleményeiben nincs PC-utalás, a Rockstar Newswire nem volt olvasható.",
   "changes_since_last_run": [
-    "Nem történt érdemi új fejlemény: a doesleonidaboot (nov. 29. 08:51 UTC; 22 projekt, VIctory-NVIDIA 26-30 FPS a nyitó szobákban, DLSS-sel, önbejelentve), a gta6index (nov. 28.) és az UFD Media (nov. 27.; 30 projekt, 0 végig játszható, 5 részben játszható) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
+    "Kisebb változás: a doesleonidaboot szerint a KLBF Lab stabil v26.11.9 kiadása megjelent (nov. 29.; önbejelentett 16-20 FPS AMD-n, 40 FPS képkockagenerálással); a lista élén VIctory-NVIDIA 84%, 26-30 FPS (DLSS). A gta6index (nov. 28.) és az UFD Media (nov. 27.; 30 projekt, 0 végig játszható) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -374,7 +374,8 @@
     "A teljes 1.1-es sémavalidálás csak akkor történt meg, ha a jsonschema modul elérhető volt; ellenkező esetben a JSON szintaxisát és a kötelező mezőket ellenőriztem.",
     "Forrásdátumok és mérések pontatlanok lehetnek; a trackerek eltérő számokat közölnek ugyanarra a projektre.",
     "A ScarlettPort tárolót és az eteknix cikket csak korábbi WebFetch-kivonatként ismerem; letöltés, futtatás és kódellenőrzés nem történt.",
-    "A portwatch-vi.xyz oldalon az adatok JavaScript-tel töltődnek (tracker.json); ezt ez a futás nem olvasta közvetlenül."
+    "A portwatch-vi.xyz oldalon az adatok JavaScript-tel töltődnek (tracker.json); ezt ez a futás nem olvasta közvetlenül.",
+    "A jsonschema modul nem érhető el; a JSON szintaxisát és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -896,7 +897,7 @@
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-29T06:53:58Z",
+        "checked_at": "2026-11-29T09:54:24Z",
         "source_date": "2026-11-29",
         "detail": "Oldal-időbélyeg 2026-11-29 06:51 UTC; nincs játszható projekt; ranglista változatlan (VIctory-NVIDIA 26-30 FPS DLSS-sel, AnyXboxX 20-29, Vice-Tay 19-23); KLBF Lab v26.11.6 (nov. 28.); Leonida Vulkan-ág 6/8 szint."
       },
@@ -917,21 +918,21 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-29T06:53:58Z",
+        "checked_at": "2026-11-29T09:54:24Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T06:53:58Z",
+        "checked_at": "2026-11-29T09:54:24Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
       },
       {
         "url": "https://www.rockstargames.com/newswire",
         "status": "no_data",
-        "checked_at": "2026-11-29T05:54:19Z",
+        "checked_at": "2026-11-29T09:54:24Z",
         "source_date": null,
         "detail": "A Newswire oldalon nem volt olvasható tartalom; a hivatalos státuszt nem sikerült közvetlenül ellenőrizni."
       },
