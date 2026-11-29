@@ -1,15 +1,13 @@
 {
   "schema_version": "1.1",
-  "model": "Codex · forrásaudit",
-  "checked_at": "2026-11-29T14:04:32Z",
-  "analyzed_at": "2026-11-29T14:04:32Z",
-  "data_changed": true,
-  "overall_status": "Új NVIDIA- és Linux/AMD-mérések, új KLBF tesztkiadás",
-  "executive_summary": "A november 29-i elsődleges közlésekben a VIctory-NVIDIA játékmenetben 25+ FPS-t ír RTX 5070-en, ray tracinggel és DLSS-sel. Az MJ26 Linux-fork RX 9070 XT-n Series S raszteres profilon 42–49 FPS-t, ray tracinggel 15–19 FPS-t közöl tipikusként. A KLBF Lab v26.11.13 előzetes kiadása az indítót javítja. A teljes kampányt és a tartós stabilitást igazoló független tesztet nem találtam az átnézett forrásokban.",
+  "model": "Claude · forrásellenőrzés",
+  "checked_at": "2026-11-29T14:58:00Z",
+  "analyzed_at": "2026-11-29T14:58:00Z",
+  "data_changed": false,
+  "overall_status": "Nincs új érdemi fejlemény az előző elemzés óta",
+  "executive_summary": "Az előző elemzés óta nincs új, ellenőrzött mérés vagy kiadás. A VIctory-NVIDIA legfrissebb kiadása továbbra is a v2026.11.29.01 (25+ FPS RT-vel, RTX 5070, DLSS). A doesleonidaboot.com 26–30 FPS-t említ ugyanehhez a projekthez, ez önbejelentett érték. Natív PC-kiadásról hivatalos közlést nem találtunk, a Rockstar hírfolyamot ezúttal csak hiányosan sikerült megnyitni.",
   "changes_since_last_run": [
-    "Javítás a korábbi előzetes kiadásokban előforduló indítóhibára. A fejlesztők a shader-előkészítésig tesztelték.",
-    "RX 9070 XT-n a Series S raszteres profil közölt tipikus tartománya 42–49 FPS, RT-vel 15–19 FPS. Series X profilon, RT-vel 9–14 FPS.",
-    "A kiadási jegyzet 25+ FPS-es eredményt közöl RTX 5070-en Series X profillal, DLSS-sel és ray tracinggel."
+    "Nem történt új, megerősíthető fejlemény. Az új tracker-pillanatképek a korábban jelentett kiadásokat és saját közléseket ismétlik."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -100,7 +98,7 @@
       ]
     }
   ],
-  "official_pc_status": "A Rockstar platformtájékoztatója PS5-öt és Xbox Series X|S-t sorol. A GTA VI Newswire-hírfolyamban és a megnyitott Take-Two-közleményben nem találtam natív PC-kiadási bejelentést.",
+  "official_pc_status": "Az előző ellenőrzött közlések (Rockstar támogatási cikk, Take-Two) PS5-öt és Xbox Series X|S-t sorolnak, natív PC-t nem. Ezúttal a Rockstar Newswire oldalról használható tartalmat nem kaptam, ezért a hivatalos státuszt most nem ellenőriztem közvetlenül.",
   "cloud_gaming_status": "Az Xbox Cloud Gaming Xbox One és Xbox Series X|S konzolon dokumentált. PC-n a Microsoft az Xbox alkalmazáson keresztüli Remote Playt írja le, saját Xbox Series X|S konzolról. A GTA VI magyarországi, konzol nélküli PC-s streamelését külön nem sikerült megerősíteni.",
   "confidence": "A kiadások és az idézett platformközlések ellenőrizhetők. A teljesítményadatok a projektek saját mérései.",
   "source_health": {
@@ -110,7 +108,7 @@
     "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9": "ok",
     "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md": "ok",
     "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions": "ok",
-    "https://www.rockstargames.com/newswire?tag=vi": "ok",
+    "https://www.rockstargames.com/newswire?tag=vi": "partial",
     "https://ir.take2games.com/node/32311": "ok",
     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "ok",
     "https://portwatch-vi.xyz/data/tracker.json": "ok",
@@ -139,7 +137,9 @@
   ],
   "analysis_limitations": [
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
-    "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem."
+    "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
+    "A Rockstar Newswire lekérése ezúttal üres tartalmat adott, a Take-Two, a támogatási cikk és az Xbox-oldal ebben a futásban nem lett újra megnyitva.",
+    "A tracker-oldalak adatai hosszuk miatt csak részben lettek átolvasva."
   ],
   "dashboard_data": {
     "analysis_status": "ok",
@@ -258,9 +258,9 @@
       {
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
         "status": "ok",
-        "checked_at": "2026-11-29T14:04:32Z",
+        "checked_at": "2026-11-29T14:58:00Z",
         "source_date": "2026-11-29",
-        "detail": "A v2026.11.29.01 kiadási jegyzete 25+ FPS-t közöl játékmenetben RTX 5070 12 GB-on, Series X profillal, ray tracinggel és DLSS-sel. Időtartamot és átlagot itt nem ad meg."
+        "detail": "A kiadási oldal újra megnyitva: a v2026.11.29.01 továbbra is a legfrissebb, tartalma változatlan."
       },
       {
         "url": "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md",
@@ -299,10 +299,10 @@
       },
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
-        "status": "ok",
-        "checked_at": "2026-11-29T14:04:32Z",
+        "status": "partial",
+        "checked_at": "2026-11-29T14:58:00Z",
         "source_date": "2026-11-23",
-        "detail": "A közvetlen GTA VI hírfolyamban ellenőrzött közlések között nem találtam natív PC-kiadási bejelentést."
+        "detail": "Az oldal ezúttal csak a címet adta vissza, GTA VI-bejegyzés nem volt kiolvasható. Az előző ellenőrzés szerint nincs PC-bejelentés."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
@@ -321,16 +321,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-29T14:04:32Z",
+        "checked_at": "2026-11-29T14:58:00Z",
         "source_date": "2026-11-29",
-        "detail": "A weboldalt kiszolgáló JSON november 29. 13:14 UTC állapotot és 45 bejegyzést tartalmaz. A projektértékelések dátuma ettől eltérhet."
+        "detail": "A JSON 13:14 UTC állapotot mutat, 13:00 UTC utáni új bejegyzés nem látható. A tartalom nagy részét átolvastam."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-29T14:04:32Z",
+        "checked_at": "2026-11-29T14:58:00Z",
         "source_date": "2026-11-29",
-        "detail": "A strukturált pillanatkép a VIctory-NVIDIA-t jelöli vezetőnek, saját mérföldkövekkel és közösségi állításokkal."
+        "detail": "14:51 UTC pillanatkép. A VIctory-NVIDIA-hoz önbejelentett 26–30 FPS-t említ, új mérést nem közöl. Több repó kapott új push-t, új kiadás nem látszik."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
@@ -361,7 +361,7 @@
         "detail": "Archivált tracker. Utolsó adatgyűjtés november 28. 00:17 UTC."
       }
     ],
-    "official_verification": "checked_no_announcement",
+    "official_verification": "inconclusive",
     "official_source_urls": [
       "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
       "https://www.rockstargames.com/newswire?tag=vi",
