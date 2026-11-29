@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T10:54:32Z",
-  "analyzed_at": "2026-11-29T10:54:32Z",
-  "data_changed": false,
+  "checked_at": "2026-11-29T11:54:16Z",
+  "analyzed_at": "2026-11-29T11:54:16Z",
+  "data_changed": true,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs: a Take-Two közleményeiben (legfrissebb nov. 20.) nincs PC-utalás.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény: a doesleonidaboot (nov. 29., 10:51 UTC) szerint a lista élén VIctory-NVIDIA 84%, 26-30 FPS (DLSS); gta6index (nov. 28.) és UFD Media (nov. 27.) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
+    "Kisebb fejlemény: a doesleonidaboot (nov. 29., 11:51 UTC) a KLBF Lab v26.11.9 stabil kiadását jelzi (16-20 FPS, 40 FPS képkockagenerálással, AMD); az UFD Media szerint a KLBF Lab 77 perces tesztmunkamenetről számol be, a küszöbértéket elérő, ellenőrzött FPS-adat nélkül. A lista élén továbbra is VIctory-NVIDIA (84%, 26-30 FPS DLSS-sel). Nincs hivatalos PC-bejelentés, új megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -183,6 +183,22 @@
   },
   "forecast_changes": "Nincs változás: egyik forrás sem közöl előrejelzést; saját előrejelzés továbbra sem készíthető.",
   "breakthrough_events": [
+    {
+      "id": "evt-2026-11-29-klbflab-v26-11-9",
+      "idopont": "2026-11-29",
+      "tipus": "Új fejlesztési mérföldkő",
+      "cim": "KLBF Lab: v26.11.9 stabil kiadás",
+      "leiras": "A doesleonidaboot szerint megjelent a KLBF Lab v26.11.9 stabil kiadása (16-20 FPS, 40 FPS képkockagenerálással, AMD). Az UFD Media 77 perces tesztmunkamenetet említ. Önbejelentett, független reprodukció nélkül.",
+      "projekt": "KLBF Lab",
+      "jelentoseg": "Hosszabb futásról és stabil kiadásról szóló jelzés, de ellenőrizetlen; játszhatóságot nem igazol.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás",
+      "eredeti_forras": "KLBF Lab saját közlése, doesleonidaboot és UFD Media közvetítésével",
+      "teljes_kepernyo_javaslat": false,
+      "source_urls": [
+        "https://doesleonidaboot.com/",
+        "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+      ]
+    },
     {
       "id": "evt-2026-11-27-vicetay-4k-dlss-26fps",
       "idopont": "2026-11-27",
@@ -368,7 +384,7 @@
   ],
   "analysis_limitations": [
     "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Take-Two oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik.",
-    "A Rockstar Newswire ebben a futásban nem lett lekérve; a Rockstar hivatalos státuszát nem ellenőriztem közvetlenül.",
+    "A Rockstar Newswire ismét nem adott olvasható tartalmat; a Take-Two közleménylistát közvetlenül olvastam, de a közlemények teljes szövegét nem.",
     "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
     "A teljes 1.1-es sémavalidálás csak akkor történt meg, ha a jsonschema modul elérhető volt; ellenkező esetben a JSON szintaxisát és a kötelező mezőket ellenőriztem.",
@@ -876,6 +892,22 @@
           "https://doesleonidaboot.com/"
         ],
         "observed_at": null
+      },
+      {
+        "project": "KLBF Lab",
+        "fps_min": null,
+        "fps_max": null,
+        "fps_average": null,
+        "duration_minutes": 77,
+        "measurement_context": "gameplay",
+        "frame_generation": null,
+        "test_conditions": "UFD Media szerint 77 perces tesztmunkamenet (prológus, első küldetés, szabad barangolás); az FPS-adat (kb. 16 alap, kb. 30 képkockagenerálással, RX 9070 XT) nem köthető biztosan ehhez a futáshoz",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+        ],
+        "observed_at": null
       }
     ],
     "external_estimates": [],
@@ -897,9 +929,9 @@
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-29T10:54:32Z",
+        "checked_at": "2026-11-29T11:54:16Z",
         "source_date": "2026-11-29",
-        "detail": "Oldal-időbélyeg 2026-11-29 06:51 UTC; nincs játszható projekt; ranglista változatlan (VIctory-NVIDIA 26-30 FPS DLSS-sel, AnyXboxX 20-29, Vice-Tay 19-23); KLBF Lab v26.11.6 (nov. 28.); Leonida Vulkan-ág 6/8 szint."
+        "detail": "Oldal-időbélyeg 2026-11-29 11:51 UTC; nincs játszható projekt; VIctory-NVIDIA 84% (26-30 FPS DLSS), AnyXboxX 20-29, Vice-Tay 19-23, KLBF Lab v26.11.9 (nov. 29.); Leonida Vulkan-ág 6/8 szint; DMCA nov. 24."
       },
       {
         "url": "https://gta6recomp.com/",
@@ -918,23 +950,23 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-29T10:54:32Z",
+        "checked_at": "2026-11-29T11:54:16Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T10:54:32Z",
+        "checked_at": "2026-11-29T11:54:16Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
       },
       {
         "url": "https://www.rockstargames.com/newswire",
         "status": "no_data",
-        "checked_at": "2026-11-29T09:54:24Z",
+        "checked_at": "2026-11-29T11:54:16Z",
         "source_date": null,
-        "detail": "A Newswire oldalon nem volt olvasható tartalom; a hivatalos státuszt nem sikerült közvetlenül ellenőrizni."
+        "detail": "A Newswire oldalon nem volt olvasható tartalom; a Rockstar hivatalos státuszát nem sikerült közvetlenül ellenőrizni."
       },
       {
         "url": "https://github.com/ZigZagBoi1/ScarlettPort",
@@ -953,9 +985,9 @@
       {
         "url": "https://www.take2games.com/ir/press-releases/",
         "status": "ok",
-        "checked_at": "2026-11-29T10:54:32Z",
+        "checked_at": "2026-11-29T11:54:16Z",
         "source_date": "2026-11-20",
-        "detail": "Legfrissebb közlemények: nov. 20. és nov. 19.; PC-verzióra nincs utalás."
+        "detail": "Legfrissebb közlemény nov. 20.; a címek nem említenek PC-verziót (a közlemények teljes szövege nem volt olvasható)."
       }
     ],
     "official_verification": "inconclusive",
