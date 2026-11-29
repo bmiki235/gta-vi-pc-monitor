@@ -1,17 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T22:53:33Z",
-  "analyzed_at": "2026-11-29T22:53:33Z",
-  "data_changed": true,
+  "checked_at": "2026-11-29T23:54:31Z",
+  "analyzed_at": "2026-11-29T23:54:31Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.04). Minden érték önbejelentett",
-  "executive_summary": "A VIctory-NVIDIA két újabb javítócsomagot adott ki ma este (v2026.11.29.03 19:40 UTC, .04 20:35 UTC): fák villogása, indítási összeomlás (nem megerősített javítás). A doesleonidaboot.com 22:51 UTC-s pillanatképe szerint a projekt vezet (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új FPS-mérés nem jelent meg. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "executive_summary": "Nincs új fejlemény az előző ellenőrzés óta. Vezető továbbra is a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
   "changes_since_last_run": [
-    "VIctory-NVIDIA v2026.11.29.03 (19:40 UTC): fák villogásának javítása, mentés és kilépés opció az F1 menüben. A szerző szerint gyengébb hardveren romolhat a teljesítmény. 8 GB-os kártyákon a memóriahiba (0x8007000E) nyitott.",
-    "VIctory-NVIDIA v2026.11.29.04 (20:35 UTC): indítási összeomlás (XMemVirtualAlloc refused) kezelése 8 GB címtartomány előzetes lefoglalásával. A szerző nem tudta reprodukálni a hibát, ezért a javítás nem megerősített.",
-    "A doesleonidaboot.com 22:51 UTC-s pillanatképe: ranglista változatlan (VIctory-NVIDIA 26–30 FPS, RAZDA4A XEN 13–20 FPS, AnyXboxX 20–29 FPS képkockagenerálással). Új FPS-mérés nincs.",
-    "A Leonida Vulkan sáv a forrás szerint 6/8 szakasznál tart. Az első világképkockák Linux/AMD alatt kb. 0,17 FPS-t mutattak. Önbejelentett, nem ellenőrzött.",
-    "Natív PC-bejelentés nem került elő. A Rockstar Newswire tartalma nem olvasható."
+    "Nincs új érdemi fejlemény az előző (22:53 UTC) ellenőrzés óta. A doesleonidaboot.com 23:51 UTC-s pillanatképe a ranglistán és az FPS-értékeken nem változott (VIctory-NVIDIA 26–30 FPS, önbejelentve). A VIctory-NVIDIA csak egy diagnosztikai commitot kapott 22:54 UTC-kor. Natív PC-bejelentés nem jelent meg."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -259,7 +255,8 @@
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
     "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
     "Ebben a futásban a doesleonidaboot.com főoldalát, a VIctory-NVIDIA kiadási oldalát (az utolsó kb. 13 000 karaktert nem olvastam) és a Rockstar Newswire oldalt kérdeztem le. A Take-Two, a tracker-oldalak és a többi projekt állapota az előző ellenőrzésből származik.",
-    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges, a hivatalos státuszt nem ellenőriztem közvetlenül."
+    "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges, a hivatalos státuszt nem ellenőriztem közvetlenül.",
+    "Ebben a futásban a doesleonidaboot.com pillanatképét (23:51 UTC), a Rockstar Newswire, a Take-Two és az UFD tracker oldalt kérdeztem le. A Newswire tartalma szkriptalapú, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t a proxy tiltotta, a kiadásokat nem olvastam újra."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
