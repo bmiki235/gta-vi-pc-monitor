@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T11:54:16Z",
-  "analyzed_at": "2026-11-29T11:54:16Z",
-  "data_changed": true,
+  "checked_at": "2026-11-29T13:54:15Z",
+  "analyzed_at": "2026-11-29T13:54:15Z",
+  "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
   "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs: a Take-Two közleményeiben (legfrissebb nov. 20.) nincs PC-utalás.",
   "changes_since_last_run": [
-    "Kisebb fejlemény: a doesleonidaboot (nov. 29., 11:51 UTC) a KLBF Lab v26.11.9 stabil kiadását jelzi (16-20 FPS, 40 FPS képkockagenerálással, AMD); az UFD Media szerint a KLBF Lab 77 perces tesztmunkamenetről számol be, a küszöbértéket elérő, ellenőrzött FPS-adat nélkül. A lista élén továbbra is VIctory-NVIDIA (84%, 26-30 FPS DLSS-sel). Nincs hivatalos PC-bejelentés, új megszűnés vagy előrejelzés."
+    "Nincs érdemi új fejlemény az előző elemzés óta (nov. 29., 11:54 UTC). A doesleonidaboot (13:51 UTC) továbbra is azt jelzi, hogy egyetlen build sem játszható; a lista élén VIctory-NVIDIA (26-30 FPS DLSS-sel, önbejelentett). Kisebb, nem igazolt frissítések a UFD Media oldalán: Leonida continuation 16-18 FPS, Flamingo kb. 9-10 FPS. Nincs hivatalos PC-bejelentés, új megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -383,6 +383,7 @@
     "https://www.take2games.com/ir/press-releases/"
   ],
   "analysis_limitations": [
+    "Könnyített futás (nov. 29., 13:54 UTC): a doesleonidaboot, gta6index, UFD Media és Take-Two közleménylista WebFetch-kivonatát olvastam; a többi forrás adata az előző elemzésből származik. A gta6index oldal adata nov. 28-i.",
     "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Take-Two oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik.",
     "A Rockstar Newswire ismét nem adott olvasható tartalmat; a Take-Two közleménylistát közvetlenül olvastam, de a közlemények teljes szövegét nem.",
     "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
@@ -929,7 +930,7 @@
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-29T11:54:16Z",
+        "checked_at": "2026-11-29T13:54:15Z",
         "source_date": "2026-11-29",
         "detail": "Oldal-időbélyeg 2026-11-29 11:51 UTC; nincs játszható projekt; VIctory-NVIDIA 84% (26-30 FPS DLSS), AnyXboxX 20-29, Vice-Tay 19-23, KLBF Lab v26.11.9 (nov. 29.); Leonida Vulkan-ág 6/8 szint; DMCA nov. 24."
       },
@@ -950,14 +951,14 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-29T11:54:16Z",
+        "checked_at": "2026-11-29T13:54:15Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T11:54:16Z",
+        "checked_at": "2026-11-29T13:54:15Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
       },
@@ -985,7 +986,7 @@
       {
         "url": "https://www.take2games.com/ir/press-releases/",
         "status": "ok",
-        "checked_at": "2026-11-29T11:54:16Z",
+        "checked_at": "2026-11-29T13:54:15Z",
         "source_date": "2026-11-20",
         "detail": "Legfrissebb közlemény nov. 20.; a címek nem említenek PC-verziót (a közlemények teljes szövege nem volt olvasható)."
       }
