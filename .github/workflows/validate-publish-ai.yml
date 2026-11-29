@@ -183,7 +183,7 @@ jobs:
         run: |
           import json, os
           from pathlib import Path
-          from datetime import datetime, timezone, timedelta
+          from datetime import date, datetime, timezone, timedelta
           from jsonschema import Draft202012Validator, FormatChecker
 
           def read(path):
@@ -215,12 +215,21 @@ jobs:
           for field in ('checked_at', 'analyzed_at'):
               if timestamp(data[field]) > now + timedelta(minutes=2):
                   errors.append(f'Jövőbeli időbélyeg: {field}')
+          checked = timestamp(data['checked_at'])
+          evidence_deadline = min(checked, now) + timedelta(minutes=2)
+
+          def dated_before_deadline(value):
+              if len(value) == 10:
+                  return date.fromisoformat(value) <= evidence_deadline.date()
+              return timestamp(value) <= evidence_deadline
+
           dash = data['dashboard_data']
           if dash['analysis_status'] == 'failed':
               errors.append('Sikertelen elemzés nem publikálható.')
           if not any(x['status'] in ('ok', 'partial') for x in dash['source_checks']):
               errors.append('Nincs elérhető vagy részben elérhető forrás.')
-          if not dash['project_metrics'] and not dash['external_estimates'] and dash['official_verification'] != 'confirmed':
+          if (not dash['project_metrics'] and not dash['external_estimates'] and not data['breakthrough_events']
+                  and dash['official_verification'] not in ('confirmed', 'checked_no_announcement')):
               errors.append('Nincs érdemi strukturált adat.')
           for m in dash['project_metrics']:
               lo, hi, avg = m['fps_min'], m['fps_max'], m['fps_average']
@@ -228,6 +237,16 @@ jobs:
                   errors.append(f"Fordított FPS-tartomány: {m['project']}")
               if avg is not None and ((lo is not None and avg < lo) or (hi is not None and avg > hi)):
                   errors.append(f"Az átlag kívül esik az FPS-tartományon: {m['project']}")
+              for field in ('observed_at', 'reported_at'):
+                  if m.get(field) and not dated_before_deadline(m[field]):
+                      errors.append(f"Jövőbeli mérési adat ({field}): {m['project']}")
+          for source in dash['source_checks']:
+              for field in ('checked_at', 'source_date'):
+                  if source.get(field) and not dated_before_deadline(source[field]):
+                      errors.append(f'Jövőbeli forrásadat ({field}): {source["url"]}')
+          for event in data['breakthrough_events']:
+              if event['idopont'] and not dated_before_deadline(event['idopont']):
+                  errors.append(f'Jövőbeli esemény: {event["id"]}')
           ids = [event['id'] for event in data['breakthrough_events']]
           if len(ids) != len(set(ids)):
               errors.append('Ismétlődő eseményazonosító.')
@@ -247,6 +266,7 @@ jobs:
           print('PASS: JSON-séma és alapvető tartalmi ellenőrzések.')
           print('Elemzés állapota:', dash['analysis_status'])
           print('Mérések:', len(dash['project_metrics']))
+          print('Mérési vagy közlési dátummal:', sum(bool(m['observed_at'] or m.get('reported_at')) for m in dash['project_metrics']))
           print('Forrásellenőrzések:', len(dash['source_checks']))
           print('A forrásállítások hitelességét ez a vizsgálat nem igazolja.')
       - name: Ellenőrzött adatfájl publikálása
@@ -255,12 +275,13 @@ jobs:
         run: |
           set -euo pipefail
           cp "$RUNNER_TEMP/ai_candidate.json" ai_analysis.json
-          git add -- ai_analysis.json
+          python scripts/bundle-analysis.py
+          git add -- ai_analysis.json ai_analysis.js
           if git diff --cached --quiet; then
             echo 'Nincs publikálandó változás.'
             exit 0
           fi
-          test "$(git diff --cached --name-only)" = 'ai_analysis.json'
+          test "$(git diff --cached --name-only)" = $'ai_analysis.js\nai_analysis.json'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Ellenőrzött AI-elemzés publikálása'

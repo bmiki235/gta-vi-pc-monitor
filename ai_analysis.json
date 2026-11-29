@@ -1,1000 +1,372 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T13:54:15Z",
-  "analyzed_at": "2026-11-29T13:54:15Z",
-  "data_changed": false,
-  "model": "claude-sonnet-5-5",
-  "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
-  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs: a Take-Two közleményeiben (legfrissebb nov. 20.) nincs PC-utalás.",
+  "model": "Codex · forrásaudit",
+  "checked_at": "2026-11-29T14:04:32Z",
+  "analyzed_at": "2026-11-29T14:04:32Z",
+  "data_changed": true,
+  "overall_status": "Új NVIDIA- és Linux/AMD-mérések, új KLBF tesztkiadás",
+  "executive_summary": "A november 29-i elsődleges közlésekben a VIctory-NVIDIA játékmenetben 25+ FPS-t ír RTX 5070-en, ray tracinggel és DLSS-sel. Az MJ26 Linux-fork RX 9070 XT-n Series S raszteres profilon 42–49 FPS-t, ray tracinggel 15–19 FPS-t közöl tipikusként. A KLBF Lab v26.11.13 előzetes kiadása az indítót javítja. A teljes kampányt és a tartós stabilitást igazoló független tesztet nem találtam az átnézett forrásokban.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés óta (nov. 29., 11:54 UTC). A doesleonidaboot (13:51 UTC) továbbra is azt jelzi, hogy egyetlen build sem játszható; a lista élén VIctory-NVIDIA (26-30 FPS DLSS-sel, önbejelentett). Kisebb, nem igazolt frissítések a UFD Media oldalán: Leonida continuation 16-18 FPS, Flamingo kb. 9-10 FPS. Nincs hivatalos PC-bejelentés, új megszűnés vagy előrejelzés."
+    "Javítás a korábbi előzetes kiadásokban előforduló indítóhibára. A fejlesztők a shader-előkészítésig tesztelték.",
+    "RX 9070 XT-n a Series S raszteres profil közölt tipikus tartománya 42–49 FPS, RT-vel 15–19 FPS. Series X profilon, RT-vel 9–14 FPS.",
+    "A kiadási jegyzet 25+ FPS-es eredményt közöl RTX 5070-en Series X profillal, DLSS-sel és ray tracinggel."
   ],
-  "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
+  "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
-    "Alacsony FPS (a legtöbb projekt 5-17 FPS)",
-    "Fekete árnyékok és hiányzó globális megvilágítás/ray tracing",
-    "Memórianövekedés hosszabb futás alatt, magas RAM/VRAM igény",
-    "Grafikus eszköz elvesztése és összeomlások",
-    "DMCA-kockázat a nyílt forrású projekteknél"
+    "Hosszú játékmenet alatt mért memóriahasználat és stabilitás.",
+    "A ray tracing teljesítményköltsége Linux/AMD alatt.",
+    "Kampányvégigjátszás és kontrollált, ismételhető tesztek hiánya."
   ],
   "technical_analysis": {
     "facts": [
-      "A trackerek szerint egyetlen projekt sem érte el a 20 FPS / 30 perc küszöböt hitelesen.",
-      "A gta6index szerint nincs 'végig játszható' vagy publikus kiadás.",
-      "A leggyorsabb jelentett szám (20-22 FPS) félméretű világ, beltér, kisebb konzolprofil mellett készült.",
-      "A trackerek adatai szinte kizárólag a projektek saját állításai.",
-      "A gta6index szerint a Vice-Tay 70 perces futása 12,9 FPS mediánt ért el, de a memóriahasználat 52,3 GB-ig nőtt és az FPS kb. 8-ra esett (önbejelentett).",
-      "A doesleonidaboot szerint a Vice-Tay 8 perces Series S benchmarkja 21,5 FPS mediánt ért el (önbejelentett, rövid futás); a 70 perces futásban a medián 12,9 FPS volt (gta6index).",
-      "A doesleonidaboot szerint a Vice-Tay 30 perces Series S munkamenetben 21,1 FPS mediánt ért el (p10-p90 19,1-23,2); a gta6index 70 perces futása 12,9 FPS mediánt és memórianövekedést mutat – a két adat eltérő teszt, nem vonható össze.",
-      "A doesleonidaboot szerint a VIctory javított városi utcákon 23-25 FPS-t ér el Series X profilon (RT ki); a gta6index ugyanezt a projektet 0,5-1 FPS-sel írja – eltérő build/teszt, nem vonható össze.",
-      "Az UFD Media szerint az AnyXboxX kb. 24 FPS mediánt ért el 14 perces, RTX 4070 Super, 1080p, RT nélküli munkamenetben (önbejelentett).",
-      "A doesleonidaboot szerint a ScarlettPort 18,9-22,0 FPS mediánt ért el egy RX-kártyán; az UFD Media szerint a 0.4.6 renderer után kb. 1 FPS – ellentmondó, külön mérések.",
-      "A doesleonidaboot szerint a VIctory-NVIDIA a nyitójelenetben és a hajós résznél 26-30 FPS-t ér el DLSS-sel, 2560x1440-en, RTX 5070-en (önbejelentett, időtartam nélkül; az UFD Media ugyanezt a projektet 20-22 FPS-sel írja félméretű renderrel).",
-      "A gta6index szerint a Vice-Tay 4K DLSS Quality mellett 26,72 renderelt FPS-t ért el RTX 4090-en (53,44 FPS 2× képkockagenerálással); egyforrású, reprodukcióra váró, önbejelentett adat; a 30 perces 1080p-s medián 21,1 FPS.",
-      "A gta6index szerint a Belobug (AMD) kb. 22 FPS-t ér el RX 7900 XTX-en, 1080p, RT ki; textúra-pop-in és kb. 30 GB RAM-használat jelentett.",
-      "A doesleonidaboot szerint a ScarlettPort RTX 3060-on a nem használt RT BVH-hívások kihagyásával 7,4-8,1-ről 12,2-13,6 FPS-re gyorsult (önbejelentett)."
+      "A VIctory-NVIDIA közölt értéke alsó határ, közölt átlag nélkül.",
+      "Az MJ26 dokumentuma külön oszlopban adja meg a tipikus és a legjobb FPS-t.",
+      "A KLBF v26.11.13 kiadási jegyzete az indító ellenőrzését írja le."
     ],
     "own_conclusions": [
-      "A projektek közötti kód- és technikaáramlás gyorsítja a fejlődést, de az FPS-ugrások nem reprodukált adatok.",
-      "A történetmód-működés (küldetések) nincs igazolva, ezért a teljes port még távoli.",
-      "A jogi lépések lassíthatják a nyílt fejlesztést.",
-      "A memórianövekedés (memóriaszivárgás-gyanú) továbbra is a hosszú, stabil futás fő akadálya; a 20 FPS küszöböt egyik hosszú futás sem érte el.",
-      "Ha a 30 perces, 21 FPS-es Vice-Tay futás reprodukálódik, az az első minimális játszhatósági küszöb körüli eredmény lenne; addig ez csak jelölt, nem igazolt mérföldkő.",
-      "A renderelési optimalizációk (pl. BVH-hívások kihagyása) és a forkok közötti rebase gyors, de egyelőre nem reprodukált FPS-javulást hoznak; a stabil, hosszú futás igazolása továbbra is hiányzik."
+      "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord."
     ]
   },
   "project_analysis": [
     {
-      "projekt": "VIctory és forkjai",
-      "allapot": "Irányítható, 1-17 FPS, fekete árnyékok",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+      "projekt": "VIctory-NVIDIA",
+      "allapot": "v2026.11.29.01. RTX 5070 12 GB, Series X, DLSS, RT: 25+ FPS a kiadás készítői szerint.",
+      "hitelesseg": "Közvetlen fejlesztői közlés"
     },
     {
-      "projekt": "XCL",
-      "allapot": "Világrenderelés, kb. 5 FPS",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+      "projekt": "MJ26 · Linux RDNA4",
+      "allapot": "RX 9070 XT, Proton GE és RADV. Series S raszter 42–49 FPS, Series S RT 15–19 FPS, Series X RT 9–14 FPS tipikusan.",
+      "hitelesseg": "Közvetlen fejlesztői közlés"
     },
     {
-      "projekt": "VItoriaBr",
-      "allapot": "Részben játszható, 4-6 FPS",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "projekt": "Vice-Tay / klbf-lab",
-      "allapot": "21,1 FPS medián 30 perces Series S munkamenetben (doesleonidaboot); 12,9 FPS medián 70 perces futásban, memórianövekedéssel, végén kb. 8 FPS (gta6index)",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "projekt": "Project Leonida",
-      "allapot": "Letiltva (DMCA), korábban nem vagy alig indult",
-      "hitelesseg": "Dokumentált fejlesztői eredmény"
-    },
-    {
-      "projekt": "KLBF Lab / ScarlettPort / Flamingo",
-      "allapot": "KLBF Lab: prológus és első küldetés, szabad barangolás 77 percben, 12-18,5 FPS (FSR/AMD); ScarlettPort kb. 4-5 FPS; Flamingo 9-14 FPS, hiányzó geometria",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "projekt": "AnyXboxX / ScarlettPort",
-      "allapot": "AnyXboxX: kb. 24 FPS medián 14 percen át (UFD), 20-29 FPS (doesleonidaboot); ScarlettPort: 0.5.x-ben RTX 3060-on 3,4-8 FPS (saját README), RX 9060 XT-n 22 FPS medián (közösségi jelentés)",
-      "hitelesseg": "Ellentmondásos"
-    },
-    {
-      "projekt": "ScarlettPort 0.5.x",
-      "allapot": "Nyilvános GitHub-kiadás (GPL), a README szerint 90%: menü, mentés, nyitó terület irányítható; NVIDIA-n 3-9 FPS, AMD RX 9060 XT-n 22 FPS medián (közösségi); cél 30 FPS; hosszú futás nincs rögzítve; saját játékfájl szükséges",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "projekt": "Belobug (VIctory-AMD)",
-      "allapot": "Kb. 22 FPS RX 7900 XTX-en, 1080p, RT ki; pop-in, kb. 30 GB RAM; az eredeti tároló offline, GPL-3.0 tükör él",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+      "projekt": "KLBF Lab",
+      "allapot": "v26.11.13 tesztkiadás javított indítóval. A shader-előkészítésig ellenőrizték, új játékmenetmérést ehhez nem közöltek.",
+      "hitelesseg": "Közvetlen fejlesztői közlés"
     }
   ],
-  "performance_records": [
-    {
-      "rekord": "Vice-Tay 30 perces kézi Series S munkamenet (doesleonidaboot)",
-      "ertek": "21,1 FPS medián (p10-p90 19,1-23,2; 1% low 17,0), 30 perc",
-      "tipus": "Tényleges játékmenet, önbejelentett; nem reprodukált",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Legmagasabb jelentett medián-FPS hosszú futásban (Vice-Tay)",
-      "ertek": "12,9 FPS medián, 70 perc",
-      "tipus": "Tényleges játékmenet, önbejelentett",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Legmagasabb jelentett pillanatnyi FPS (VIctory-NVIDIA)",
-      "ertek": "20-22 FPS beltérben",
-      "tipus": "Tényleges játékmenet, félméretű világ",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Nem ellenőrzött 25 FPS (CGBJ)",
-      "ertek": "25 FPS",
-      "tipus": "Harmadik fél által közvetített",
-      "hitelesseg": "Ellentmondásos"
-    },
-    {
-      "rekord": "Vice-Tay rövid Series S benchmark (doesleonidaboot)",
-      "ertek": "21,5 FPS medián, 8 perc",
-      "tipus": "Rövid benchmark, önbejelentett; nem hosszú stabil futás",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "VIctory javított városi utcák (doesleonidaboot)",
-      "ertek": "23-25 FPS, Series X profil, 1080p, RT ki",
-      "tipus": "Tényleges játékmenet, önbejelentett; időtartam nem ismert",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "ScarlettPort 0.5.2 (RX 9060 XT 16 GB, közösségi jelentés a README-ben; eteknix: kb. 20 FPS általában, kb. 7 FPS nyílt világban)",
-      "ertek": "22,0 FPS medián; RTX 3060-on 7-8 FPS a világban",
-      "tipus": "Tényleges játékmenet jelölt, időtartam nincs megadva; önbejelentett",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Vice-Tay 4K DLSS Quality (gta6index)",
-      "ertek": "26,72 renderelt FPS; 53,44 FPS 2× képkockagenerálással; RTX 4090, nov. 27.",
-      "tipus": "Tényleges játékmenet jelölt, upscaling és képkockagenerálás; időtartam nem ismert; önbejelentett, egyforrású",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    }
-  ],
-  "stability_records": [
-    {
-      "rekord": "Vice-Tay 30 perces munkamenet (doesleonidaboot)",
-      "ertek": "30 perc kézi játék, 21,1 FPS medián; összeomlásról nincs adat",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Leghosszabb jelentett futás (VItoriaBr)",
-      "ertek": "2 óra 12 perc folyamat-üzemidő (egyetlen példa; az FPS-adat nem köthető ehhez a futáshoz)",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "Vice-Tay",
-      "ertek": "70 perc, az FPS a végére kb. 8-ra esett, memória 52,3 GB (a korábbi 56 perces jelentés helyett)",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "rekord": "klbf-lab korábbi build",
-      "ertek": "77 perc kb. 5 FPS-sel",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    }
-  ],
-  "next_expected_milestone": "Független ellenőrzéssel igazolt, 20 FPS feletti, legalább 30 perces futás (a Vice-Tay önbejelentett adata ennek jelöltje). Időpont megbízhatóan nem adható meg.",
-  "external_forecasts": [
-    {
-      "forras": "UFD Media tracker",
-      "jelzes": "Jelenleg nincs előrejelzés; a korábbi AI-becslések (nov. 27 / nov. 30) eltűntek",
-      "megjegyzes": "Csak a GTA V (kb. 19 hónap) és RDR2 (kb. 1 év) precedenst említi.",
-      "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-    },
-    {
-      "forras": "gta6index.wiki",
-      "jelzes": "Nincs előrejelzés",
-      "megjegyzes": "Csak a GTA V (kb. 19 hónap) és RDR2 (kb. 1 év) precedenst említi.",
-      "url": "https://gta6index.wiki/pc/port-race/"
-    }
-  ],
+  "performance_records": [],
+  "stability_records": [],
+  "next_expected_milestone": "Dátumozott, megismételhető játékmenetmérés rögzített hardverrel, profillal, felbontással és futásidővel.",
+  "external_forecasts": [],
   "forecasts": {
     "reliable_forecast_possible": false,
-    "indoklas": "Az FPS- és stabilitási adatok önbejelentettek és ellentmondásosak, a trackerek előrejelzései gyakran változnak, így megbízható saját dátum vagy százalék nem adható. Minőségi megállapítás: a minimális játszhatóság (A) a legközelebbi cél, a B-E célokra nincs alap becslésre."
+    "indoklas": "A rendelkezésre álló mérésekből nem számítható megalapozott időpont."
   },
-  "forecast_changes": "Nincs változás: egyik forrás sem közöl előrejelzést; saját előrejelzés továbbra sem készíthető.",
+  "forecast_changes": "Az ellenőrzött forrásokból nincs megbízható új megjelenési becslés.",
   "breakthrough_events": [
     {
-      "id": "evt-2026-11-29-klbflab-v26-11-9",
-      "idopont": "2026-11-29",
-      "tipus": "Új fejlesztési mérföldkő",
-      "cim": "KLBF Lab: v26.11.9 stabil kiadás",
-      "leiras": "A doesleonidaboot szerint megjelent a KLBF Lab v26.11.9 stabil kiadása (16-20 FPS, 40 FPS képkockagenerálással, AMD). Az UFD Media 77 perces tesztmunkamenetet említ. Önbejelentett, független reprodukció nélkül.",
+      "id": "klbf-2026-11-29-v26-11-13",
+      "idopont": "2026-11-29T13:48:25Z",
+      "tipus": "Fejlesztői közlés",
+      "cim": "KLBF Lab v26.11.13 tesztkiadás",
+      "leiras": "Javítás a korábbi előzetes kiadásokban előforduló indítóhibára. A fejlesztők a shader-előkészítésig tesztelték.",
       "projekt": "KLBF Lab",
-      "jelentoseg": "Hosszabb futásról és stabil kiadásról szóló jelzés, de ellenőrizetlen; játszhatóságot nem igazol.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "KLBF Lab saját közlése, doesleonidaboot és UFD Media közvetítésével",
+      "jelentoseg": "Dátumozott kiadás és indítási javítás, külön játékmenetmérés nélkül.",
+      "hitelesseg": "Dokumentált fejlesztői közlés",
+      "eredeti_forras": "A projekt GitHub-oldala",
       "teljes_kepernyo_javaslat": false,
       "source_urls": [
-        "https://doesleonidaboot.com/",
-        "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+        "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.13"
       ]
     },
     {
-      "id": "evt-2026-11-27-vicetay-4k-dlss-26fps",
-      "idopont": "2026-11-27",
-      "tipus": "Új FPS-rekord",
-      "cim": "Vice-Tay: 26,7 FPS 4K DLSS mellett (önbejelentett)",
-      "leiras": "A gta6index szerint 26,72 renderelt FPS RTX 4090-en, 4K DLSS Quality; 2× képkockagenerálással 53,44 FPS. Egyforrású, reprodukálatlan, időtartam nélkül.",
-      "projekt": "Vice-Tay",
-      "jelentoseg": "Upscalinggel elért, a 20 FPS küszöböt meghaladó érték, de stabilitási és reprodukciós bizonyíték nélkül.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "Vice-Tay karbantartó saját közlése, a gta6index közvetítésével",
+      "id": "mj26-2026-11-29-linux-rdna4",
+      "idopont": "2026-11-29T11:18:42Z",
+      "tipus": "Fejlesztői közlés",
+      "cim": "Új Linux/AMD mérések Series S és Series X profilon",
+      "leiras": "RX 9070 XT-n a Series S raszteres profil közölt tipikus tartománya 42–49 FPS, RT-vel 15–19 FPS. Series X profilon, RT-vel 9–14 FPS.",
+      "projekt": "MJ26 · Linux RDNA4",
+      "jelentoseg": "Az eredmények profilonként külön értékelhetők. Független megismétlés nincs ellenőrizve.",
+      "hitelesseg": "Dokumentált fejlesztői közlés",
+      "eredeti_forras": "A projekt GitHub-oldala",
       "teljes_kepernyo_javaslat": false,
       "source_urls": [
-        "https://gta6index.wiki/pc/port-race/"
+        "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md"
       ]
     },
     {
-      "id": "evt-2026-11-27-scarlettport-public-release-0-5",
-      "idopont": "2026-11-27",
-      "tipus": "Új nyilvános kiadás",
-      "cim": "ScarlettPort: nyilvánosan letölthető, játékba induló port",
-      "leiras": "A GitHub-tároló és az eteknix szerint a ScarlettPort 0.5.x nyilvánosan elérhető, a menüig és a nyitó területig jut, de a teljesítmény alacsony (NVIDIA 3-9 FPS, AMD 22 FPS medián közösségi jelentés szerint). Saját játékfájl kell hozzá; a jogszerű tesztelhetőség nem igazolt. Nem játszható.",
-      "projekt": "ScarlettPort",
-      "jelentoseg": "Az első nyilvánosan hozzáférhető build, de a minimális játszhatósági célt (D) nem teljesíti igazoltan: nincs hosszú futás, az FPS-adat önbejelentett.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "ZigZagBoi1/ScarlettPort GitHub-tároló; az eteknix ezt közvetíti",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://github.com/ZigZagBoi1/ScarlettPort",
-        "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-27-victory-city-23-25fps",
-      "idopont": "2026-11-27",
-      "tipus": "Új FPS-rekord",
-      "cim": "VIctory: 23-25 FPS javított városi utcákon",
-      "leiras": "A doesleonidaboot szerint a patchelt VIctory városi utcákon 23-25 FPS-t ér el Series X profilon, RT nélkül. Önbejelentett, időtartam és reprodukció nélkül.",
-      "projekt": "VIctory",
-      "jelentoseg": "A minimális játszhatósági FPS-küszöb felett, de stabilitás és független ellenőrzés nélkül.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "VIctory projekt saját közlése, doesleonidaboot közvetítésével",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://doesleonidaboot.com/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-26-vicetay-30min-21fps",
-      "idopont": "2026-11-26",
-      "tipus": "Új stabilitási rekord",
-      "cim": "Vice-Tay: 21 FPS medián 30 perces játékmenetben",
-      "leiras": "A doesleonidaboot szerint 30 perces kézi Series S munkamenet 21,1 FPS mediánnal. Önbejelentett, független reprodukció nélkül; ellentmond a 70 perces, 12,9 FPS-es mérésnek.",
-      "projekt": "Vice-Tay",
-      "jelentoseg": "Nyers értéke eléri a minimális játszhatósági küszöböt, de ellenőrizetlen.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "Vice-Tay projekt saját közlése, doesleonidaboot közvetítésével",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://doesleonidaboot.com/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-26-ufd-forecast-withdrawn",
-      "idopont": "2026-11-26",
-      "tipus": "Jelentős előrejelzés-változás",
-      "cim": "Az UFD Media visszavonta valószínűségi becsléseit",
-      "leiras": "A tracker már nem közöl százalékos esélyt a minimális játszhatóságra; csak történelmi precedenst említ.",
-      "projekt": "Általános",
-      "jelentoseg": "A külső időzítési várakozások gyengülnek; megbízható határidő nem adható.",
-      "hitelesseg": "Dokumentált fejlesztői eredmény",
-      "eredeti_forras": "UFD Media tracker",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-24-leonida-takedown",
-      "idopont": "2026-11-24",
-      "tipus": "Fontos projekt megszűnése",
-      "cim": "Project Leonida leállt a Take-Two DMCA-kérelem után",
-      "leiras": "A GitHub Take-Two értesítés alapján letiltotta az eredeti Leonida tárolót és forkjait. GPL-3.0 alapú különálló forkok egyelőre elérhetők.",
-      "projekt": "Project Leonida",
-      "jelentoseg": "Jogi nyomás jele a nyílt forrású portprojektekre; több tároló azóta elérhetetlen.",
-      "hitelesseg": "Dokumentált fejlesztői eredmény",
-      "eredeti_forras": "GitHub / Take-Two értesítés, tracker oldalak beszámolói alapján",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://doesleonidaboot.com/",
-        "https://gta6index.wiki/pc/port-race/",
-        "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-26-vitoriabr-parts-playable",
-      "idopont": "2026-11-26",
-      "tipus": "Új fejlesztési mérföldkő",
-      "cim": "VItoriaBr 'részben játszható' szintre lépett",
-      "leiras": "A gta6index szerint a projekt 4-6 FPS-sel fut, kísérleti buildben 22 FPS a legjobb nyílt világbeli mérés. Önbejelentett adat.",
-      "projekt": "VItoriaBr",
-      "jelentoseg": "Haladás, de a minimális játszhatósági cél nem teljesült megerősítve.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "VItoriaBr projekt saját közlése",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://gta6index.wiki/pc/port-race/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-25-victory-fork-controllable",
-      "idopont": "2026-11-25",
-      "tipus": "Első irányítható játékmenet",
-      "cim": "A victory-fork irányítható állapotba jutott",
-      "leiras": "Nyitó átvezető végigfut, mentés és betöltés működik; az árnyékok feketék, 2,5-4 FPS.",
-      "projekt": "victory-fork",
-      "jelentoseg": "Első irányítható állapot egy vezető forkban, de használhatatlanul alacsony FPS.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "fxceless/victory-fork, a gta6index beszámolója alapján",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://gta6index.wiki/pc/port-race/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-27-victory-nvidia-26-30fps-dlss",
-      "idopont": "2026-11-27T16:51:00Z",
-      "tipus": "Új FPS-rekord",
-      "cim": "VIctory-NVIDIA: 26-30 FPS DLSS-sel (önbejelentett)",
-      "leiras": "A doesleonidaboot szerint a nyitójelenetben és a hajós résznél 26-30 FPS, 1440p, RTX 5070, DLSS. Időtartam és reprodukció nélkül; nem stabil játékmenet-bizonyíték.",
+      "id": "victory-nvidia-2026-11-29-01",
+      "idopont": "2026-11-29T08:27:17Z",
+      "tipus": "Fejlesztői közlés",
+      "cim": "VIctory-NVIDIA v2026.11.29.01",
+      "leiras": "A kiadási jegyzet 25+ FPS-es eredményt közöl RTX 5070-en Series X profillal, DLSS-sel és ray tracinggel.",
       "projekt": "VIctory-NVIDIA",
-      "jelentoseg": "Elvi FPS-csúcs a trackeren, de upscalinggel, rövid jelenetekben, ellenőrzés nélkül.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "doesleonidaboot.com ranglista (a projekt saját állítása)",
+      "jelentoseg": "A fejlesztő által közölt érték hosszabb futás és független mérés nélkül.",
+      "hitelesseg": "Dokumentált fejlesztői közlés",
+      "eredeti_forras": "A projekt GitHub-oldala",
       "teljes_kepernyo_javaslat": false,
       "source_urls": [
-        "https://doesleonidaboot.com/"
-      ]
-    },
-    {
-      "id": "evt-2026-11-27-scarlettport-bvh-12fps",
-      "idopont": "2026-11-27",
-      "tipus": "Új FPS-rekord",
-      "cim": "ScarlettPort: 12-14 FPS RTX 3060-on a BVH-optimalizálás után",
-      "leiras": "A doesleonidaboot szerint a felesleges ray tracing BVH-hívások kihagyása 7,4-8,1 FPS-ről 12,2-13,6 FPS-re emelte a teljesítményt RTX 3060 12 GB-on, megvilágított prológusban. Önbejelentett, időtartam nélkül.",
-      "projekt": "ScarlettPort",
-      "jelentoseg": "Mérsékelt, de a legolcsóbb hardveren látványos gyorsulás; a 20 FPS küszöbtől még távol van, stabilitási adat nincs.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás",
-      "eredeti_forras": "ScarlettPort fejlesztői közlés, doesleonidaboot közvetítésével",
-      "teljes_kepernyo_javaslat": false,
-      "source_urls": [
-        "https://doesleonidaboot.com/"
+        "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01"
       ]
     }
   ],
-  "official_pc_status": "A Take-Two befektetői közleményeit közvetlenül ellenőriztem (legfrissebb nov. 20., a konzolos megjelenésről): GTA VI PC-verziót nem említenek. A Rockstar Newswire-t ebben a futásban nem olvastam, ezért a Rockstar-oldali státusz nem ellenőrzött; a trackerek sem említenek hivatalos PC-bejelentést.",
-  "cloud_gaming_status": "Hivatalos felhőalapú vagy konzol nélküli PC-s lehetőségről nincs ellenőrzött információ.",
-  "confidence": "Alacsony-közepes: az adatok többsége önbejelentett és egymásnak részben ellentmond.",
+  "official_pc_status": "A Rockstar platformtájékoztatója PS5-öt és Xbox Series X|S-t sorol. A GTA VI Newswire-hírfolyamban és a megnyitott Take-Two-közleményben nem találtam natív PC-kiadási bejelentést.",
+  "cloud_gaming_status": "Az Xbox Cloud Gaming Xbox One és Xbox Series X|S konzolon dokumentált. PC-n a Microsoft az Xbox alkalmazáson keresztüli Remote Playt írja le, saját Xbox Series X|S konzolról. A GTA VI magyarországi, konzol nélküli PC-s streamelését külön nem sikerült megerősíteni.",
+  "confidence": "A kiadások és az idézett platformközlések ellenőrizhetők. A teljesítményadatok a projektek saját mérései.",
   "source_health": {
-    "https://vuyp.github.io/gta6-pc-race/": "ok",
-    "https://portwatch-vi.xyz/": "partial",
-    "https://doesleonidaboot.com/": "ok",
-    "https://gta6recomp.com/": "ok",
-    "https://sixonpc.com/": "no_data",
-    "https://gta6index.wiki/pc/port-race/": "ok",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01": "ok",
+    "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md": "ok",
+    "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.13": "ok",
+    "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9": "ok",
+    "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md": "ok",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions": "ok",
+    "https://www.rockstargames.com/newswire?tag=vi": "ok",
+    "https://ir.take2games.com/node/32311": "ok",
+    "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "ok",
+    "https://portwatch-vi.xyz/data/tracker.json": "ok",
+    "https://doesleonidaboot.com/api/snapshot": "ok",
+    "https://gta6-port-timeline.vercel.app/data/timeline.json": "ok",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/": "ok",
-    "https://www.rockstargames.com/newswire": "no_data",
-    "https://github.com/ZigZagBoi1/ScarlettPort": "ok",
-    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/": "ok",
-    "https://www.take2games.com/ir/press-releases/": "ok"
+    "https://gtapcport.org/": "ok",
+    "https://vuyp.github.io/gta6-pc-race/": "no_data"
   },
   "sources": [
-    "https://portwatch-vi.xyz/",
-    "https://gta6recomp.com/",
-    "https://doesleonidaboot.com/",
-    "https://sixonpc.com/",
-    "https://gta6index.wiki/pc/port-race/",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
+    "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md",
+    "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.13",
+    "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9",
+    "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md",
+    "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+    "https://www.rockstargames.com/newswire?tag=vi",
+    "https://ir.take2games.com/node/32311",
+    "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+    "https://portwatch-vi.xyz/data/tracker.json",
+    "https://doesleonidaboot.com/api/snapshot",
+    "https://gta6-port-timeline.vercel.app/data/timeline.json",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
-    "https://vuyp.github.io/gta6-pc-race/",
-    "https://www.rockstargames.com/newswire",
-    "https://github.com/ZigZagBoi1/ScarlettPort",
-    "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/",
-    "https://www.take2games.com/ir/press-releases/"
+    "https://gtapcport.org/",
+    "https://vuyp.github.io/gta6-pc-race/"
   ],
   "analysis_limitations": [
-    "Könnyített futás (nov. 29., 13:54 UTC): a doesleonidaboot, gta6index, UFD Media és Take-Two közleménylista WebFetch-kivonatát olvastam; a többi forrás adata az előző elemzésből származik. A gta6index oldal adata nov. 28-i.",
-    "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Take-Two oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik.",
-    "A Rockstar Newswire ismét nem adott olvasható tartalmat; a Take-Two közleménylistát közvetlenül olvastam, de a közlemények teljes szövegét nem.",
-    "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
-    "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
-    "A teljes 1.1-es sémavalidálás csak akkor történt meg, ha a jsonschema modul elérhető volt; ellenkező esetben a JSON szintaxisát és a kötelező mezőket ellenőriztem.",
-    "Forrásdátumok és mérések pontatlanok lehetnek; a trackerek eltérő számokat közölnek ugyanarra a projektre.",
-    "A ScarlettPort tárolót és az eteknix cikket csak korábbi WebFetch-kivonatként ismerem; letöltés, futtatás és kódellenőrzés nem történt.",
-    "A portwatch-vi.xyz oldalon az adatok JavaScript-tel töltődnek (tracker.json); ezt ez a futás nem olvasta közvetlenül.",
-    "A jsonschema modul nem érhető el; a JSON szintaxisát és a kötelező mezőket ellenőriztem."
+    "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
+    "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem."
   ],
   "dashboard_data": {
-    "analysis_status": "partial",
+    "analysis_status": "ok",
     "project_metrics": [
       {
-        "project": "Vice-Tay",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 15.2,
-        "duration_minutes": 56,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "UFD Media szerint: RTX 4090; a szerző saját naplója, egyetlen futás; az FPS ~20-ról 10 alá esett",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "Vice-Tay",
-        "fps_min": null,
-        "fps_max": null,
+        "project": "MJ26 · Series S raszter",
+        "fps_min": 42,
+        "fps_max": 49,
         "fps_average": null,
-        "duration_minutes": 70,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "gta6index szerint: Series S profil, 12,9 FPS medián, memória 52,3 GB-ig nőtt, a végén kb. 8 FPS; önbejelentett, egyetlen futás. A UFD-féle 56 perces, 15,2 FPS átlagú mérés külön adat.",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "klbf-lab",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 14.0,
-        "duration_minutes": 37,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "Radeon RX 9070 XT; a futás még tartott a jelentéskor",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "VIctory-7900XTX",
-        "fps_min": 13,
-        "fps_max": 17,
-        "fps_average": null,
-        "duration_minutes": 41,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "Radeon RX 7900 XTX; városi utca; a 41 perces adat azóta eltűnt a README-ből",
-        "end_reason": null,
-        "evidence_level": "ellentmondásos",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "VItoriaBr",
-        "fps_min": 4,
-        "fps_max": 6,
-        "fps_average": null,
+        "fps_median": null,
         "duration_minutes": null,
         "measurement_context": "gameplay",
         "frame_generation": null,
-        "test_conditions": "RTX 5060 Ti, 1080p, alapbeállítás; kísérleti buildben legjobb 22 FPS nyílt világban",
+        "test_conditions": "Linux, RX 9070 XT. Tipikus tartomány Series S raszteres profilon. A táblázat a legjobb ötperces futásértéket külön közli.",
         "end_reason": null,
-        "evidence_level": "önbejelentett",
+        "evidence_level": "dokumentált fejlesztői",
         "source_urls": [
-          "https://gta6index.wiki/pc/port-race/",
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+          "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md"
         ],
-        "observed_at": null
+        "observed_at": null,
+        "reported_at": "2026-11-29T11:18:42Z"
+      },
+      {
+        "project": "MJ26 · Series S RT",
+        "fps_min": 15,
+        "fps_max": 19,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": null,
+        "test_conditions": "Linux, RX 9070 XT. Tipikus tartomány Series S profilon ray tracinggel. A közölt legjobb érték 25,6 FPS.",
+        "end_reason": null,
+        "evidence_level": "dokumentált fejlesztői",
+        "source_urls": [
+          "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29T11:18:42Z"
+      },
+      {
+        "project": "MJ26 · Series X RT",
+        "fps_min": 9,
+        "fps_max": 14,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": null,
+        "test_conditions": "Linux, RX 9070 XT. Tipikus tartomány Series X profilon ray tracinggel. A közölt legjobb érték 18,4 FPS.",
+        "end_reason": null,
+        "evidence_level": "dokumentált fejlesztői",
+        "source_urls": [
+          "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29T11:18:42Z"
       },
       {
         "project": "VIctory-NVIDIA",
-        "fps_min": 20,
-        "fps_max": 22,
+        "fps_min": 25,
+        "fps_max": null,
         "fps_average": null,
+        "fps_median": null,
         "duration_minutes": null,
         "measurement_context": "gameplay",
         "frame_generation": null,
-        "test_conditions": "Beltéri jelenet, félméretű világ, kisebb konzolprofil",
+        "test_conditions": "v2026.11.29.01, RTX 5070 12 GB, Series X, DLSS és bekapcsolt ray tracing. A fejlesztői jegyzet játékmenetben 25+ FPS-t ír.",
         "end_reason": null,
-        "evidence_level": "önbejelentett",
+        "evidence_level": "dokumentált fejlesztői",
         "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+          "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01"
         ],
-        "observed_at": null
+        "observed_at": null,
+        "reported_at": "2026-11-29T08:27:17Z"
       },
       {
-        "project": "XCL",
+        "project": "MJ26 · ötperces RT-futás",
         "fps_min": null,
         "fps_max": null,
-        "fps_average": 5,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "Világrenderelés; a fejlesztő jelentése",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": "2026-11-25T06:23:00Z"
-      },
-      {
-        "project": "victory-fork",
-        "fps_min": 2.5,
-        "fps_max": 4,
         "fps_average": null,
-        "duration_minutes": null,
+        "fps_median": null,
+        "duration_minutes": 5,
         "measurement_context": "gameplay",
         "frame_generation": null,
-        "test_conditions": "gta6index szerint: RTX 4070, első jelenet/szoba; fekete árnyékok. Külön mérés.",
+        "test_conditions": "Linux, RX 9070 XT, Series S, ray tracing. A mérési táblázat az ötperces futáshoz 25,6 FPS-et közöl legjobb értékként; külön szerepel a tipikus 15–19 FPS.",
         "end_reason": null,
-        "evidence_level": "önbejelentett",
+        "evidence_level": "dokumentált fejlesztői",
         "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
+          "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md"
         ],
-        "observed_at": "2026-11-25T07:30:00Z"
-      },
-      {
-        "project": "victory-fork",
-        "fps_min": 8,
-        "fps_max": 9.5,
-        "fps_average": null,
-        "duration_minutes": 49,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "UFD Media szerint: első hajós küldetés; 49 perc után grafikus eszköz elvesztése. Külön mérés, nem kapcsolható a gta6index adataihoz.",
-        "end_reason": "grafikus eszköz elvesztése 49 perc után",
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "AnyXboxX",
-        "fps_min": 1,
-        "fps_max": 17,
-        "fps_average": null,
-        "duration_minutes": 45,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "UFD Media szerint: 14-17 FPS, a világ streamelésekor 1-6 FPS; 32 GB RAM, 12 GB VRAM; 45 perces futás másodkézből relayelve. Külön mérés, az összetartozás a 13 perces összeomlással nem állapítható meg.",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "AnyXboxX",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 2,
-        "duration_minutes": 13,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "gta6index szerint: kb. 2 FPS, egy közreműködő jelentése naplózott mérés nélkül; kb. 13 perc után grafikus eszköz hibája. Külön mérés, nem kapcsolható a 45 perces futáshoz.",
-        "end_reason": "grafikus eszköz hibája kb. 13 perc után",
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "Vice-Tay",
-        "fps_min": 18,
-        "fps_max": 24,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: RTX 4090; külön, rövid Series S benchmark 21,5 FPS medián 8 percen át; önbejelentett",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
+        "observed_at": null,
+        "reported_at": "2026-11-29T11:18:42Z"
       },
       {
         "project": "Vice-Tay",
         "fps_min": null,
         "fps_max": null,
-        "fps_average": 21.1,
+        "fps_average": null,
+        "fps_median": 21.1,
         "duration_minutes": 30,
         "measurement_context": "gameplay",
         "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: kézi, Series S profil, medián 21,1 FPS (p10-p90 19,1-23,2; 1% low 17,0); önbejelentett, külön mérés",
+        "test_conditions": "RTX 4090, Series S, bc090416 build. A november 26-i kézi tesztben a prológustól az első hajós szakaszon át a szigetig jutottak. A 19,1/23,2 FPS a minta P10/P90 értéke.",
         "end_reason": null,
-        "evidence_level": "önbejelentett",
+        "evidence_level": "dokumentált fejlesztői",
         "source_urls": [
-          "https://doesleonidaboot.com/"
+          "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md"
         ],
-        "observed_at": null
-      },
-      {
-        "project": "AnyXboxX",
-        "fps_min": 20,
-        "fps_max": 29,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint (23:51 UTC): 20-29 FPS, világ; önbejelentett, hardver nem megadott, ellentmond az UFD/gta6index adatainak",
-        "end_reason": null,
-        "evidence_level": "ellentmondásos",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "VIctory-7900XTX",
-        "fps_min": 23,
-        "fps_max": 25,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: javított városi utcák, Series X profil, 1080p, RT ki; önbejelentett, időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "AnyXboxX",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 24,
-        "duration_minutes": 14,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "UFD Media szerint: medián ~24 FPS, nyílt világ, 1080p, RTX 4070 Super, RT ki; önbejelentett, külön mérés",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": 18.9,
-        "fps_max": 22.0,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint (09:51 UTC): medián 22,0 FPS RX 9060 XT-n, RTX 3060-on 7-8 FPS; az UFD szerint 0.4.6 után kb. 1 FPS (RTX 3060); ellentmondásos",
-        "end_reason": null,
-        "evidence_level": "ellentmondásos",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 3.4,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "Saját README szerint: 0.5.0, RTX 3060 12 GB, Ryzen 5 5600X, világ; mediánkocka 664 ms; önbejelentett",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://github.com/ZigZagBoi1/ScarlettPort"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": 7,
-        "fps_max": 8,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "Saját README szerint: 0.5.2, RTX 3060, meleg gyorsítótár, Series S profil, világ; önbejelentett",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://github.com/ZigZagBoi1/ScarlettPort"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 22.0,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "README-ben közölt közösségi jelentés: 0.5.2, RX 9060 XT 16 GB, medián; felbontás, beállítás és időtartam nem ismert; nem a projekt mérése",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://github.com/ZigZagBoi1/ScarlettPort"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 12.8,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "README-ben közölt közösségi jelentés: 0.5.3, RTX 5070 Ti, börtönjelenet átlag; időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://github.com/ZigZagBoi1/ScarlettPort"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "VIctory-NVIDIA",
-        "fps_min": 26,
-        "fps_max": 30,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: nyitójelenet és hajós rész, 2560x1440, RTX 5070, DLSS (upscaling; képkockagenerálás nem ismert); önbejelentett, időtartam nem ismert, külön mérés az UFD-féle 20-22 FPS-től",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": "2026-11-27T16:51:00Z"
-      },
-      {
-        "project": "Vice-Tay",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 26.72,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": false,
-        "test_conditions": "gta6index szerint: RTX 4090, 4K DLSS Quality, renderelt FPS (képkockagenerálás nélkül); egyforrású, reprodukcióra vár",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": "2026-11-27T00:00:00Z"
-      },
-      {
-        "project": "Vice-Tay",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 53.44,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": true,
-        "test_conditions": "gta6index szerint: ugyanaz a 4K DLSS Quality mérés 2× képkockagenerálással; nem valódi renderelt FPS",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": "2026-11-27T00:00:00Z"
-      },
-      {
-        "project": "Belobug",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 22,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "gta6index szerint: RX 7900 XTX, 1080p, Series S profil, RT ki; Series X profilon kb. 19 FPS; időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": "2026-11-26T00:00:00Z"
-      },
-      {
-        "project": "victory-fork",
-        "fps_min": 10,
-        "fps_max": 12.6,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "gta6index szerint: RTX 4070 12 GB, 1080p, RT be (nov. 27.); külön mérés a korábbi adatoktól",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://gta6index.wiki/pc/port-race/"
-        ],
-        "observed_at": "2026-11-27T00:00:00Z"
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": 12.2,
-        "fps_max": 13.6,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: RTX 3060 12 GB, RT BVH-hívások kihagyása után (előtte 7,4-8,1 FPS); önbejelentett",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "ScarlettPort",
-        "fps_min": 12.2,
-        "fps_max": 13.6,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: RTX 3060 12 GB, megvilágított prológus, BVH-hívások kihagyása után; a korábbi érték 7,4-8,1 FPS. Egyetlen forrás, nem reprodukált.",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "KLBF Lab",
-        "fps_min": 16,
-        "fps_max": 18.5,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: nyílt világ, AMD, FSR upscaling (v26.11.4); önbejelentett, időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "victory-fork",
-        "fps_min": 8,
-        "fps_max": 17,
-        "fps_average": null,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "doesleonidaboot szerint: nyílt világ, RT alapból bekapcsolva; önbejelentett, hardver és időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "AnyXboxX",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": 58,
-        "duration_minutes": null,
-        "measurement_context": "gameplay",
-        "frame_generation": true,
-        "test_conditions": "doesleonidaboot szerint: képkockagenerálással elért érték (a renderelt tartomány 20-29 FPS); önbejelentett, hardver és időtartam nem ismert",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://doesleonidaboot.com/"
-        ],
-        "observed_at": null
-      },
-      {
-        "project": "KLBF Lab",
-        "fps_min": null,
-        "fps_max": null,
-        "fps_average": null,
-        "duration_minutes": 77,
-        "measurement_context": "gameplay",
-        "frame_generation": null,
-        "test_conditions": "UFD Media szerint 77 perces tesztmunkamenet (prológus, első küldetés, szabad barangolás); az FPS-adat (kb. 16 alap, kb. 30 képkockagenerálással, RX 9070 XT) nem köthető biztosan ehhez a futáshoz",
-        "end_reason": null,
-        "evidence_level": "önbejelentett",
-        "source_urls": [
-          "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
-        ],
-        "observed_at": null
+        "observed_at": "2026-11-26",
+        "reported_at": "2026-11-27T05:56:06Z"
       }
     ],
     "external_estimates": [],
     "source_checks": [
       {
-        "url": "https://vuyp.github.io/gta6-pc-race/",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
         "status": "ok",
-        "checked_at": "2026-11-28T11:54:26Z",
-        "source_date": "2026-11-28",
-        "detail": "A ranglista olvasható (állapot: 2026-11-28 00:17 UTC); a Vice-Tayt 7. szinten (játszható) jelöli saját közlés alapján, független ellenőrzés nélkül; előrejelzést nem közöl. A fetch-kivonat 100 000 karakterig terjedt, az oldal többi része nem lett olvasva."
-      },
-      {
-        "url": "https://portwatch-vi.xyz/",
-        "status": "partial",
-        "checked_at": "2026-11-29T04:54:02Z",
+        "checked_at": "2026-11-29T14:04:32Z",
         "source_date": "2026-11-29",
-        "detail": "Az oldal \"Nem még\" választ ad, a részletes adatok JavaScript-ből töltődnek; ezt nem sikerült kiolvasni."
+        "detail": "A v2026.11.29.01 kiadási jegyzete 25+ FPS-t közöl játékmenetben RTX 5070 12 GB-on, Series X profillal, ray tracinggel és DLSS-sel. Időtartamot és átlagot itt nem ad meg."
       },
       {
-        "url": "https://doesleonidaboot.com/",
+        "url": "https://github.com/MJ26gaming/victory-rdna4-linux-rt-MJ26/blob/e569735e5f553e6bad03b151a3a555ef14416b79/README.md",
         "status": "ok",
-        "checked_at": "2026-11-29T13:54:15Z",
+        "checked_at": "2026-11-29T14:04:32Z",
         "source_date": "2026-11-29",
-        "detail": "Oldal-időbélyeg 2026-11-29 11:51 UTC; nincs játszható projekt; VIctory-NVIDIA 84% (26-30 FPS DLSS), AnyXboxX 20-29, Vice-Tay 19-23, KLBF Lab v26.11.9 (nov. 29.); Leonida Vulkan-ág 6/8 szint; DMCA nov. 24."
+        "detail": "A rögzített README külön közli a tipikus FPS-t és egy ötperces futás legjobb értékeit Linuxon, RX 9070 XT-n."
       },
       {
-        "url": "https://gta6recomp.com/",
+        "url": "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.13",
         "status": "ok",
-        "checked_at": "2026-11-27T12:59:42Z",
-        "source_date": null,
-        "detail": "Nincs játszható build; a megjelölt 60+ FPS csak cél; nincs dátum vagy mérés."
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "A v26.11.13 előzetes tesztkiadás az indító két hibáját célozza. A közölt ellenőrzés a shader-előkészítésig tartott."
       },
       {
-        "url": "https://sixonpc.com/",
-        "status": "no_data",
-        "checked_at": null,
-        "source_date": null,
-        "detail": "Csak az oldal címe volt olvasható."
-      },
-      {
-        "url": "https://gta6index.wiki/pc/port-race/",
+        "url": "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9",
         "status": "ok",
-        "checked_at": "2026-11-29T13:54:15Z",
-        "source_date": "2026-11-28",
-        "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "A v26.11.9 kiadás a shader-előkészítés kihagyását akadályozza meg."
+      },
+      {
+        "url": "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-27",
+        "detail": "A november 26-i build régebbi mérési naplója, 21,1 FPS mediánnal. Referencia a korábbi adatokhoz."
+      },
+      {
+        "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-18",
+        "detail": "A felsorolt natív platformok a PS5 és az Xbox Series X|S. A tájékoztató a konzolos felhőjátékra és a Remote Playre is kitér."
+      },
+      {
+        "url": "https://www.rockstargames.com/newswire?tag=vi",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-23",
+        "detail": "A közvetlen GTA VI hírfolyamban ellenőrzött közlések között nem találtam natív PC-kiadási bejelentést."
+      },
+      {
+        "url": "https://ir.take2games.com/node/32311",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-06-24",
+        "detail": "A Take-Two közleménye PS5-öt és Xbox Series X|S-t nevez meg."
+      },
+      {
+        "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-23",
+        "detail": "A Microsoft Xbox One és Xbox Series X|S konzolon dokumentálja a Cloud Gaminget. A PC-s Remote Play saját Xbox Series X|S konzolról streamel az Xbox alkalmazásba."
+      },
+      {
+        "url": "https://portwatch-vi.xyz/data/tracker.json",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "A weboldalt kiszolgáló JSON november 29. 13:14 UTC állapotot és 45 bejegyzést tartalmaz. A projektértékelések dátuma ettől eltérhet."
+      },
+      {
+        "url": "https://doesleonidaboot.com/api/snapshot",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "A strukturált pillanatkép a VIctory-NVIDIA-t jelöli vezetőnek, saját mérföldkövekkel és közösségi állításokkal."
+      },
+      {
+        "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "Kiegészítő eseménynapló, forráslinkekkel és hitelességi jelöléssel."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T13:54:15Z",
-        "source_date": "2026-11-27",
-        "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "Szerkesztett projektkövető, amely jelöli a saját fejlesztői beszámolókat."
       },
       {
-        "url": "https://www.rockstargames.com/newswire",
+        "url": "https://gtapcport.org/",
+        "status": "ok",
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-29",
+        "detail": "További projektek és elsődleges hivatkozások felderítésére ellenőrizve."
+      },
+      {
+        "url": "https://vuyp.github.io/gta6-pc-race/",
         "status": "no_data",
-        "checked_at": "2026-11-29T11:54:16Z",
-        "source_date": null,
-        "detail": "A Newswire oldalon nem volt olvasható tartalom; a Rockstar hivatalos státuszát nem sikerült közvetlenül ellenőrizni."
-      },
-      {
-        "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-        "status": "ok",
-        "checked_at": "2026-11-29T05:54:19Z",
-        "source_date": null,
-        "detail": "README: 90%, 0.5.8 változásnapló, cél 30 FPS; saját mérés kb. 7-8 FPS (RTX 3060, 0.5.2), közösségi 3-22 FPS; Playable nem igazolt; letiltási értesítés nincs."
-      },
-      {
-        "url": "https://www.eteknix.com/first-unofficial-gta-vi-port-available-for-download-on-pc/",
-        "status": "ok",
-        "checked_at": "2026-11-27T13:00:44Z",
-        "source_date": "2026-11-27",
-        "detail": "Másodlagos beszámoló a ScarlettPort 0.5.2-ről: kb. 20 FPS általában, kb. 7 FPS a nyílt világban RX 9060 XT-n; tesztelő és beállítások nem ismertek."
-      },
-      {
-        "url": "https://www.take2games.com/ir/press-releases/",
-        "status": "ok",
-        "checked_at": "2026-11-29T13:54:15Z",
-        "source_date": "2026-11-20",
-        "detail": "Legfrissebb közlemény nov. 20.; a címek nem említenek PC-verziót (a közlemények teljes szövege nem volt olvasható)."
+        "checked_at": "2026-11-29T14:04:32Z",
+        "source_date": "2026-11-28",
+        "detail": "Archivált tracker. Utolsó adatgyűjtés november 28. 00:17 UTC."
       }
     ],
-    "official_verification": "inconclusive",
+    "official_verification": "checked_no_announcement",
     "official_source_urls": [
-      "https://www.rockstargames.com/newswire",
-      "https://www.take2games.com/ir/press-releases/"
+      "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
+      "https://www.rockstargames.com/newswire?tag=vi",
+      "https://ir.take2games.com/node/32311",
+      "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
     ]
   }
 }

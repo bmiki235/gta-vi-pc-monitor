@@ -366,6 +366,10 @@
                 ],
                 "minimum": 0
               },
+              "fps_median": {
+                "type": ["number", "null"],
+                "minimum": 0
+              },
               "duration_minutes": {
                 "type": [
                   "number",
@@ -422,7 +426,20 @@
                   "string",
                   "null"
                 ],
-                "format": "date-time"
+                "anyOf": [
+                  {"type": "null"},
+                  {"format": "date"},
+                  {"format": "date-time"}
+                ]
+              },
+              "reported_at": {
+                "description": "Az adott mérés vagy teszteredmény eredeti közlésének dátuma, a lekérés időpontjától függetlenül.",
+                "type": ["string", "null"],
+                "anyOf": [
+                  {"type": "null"},
+                  {"format": "date"},
+                  {"format": "date-time"}
+                ]
               }
             },
             "required": [

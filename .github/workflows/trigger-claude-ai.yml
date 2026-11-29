@@ -90,7 +90,15 @@ jobs:
             exit 1
           fi
           [[ "$MONITOR_RUN_ID" =~ ^[0-9a-f]{32}$ ]] || exit 1
-          payload=$(jq -cn --arg text "monitor_run_id=$MONITOR_RUN_ID" '{text:$text}')
+          instructions=$(cat <<'EOF'
+          A repó README-jének „AI-jelentés és frissesség” szakaszát kövesd.
+          Ellenőrizd a közvetlen PortWatch JSON-t, a Does Leonida Boot snapshotot és az idővonal JSON-ját. A GTA VI PC Race archivált.
+          A lényeges új méréshez keresd meg és olvasd el a projekt eredeti kiadási jegyzetét, mérési naplóját vagy issue-ját. Ha a felsorolt trackerek nem adnak friss, ellenőrizhető nyomot, keress új, független forrásokat és azok eredeti hivatkozásait.
+          A futási időhöz a tényleges UTC órát, a méréshez az eredeti mért időt (observed_at), a közléshez a forrás időbélyegét (reported_at) használd. Ismeretlen érték null. Átlag és medián külön mező; a DLSS önmagában nem képkockagenerálás.
+          A natív PC-kiadást közvetlen Rockstar és Take-Two forrásból, a felhőjátékot az Xbox és Rockstar tájékoztatójából ellenőrizd. Sikertelen ellenőrzésnél az adott állítás maradjon bizonytalan.
+          EOF
+          )
+          payload=$(jq -cn --arg marker "monitor_run_id=$MONITOR_RUN_ID" --arg instructions "$instructions" '{text:($marker + "\n\n" + $instructions)}')
           response=$(mktemp)
           trap 'rm -f "$response"' EXIT
           status=$(curl --silent --show-error --connect-timeout 15 --max-time 60 \
