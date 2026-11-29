@@ -1,17 +1,18 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T19:54:34Z",
-  "analyzed_at": "2026-11-29T19:54:34Z",
+  "checked_at": "2026-11-29T20:55:30Z",
+  "analyzed_at": "2026-11-29T20:55:30Z",
   "data_changed": true,
-  "overall_status": "Natív PC-kiadás nincs. Új: RAZDA4A XEN ~31 natív FPS egy gépen, KLBF RC v26.11.16. Minden érték önbejelentett",
-  "executive_summary": "A doesleonidaboot.com 19:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 8 GB VRAM-hiba nyitott). A RAZDA4A XEN ~31 natív FPS-t közöl egy 7800X3D-s gépen, más gépen 12,9–20 natívat. A KLBF Lab RC v26.11.16 verziót kapott. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "overall_status": "Natív PC-kiadás nincs. A doesleonidaboot.com szerint a játék elindul, de nem játszható. Vezető: VIctory-NVIDIA. Minden érték önbejelentett",
+  "executive_summary": "A doesleonidaboot.com 20:51 UTC-s pillanatképe szerint a VIctory-NVIDIA továbbra is vezet (v2026.11.29.02, 26–30 FPS nyitó termekben, egy gépen). Új kiadási címke nem jelent meg. Több projekt kapott apró commitot. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "A pillanatkép (19:51 UTC) szerint a RAZDA4A XEN Wave 15 ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat. Önbejelentett.",
-    "A KLBF Lab release candidate v26.11.16 jelent meg. Új mérést nem közöltek hozzá.",
-    "A portwatch-vi.xyz tracker-JSON 19:08 UTC állapotú. Szerinte a VIctory-NVIDIA 20 FPS, a CGBJ privát build 25 FPS. Ezek tracker-értékek.",
-    "A Vice-Tay fejlesztése a pillanatkép szerint hétfőig szünetel. Újabb adatlap-szintű mérés nem jelent meg.",
-    "Natív PC-bejelentés nem került elő. A Take-Two oldal elérhető, legutóbbi címe 2026-06-24. A Rockstar Newswire tartalma nem olvasható."
+    "A pillanatkép (20:51 UTC) szerint a VIctory-NVIDIA 20:35 UTC-kor memóriakezelési (XMem) commitot kapott. Új FPS-érték nem jelent meg.",
+    "A KLBF Lab verziószáma ellentmondásos: a leírásban v26.11.16, egy commitcímben v26.11.17 RC szerepel. Új mérés nincs.",
+    "Új mérési tételek a pillanatképben: VIctory-RDNA 20,8–23,1 FPS medián natív 4K-n, ScarlettPort 22,0 FPS medián RX 9060 XT-n. Mindkettő önbejelentett, nem ellenőrzött.",
+    "A ProjectLeonida/mandy, XCL, VI-BR-PORT és Xbox2Windows projektekben PR-összevonások történtek, teljesítményadat-változás nélkül.",
+    "A portwatch-vi.xyz tracker-JSON állapota változatlanul 19:08 UTC. Külső előrejelzésként továbbra is csak egy Cyberleek-nyilatkozat szerepel, ez nem mérésen alapul.",
+    "Natív PC-bejelentés nem került elő. A Rockstar Newswire tartalma nem olvasható."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -30,7 +31,8 @@
       "A doesleonidaboot.com szerint az AnyXboxX kb. 24 FPS mediánt közöl, 2x képkockagenerálással kb. 58 FPS-t.",
       "A portwatch-vi.xyz tracker-JSON-ja 19:08 UTC állapotú. A közölt FPS-értékek tracker-megjelenítések, a lista csonkolt.",
       "A doesleonidaboot.com szerint a RAZDA4A XEN ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat.",
-      "A doesleonidaboot.com szerint több repó (LeonidaReforge, ztrx, Belobug, avatarmanz) november 24–27. között 404-et ad. Az ok nincs megadva."
+      "A doesleonidaboot.com szerint több repó (LeonidaReforge, ztrx, Belobug, avatarmanz) november 24–27. között 404-et ad. Az ok nincs megadva.",
+      "A doesleonidaboot.com szerint a VIctory-RDNA 20,8–23,1 FPS mediánt közöl natív 4K-n, a ScarlettPort 22,0 FPS mediánt RX 9060 XT-n. Mindkettő önbejelentett."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
@@ -83,6 +85,16 @@
     {
       "projekt": "Vice-Tay",
       "allapot": "A fejlesztés hétfőig szünetel. Utolsó mért érték 21,1 FPS medián (RTX 4090). Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "VIctory-RDNA",
+      "allapot": "20,8–23,1 FPS medián natív 4K-n RX 7900 XT-n, 15,35 FPS egy 37 perces mérésben, 22,6 FPS RX 9070 XT-n. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "ScarlettPort",
+      "allapot": "v0.5.9. 22,0 FPS medián RX 9060 XT-n, korábbi verzióval 12,2–13,6 FPS RTX 3060-on. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
@@ -242,7 +254,7 @@
   "analysis_limitations": [
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
     "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
-    "Ebben a futásban a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-t, a Take-Two oldalt és a Rockstar Newswire oldalt olvastam. A GitHub API-t a proxy tiltotta, a projektoldalakat nem olvastam újra.",
+    "Ebben a futásban a doesleonidaboot.com pillanatképét (utolsó kb. 2800 karaktert nem olvastam), a portwatch-vi.xyz tracker-JSON elejét és a Rockstar Newswire oldalt kérdeztem le. A GitHub-projektoldalakat nem olvastam újra. Take-Two és a többi tracker ebben a futásban nem lett újraellenőrizve.",
     "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
     "A tracker-oldalak hosszú tartalmát csak részben olvastam.",
     "A pillanatkép utolsó kb. 2900 karakterét és a tracker-JSON nagy részét nem olvastam."
