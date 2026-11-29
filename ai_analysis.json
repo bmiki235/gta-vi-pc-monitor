@@ -1,16 +1,17 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-29T16:54:30Z",
-  "analyzed_at": "2026-11-29T16:54:30Z",
+  "checked_at": "2026-11-29T17:54:15Z",
+  "analyzed_at": "2026-11-29T17:54:15Z",
   "data_changed": true,
-  "overall_status": "Kisebb új részlet: a VIctory-NVIDIA szerzője 30 FPS-t közöl az első hajózási szakaszon. Natív PC-kiadás nincs",
-  "executive_summary": "A VIctory-NVIDIA szerzője az első hajózási szakaszon 30 FPS-t közöl (RTX 5070, 1440p, DLSS Quality). Ez önbejelentett érték, egy gépen. A kiadási jegyzet továbbra is 25+ FPS-t ír ray tracinggel. A szerző a hajózási szakasznál tovább nem tesztelt. A Take-Two közlemény-címei között nincs PC-említés. A Rockstar Newswire tartalmát nem tudtam kiolvasni.",
+  "overall_status": "Új önbejelentett részletek: KLBF Lab 40 FPS képkockagenerálással, AnyXboxX 24 FPS medián. Natív PC-kiadás nincs",
+  "executive_summary": "A doesleonidaboot.com 17:51 UTC-s pillanatképe szerint a KLBF Lab v26.11.15 kiadása RX 9070 XT-n 40 FPS-t közöl képkockagenerálással (alap kb. 20 FPS). Az AnyXboxX ~24 FPS mediánt közöl Full HD-n, RTX 4070 SUPER-en. A VIctory-NVIDIA 30 FPS-e továbbra is egyetlen jelenetre vonatkozó önbejelentett érték. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni.",
   "changes_since_last_run": [
-    "A doesleonidaboot.com pillanatképe szerint a VIctory-NVIDIA szerzője az első hajózási szakaszon 30 FPS-t közöl 2560x1440-en, DLSS Quality mellett. Független megerősítés nincs.",
-    "A doesleonidaboot.com szerint az ItsNotRexed/Leonida tárolót 2026-11-24-én Take-Two DMCA-felszólítás nyomán letiltották. Közvetlenül nem ellenőriztem.",
-    "A portwatch-vi.xyz tracker 15:57 UTC-s állapota a VIctory-NVIDIA-t 20 FPS-sel jelzi (2026-11-27). Ez régebbi értékelés, mint a fejlesztői közlés.",
-    "A GitHub kiadási oldal ebben a futásban elérhető volt. A v2026.11.29.01 tartalma egyezik az előző elemzéssel."
+    "A pillanatkép szerint a KLBF Lab v26.11.15 40 FPS-t közöl képkockagenerálással, RX 9070 XT-n (alap kb. 20 FPS). Független megerősítés nincs.",
+    "Az AnyXboxX (launcher-v0.3.1) kb. 24 FPS mediánt közöl Full HD nyílt világban, RTX 4070 SUPER-en. Képkockagenerálással kb. 58 FPS-t mutat.",
+    "A VI-BR-PORT a hajózási küldetésen 28,7–29,1 FPS-t közöl (RTX 4060 Ti, Series S, 1080p). Önbejelentett érték.",
+    "A portwatch-vi.xyz tracker-JSON-ja továbbra is 15:57 UTC állapotú, nem frissült.",
+    "Natív PC-bejelentés ebben a futásban nem került elő. A Rockstar és Take-Two forrásokat nem ellenőriztem újra."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -25,12 +26,15 @@
       "A KLBF v26.11.13 kiadási jegyzete az indító ellenőrzését írja le.",
       "A portwatch-vi.xyz tracker-JSON-ja 13:14 UTC állapotú, az előző ellenőrzés óta nem frissült.",
       "A VIctory-NVIDIA kiadási jegyzete szerint a ray tracing korábbi 9–14 FPS-ről 25+ FPS-re nőtt. Ismert hiba: enyhe lombvillogás RT-vel.",
-      "A doesleonidaboot.com szerint a ProjectLeonida/mandy D3D12 futtatókörnyezete 16–18 FPS-t közöl. NVIDIA/Windows alatt Xid-hibák jelentkeznek."
+      "A doesleonidaboot.com szerint a ProjectLeonida/mandy D3D12 futtatókörnyezete 16–18 FPS-t közöl. NVIDIA/Windows alatt Xid-hibák jelentkeznek.",
+      "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.15 kiadása 40 FPS-t közöl képkockagenerálással, az alap kb. 20 FPS.",
+      "A doesleonidaboot.com szerint az AnyXboxX kb. 24 FPS mediánt közöl, 2x képkockagenerálással kb. 58 FPS-t."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
       "A trackerek számai külső megjelenítések. Önálló mérésnek nem tekinthetők.",
-      "A 30 FPS az egyetlen szerzői mérés, egyetlen jelenetre és nem jelent stabil 30 FPS-es játékmenetet."
+      "A 30 FPS az egyetlen szerzői mérés, egyetlen jelenetre és nem jelent stabil 30 FPS-es játékmenetet.",
+      "A képkockagenerálással mért értékek nem azonosak a natív teljesítménnyel, ezért nem számítanak 30 vagy 60 FPS-es célteljesítésnek."
     ]
   },
   "project_analysis": [
@@ -53,6 +57,21 @@
       "projekt": "ProjectLeonida/mandy",
       "allapot": "Egy tracker szerint 16–18 FPS D3D12 alatt. Linux/AMD Vulkan úton az első világképkockák megvannak. NVIDIA/Windows alatt hibák. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "KLBF Lab",
+      "allapot": "A pillanatkép szerint v26.11.15: 40 FPS képkockagenerálással, RX 9070 XT-n, alap kb. 20 FPS. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "AnyXboxX",
+      "allapot": "Kb. 24 FPS medián Full HD-n, RTX 4070 SUPER-en. 2x képkockagenerálással kb. 58 FPS. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "VI-BR-PORT",
+      "allapot": "26,6–29,1 FPS börtönsétán és hajózási küldetésen, RTX 4060 Ti 8 GB, Series S, 1080p. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
   "performance_records": [],
@@ -65,6 +84,21 @@
   },
   "forecast_changes": "Az ellenőrzött forrásokból nincs megbízható új megjelenési becslés.",
   "breakthrough_events": [
+    {
+      "id": "klbf-2026-11-29-v26-11-15-fg40",
+      "idopont": "2026-11-29",
+      "tipus": "Új FPS-rekord (önbejelentett, képkockagenerálással)",
+      "cim": "KLBF Lab: 40 FPS képkockagenerálással",
+      "leiras": "A pillanatkép szerint a v26.11.15 RX 9070 XT-n 40 FPS-t közöl képkockagenerálással, az alap kb. 20 FPS.",
+      "projekt": "KLBF Lab",
+      "jelentoseg": "Képkockagenerálással elért érték, nem natív teljesítmény. Időtartam és stabilitás nincs megadva.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás",
+      "eredeti_forras": "A szerző közlése, a doesleonidaboot.com közvetítésében",
+      "teljes_kepernyo_javaslat": false,
+      "source_urls": [
+        "https://doesleonidaboot.com/api/snapshot"
+      ]
+    },
     {
       "id": "victory-nvidia-2026-11-29-boat-30fps",
       "idopont": "2026-11-29",
@@ -181,9 +215,10 @@
   "analysis_limitations": [
     "A méréseket nem futtattam. Ahol a pontos tesztidő hiányzik, az eredeti közlés időpontja látható.",
     "A DLSS és a képkockagenerálás külön beállítás. Ahol a képkockagenerálás állapota ismeretlen, azt így jelöltem.",
-    "Ebben a futásban csak a VIctory-NVIDIA GitHub-oldalát ellenőriztem közvetlenül. A többi projekt adata az előző ellenőrzésből vagy trackerekből származik.",
+    "Ebben a futásban a VIctory-NVIDIA GitHub-oldalát, a doesleonidaboot.com pillanatképét és a portwatch-vi.xyz tracker-JSON-t olvastam. A többi projekt adata ezekből vagy az előző ellenőrzésből származik.",
     "A Rockstar Newswire tartalma szkriptalapú, a közvetlen ellenőrzés részleges.",
-    "A tracker-oldalak hosszú tartalmát csak részben olvastam."
+    "A tracker-oldalak hosszú tartalmát csak részben olvastam.",
+    "A pillanatkép szövegének utolsó kb. 2500 karakterét és a tracker-JSON nagy részét nem olvastam."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -313,6 +348,60 @@
         ],
         "observed_at": "2026-11-26",
         "reported_at": "2026-11-27T05:56:06Z"
+      },
+      {
+        "project": "KLBF Lab · képkockagenerálással",
+        "fps_min": null,
+        "fps_max": 40,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": true,
+        "test_conditions": "v26.11.15, RX 9070 XT. Képkockagenerálással 40 FPS, az alap kb. 20 FPS. A doesleonidaboot.com közvetítésében.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29"
+      },
+      {
+        "project": "AnyXboxX",
+        "fps_min": null,
+        "fps_max": null,
+        "fps_average": null,
+        "fps_median": 24,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": false,
+        "test_conditions": "launcher-v0.3.1, RTX 4070 SUPER, Full HD nyílt világ, kb. 24 FPS medián. A kb. 58 FPS a 2x képkockagenerálásos érték, külön nem rögzítettem.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29"
+      },
+      {
+        "project": "VI-BR-PORT · hajózási küldetés",
+        "fps_min": 28.7,
+        "fps_max": 29.1,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "gameplay",
+        "frame_generation": null,
+        "test_conditions": "RTX 4060 Ti 8 GB, Series S, 1080p. A börtönsétán 26,6–27,9 FPS. Képkockagenerálás állapota ismeretlen.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-11-29"
       }
     ],
     "external_estimates": [],
@@ -383,16 +472,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-29T16:54:30Z",
+        "checked_at": "2026-11-29T17:54:15Z",
         "source_date": "2026-11-29",
-        "detail": "A tracker-JSON 15:57 UTC állapotú. A VIctory-NVIDIA 20 FPS (2026-11-27)."
+        "detail": "A tracker-JSON továbbra is 15:57 UTC állapotú. A VIctory-NVIDIA 20 FPS (2026-11-27)."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-29T16:54:30Z",
+        "checked_at": "2026-11-29T17:54:15Z",
         "source_date": "2026-11-29",
-        "detail": "A pillanatkép 16:51 UTC-s. A VIctory-NVIDIA vezető, 26–30 FPS (DLSS) saját címkével. A szerző 30 FPS-t közöl a hajózási szakaszon."
+        "detail": "A pillanatkép 17:51 UTC-s. Új önbejelentett értékek: KLBF Lab 40 FPS képkockagenerálással, AnyXboxX 24 FPS medián, VI-BR-PORT 28,7–29,1 FPS. A VIctory-NVIDIA 30 FPS-e változatlan."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
