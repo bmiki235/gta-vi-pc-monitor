@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-11-29T09:54:24Z",
-  "analyzed_at": "2026-11-29T09:54:24Z",
-  "data_changed": true,
+  "checked_at": "2026-11-29T10:54:32Z",
+  "analyzed_at": "2026-11-29T10:54:32Z",
+  "data_changed": false,
   "model": "claude-sonnet-5-5",
   "overall_status": "Nem játszható; vezető projektek kb. 10-30 FPS, önbejelentett adatokkal",
-  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta (kb. 1 óra) nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs ismert; a Take-Two közleményeiben nincs PC-utalás, a Rockstar Newswire nem volt olvasható.",
+  "executive_summary": "Nincs igazoltan játszható GTA VI PC-port. A vezető projektek önbejelentett értékei kb. 10-30 FPS (részben DLSS-sel/képkockagenerálással). Az előző elemzés óta nem történt érdemi új fejlemény. Hivatalos PC-bejelentés nincs: a Take-Two közleményeiben (legfrissebb nov. 20.) nincs PC-utalás.",
   "changes_since_last_run": [
-    "Kisebb változás: a doesleonidaboot szerint a KLBF Lab stabil v26.11.9 kiadása megjelent (nov. 29.; önbejelentett 16-20 FPS AMD-n, 40 FPS képkockagenerálással); a lista élén VIctory-NVIDIA 84%, 26-30 FPS (DLSS). A gta6index (nov. 28.) és az UFD Media (nov. 27.; 30 projekt, 0 végig játszható) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
+    "Nincs érdemi új fejlemény: a doesleonidaboot (nov. 29., 10:51 UTC) szerint a lista élén VIctory-NVIDIA 84%, 26-30 FPS (DLSS); gta6index (nov. 28.) és UFD Media (nov. 27.) változatlan. Nincs új rekord, megszűnés vagy előrejelzés."
   ],
   "development_trend": "Gyorsuló: a konzolos megjelenés (nov. 19) óta napok alatt a menüktől az irányítható, több tíz perces játékmenetig jutottak; a közölt FPS-értékek 20 körülire emelkedtek, de önbejelentettek. Jogi visszaesés (Leonida) is látszik.",
   "technical_blockers": [
@@ -337,7 +337,7 @@
       ]
     }
   ],
-  "official_pc_status": "A Take-Two befektetői közleményeit közvetlenül ellenőriztem (legfrissebb nov. 20., a konzolos megjelenésről): GTA VI PC-verziót nem említenek. A Rockstar Newswire tartalma nem volt olvasható, ezért a hivatalos státusz teljes körűen nem ellenőrzött; a trackerek sem említenek hivatalos PC-bejelentést.",
+  "official_pc_status": "A Take-Two befektetői közleményeit közvetlenül ellenőriztem (legfrissebb nov. 20., a konzolos megjelenésről): GTA VI PC-verziót nem említenek. A Rockstar Newswire-t ebben a futásban nem olvastam, ezért a Rockstar-oldali státusz nem ellenőrzött; a trackerek sem említenek hivatalos PC-bejelentést.",
   "cloud_gaming_status": "Hivatalos felhőalapú vagy konzol nélküli PC-s lehetőségről nincs ellenőrzött információ.",
   "confidence": "Alacsony-közepes: az adatok többsége önbejelentett és egymásnak részben ellentmond.",
   "source_health": {
@@ -367,8 +367,8 @@
     "https://www.take2games.com/ir/press-releases/"
   ],
   "analysis_limitations": [
-    "Könnyített futás: a doesleonidaboot, gta6index és UFD Media oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik, nem lett újraellenőrizve.",
-    "A Rockstar Newswire lekérése ebben a futásban nem adott olvasható tartalmat, a Take-Two közleményeit nem kértem le újra; a hivatalos státuszt ezért nem ellenőriztem közvetlenül ebben a futásban.",
+    "Könnyített futás: a doesleonidaboot, gta6index, UFD Media és Take-Two oldalak WebFetch-kivonatát olvastam (nov. 29.); a többi forrás adata az előző elemzésből származik.",
+    "A Rockstar Newswire ebben a futásban nem lett lekérve; a Rockstar hivatalos státuszát nem ellenőriztem közvetlenül.",
     "GitHub, Reddit és YouTube források közvetlenül nem lettek ellenőrizve.",
     "Az FPS-adatok önbejelentettek, eltérő hardver, felbontás, upscaling és képkockagenerálás mellett készültek, nem összehasonlíthatók.",
     "A teljes 1.1-es sémavalidálás csak akkor történt meg, ha a jsonschema modul elérhető volt; ellenkező esetben a JSON szintaxisát és a kötelező mezőket ellenőriztem.",
@@ -897,7 +897,7 @@
       {
         "url": "https://doesleonidaboot.com/",
         "status": "ok",
-        "checked_at": "2026-11-29T09:54:24Z",
+        "checked_at": "2026-11-29T10:54:32Z",
         "source_date": "2026-11-29",
         "detail": "Oldal-időbélyeg 2026-11-29 06:51 UTC; nincs játszható projekt; ranglista változatlan (VIctory-NVIDIA 26-30 FPS DLSS-sel, AnyXboxX 20-29, Vice-Tay 19-23); KLBF Lab v26.11.6 (nov. 28.); Leonida Vulkan-ág 6/8 szint."
       },
@@ -918,14 +918,14 @@
       {
         "url": "https://gta6index.wiki/pc/port-race/",
         "status": "ok",
-        "checked_at": "2026-11-29T09:54:24Z",
+        "checked_at": "2026-11-29T10:54:32Z",
         "source_date": "2026-11-28",
         "detail": "Oldal-időbélyeg 2026-11-28 00:45 UTC; egyik projekt sem játszható, tartós 30 FPS nincs; előrejelzés nincs; Vice-Tay szünet nov. 30-ig."
       },
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T09:54:24Z",
+        "checked_at": "2026-11-29T10:54:32Z",
         "source_date": "2026-11-27",
         "detail": "30 követett projekt, 5 részben játszható, 0 végig játszható; előrejelzést nem közöl; nov. 27-én 3 projekt megszűnt nyilvános lenni. Újraellenőrizve: változatlan; ScarlettPort 0.4.6 kb. 1 FPS (nov. 26). Utolsó adatellenőrzés az oldal szerint nov. 28. 21:05 EST."
       },
@@ -953,7 +953,7 @@
       {
         "url": "https://www.take2games.com/ir/press-releases/",
         "status": "ok",
-        "checked_at": "2026-11-29T06:53:58Z",
+        "checked_at": "2026-11-29T10:54:32Z",
         "source_date": "2026-11-20",
         "detail": "Legfrissebb közlemények: nov. 20. és nov. 19.; PC-verzióra nincs utalás."
       }
