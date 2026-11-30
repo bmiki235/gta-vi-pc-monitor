@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T04:54:18Z",
-  "analyzed_at": "2026-11-30T04:54:18Z",
+  "checked_at": "2026-11-30T05:53:55Z",
+  "analyzed_at": "2026-11-30T05:53:55Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.04). Minden érték önbejelentett",
   "executive_summary": "Nincs új fejlemény. Vezető továbbra is a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
   "changes_since_last_run": [
-    "Nincs új érdemi fejlemény az előző (02:53 UTC) ellenőrzés óta. A doesleonidaboot.com 04:51 UTC-s pillanatképén a ranglista változatlan: vezető a VIctory-NVIDIA (26–30 FPS, önbejelentve, 84 pont). A státusz továbbra is: nem játszható. Natív PC-bejelentés nem jelent meg."
+    "Nincs új érdemi fejlemény az előző (04:54 UTC) ellenőrzés óta. A doesleonidaboot.com 05:51 UTC-s állapotán a ranglista változatlan: vezető a VIctory-NVIDIA (26–30 FPS, önbejelentve, 84 pont). A státusz továbbra is: nem játszható. Natív PC-bejelentés nem jelent meg."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -252,10 +252,10 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com pillanatképét (23:51 UTC), a Rockstar Newswire, a Take-Two és az UFD tracker oldalt kérdeztem le. A Newswire tartalma szkriptalapú, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t a proxy tiltotta, a kiadásokat nem olvastam újra.",
     "Ebben a futásban a doesleonidaboot.com pillanatképét (00:51 UTC) olvastam. A Rockstar Newswire oldal tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A Take-Two és a többi forrás állapota az előző ellenőrzésből származik.",
     "Ebben a futásban a doesleonidaboot.com pillanatképét (01:51 UTC), a portwatch-vi.xyz tracker-JSON-t, a Take-Two közleményoldalt és a Rockstar Newswire oldalt kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t a proxy tiltotta, a kiadásokat nem olvastam újra. A többi forrás állapota az előző ellenőrzésből származik.",
-    "Ebben a futásban a doesleonidaboot.com oldalt (04:51 UTC-s állapot), a portwatch-vi.xyz kezdőoldalát (üres, nem betöltött tartalom) és a Rockstar Newswire oldalt kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat nem olvastam újra, a többi forrás állapota az előző ellenőrzésből származik. A ranglistaértékek önbejelentettek."
+    "Ebben a futásban a doesleonidaboot.com oldalt (04:51 UTC-s állapot), a portwatch-vi.xyz kezdőoldalát (üres, nem betöltött tartalom) és a Rockstar Newswire oldalt kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat nem olvastam újra, a többi forrás állapota az előző ellenőrzésből származik. A ranglistaértékek önbejelentettek.",
+    "Ebben a futásban a doesleonidaboot.com oldalt (05:51 UTC-s állapot) olvastam. A Take-Two híroldala 404-et adott, a Rockstar Newswire és a többi forrás állapota az előző ellenőrzésből származik. A hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -534,9 +534,9 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T04:54:18Z",
+        "checked_at": "2026-11-30T05:53:55Z",
         "source_date": "2026-11-30",
-        "detail": "Közvetlenül ellenőrizve. A 04:51 UTC-s állapot szerint a ranglista változatlan, a játék nem játszható."
+        "detail": "Közvetlenül ellenőrizve. Az 05:51 UTC-s állapot szerint a ranglista változatlan, a játék nem játszható."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
