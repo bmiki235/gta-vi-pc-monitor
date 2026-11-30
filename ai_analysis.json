@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T08:54:07Z",
-  "analyzed_at": "2026-11-30T08:54:07Z",
+  "checked_at": "2026-11-30T09:54:16Z",
+  "analyzed_at": "2026-11-30T09:54:16Z",
   "data_changed": true,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
   "executive_summary": "Nincs áttörés. Vezető a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új: KLBF Lab v26.11.17, VIctory-NVIDIA .05 kiadás. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
   "changes_since_last_run": [
-    "Kisebb frissítés a doesleonidaboot.com 08:51 UTC-s állapota szerint: a VIctory-NVIDIA kiadásai a v2026.11.29.05-ig jutottak, a KLBF Lab stabil v26.11.17 megjelent, a ScarlettPort november 30-án a VIctory-NVIDIA-ra állt át, a VIctory-macOS 11–12 FPS-t közöl M4 Max-en (Series S). A ranglista élén változatlanul a VIctory-NVIDIA áll. Natív PC-bejelentés nem jelent meg. Mind önbejelentett."
+    "Kisebb frissítés a doesleonidaboot.com 09:51 UTC-s állapota szerint: a ProjectLeonida/mandy főágába november 30-án beolvadt a #2662-es PR (shader- és vízjavítások), több projekt (RAZDA4A XEN, AnyXboxX, VI-BR-PORT) kódfrissítést kapott. A ranglista élén változatlanul a VIctory-NVIDIA áll. Új FPS-mérés nem jelent meg, natív PC-bejelentés sincs. Mind önbejelentett."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -55,7 +55,7 @@
     },
     {
       "projekt": "ProjectLeonida/mandy",
-      "allapot": "Egy tracker szerint 16–18 FPS D3D12 alatt. Linux/AMD Vulkan úton az első világképkockák megvannak. NVIDIA/Windows alatt hibák. Közvetlenül nem ellenőriztem.",
+      "allapot": "Egy tracker szerint 16–18 FPS D3D12 alatt. Linux/AMD Vulkan úton az első világképkockák megvannak. NVIDIA/Windows alatt hibák. Közvetlenül nem ellenőriztem. A doesleonidaboot.com szerint a #2662-es PR (shader- és vízjavítások) november 30-án beolvadt a főágba.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     },
     {
@@ -258,10 +258,7 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com oldalt (05:51 UTC-s állapot) olvastam. A Take-Two híroldala 404-et adott, a Rockstar Newswire és a többi forrás állapota az előző ellenőrzésből származik. A hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek.",
-    "Ebben a futásban a doesleonidaboot.com oldalt (06:51 UTC-s állapot) olvastam. A Take-Two IR-oldal átirányított, a tartalmát nem olvastam. A Rockstar Newswire és a többi forrás állapota az előző ellenőrzésből származik. A hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek.",
-    "Ebben a futásban a doesleonidaboot.com (07:51 UTC-s állapot), a vuyp.github.io tracker (utolsó frissítése 2026-11-28, már nem frissül) és a Rockstar Newswire oldalát kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra. A ranglistaértékek önbejelentettek. A sémavalidátor (jsonschema) nem volt elérhető, ezért csak a JSON-szintaxist és a mezők megőrzését ellenőriztem.",
-    "Ebben a futásban a doesleonidaboot.com pillanatképét (08:51 UTC) olvastam (a végéről kb. 3000 karakter kimaradt). A GitHub-kiadásokat, a Take-Two és a Rockstar oldalakat nem olvastam újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt biztosan elérhető, lásd ellenőrzés."
+    "Ebben a futásban a doesleonidaboot.com pillanatképét (09:51 UTC) olvastam (a végéről kb. 3000 karakter kimaradt) és a Rockstar Newswire-t kérdeztem le: az oldal szkriptalapú, tartalmát nem tudtam kiolvasni. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt biztosan elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
