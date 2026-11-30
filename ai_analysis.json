@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T07:53:33Z",
-  "analyzed_at": "2026-11-30T07:53:33Z",
-  "data_changed": false,
-  "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.04). Minden érték önbejelentett",
-  "executive_summary": "Nincs új fejlemény. Vezető továbbra is a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
+  "checked_at": "2026-11-30T08:54:07Z",
+  "analyzed_at": "2026-11-30T08:54:07Z",
+  "data_changed": true,
+  "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
+  "executive_summary": "Nincs áttörés. Vezető a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új: KLBF Lab v26.11.17, VIctory-NVIDIA .05 kiadás. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
   "changes_since_last_run": [
-    "Nincs új érdemi fejlemény az előző (06:54 UTC) ellenőrzés óta. A doesleonidaboot.com 07:51 UTC-s állapotán a ranglista változatlan: vezető a VIctory-NVIDIA (84%, 26–30 FPS nyitó termekben, önbejelentve). Továbbra is: nem játszható. Natív PC-bejelentés nem jelent meg."
+    "Kisebb frissítés a doesleonidaboot.com 08:51 UTC-s állapota szerint: a VIctory-NVIDIA kiadásai a v2026.11.29.05-ig jutottak, a KLBF Lab stabil v26.11.17 megjelent, a ScarlettPort november 30-án a VIctory-NVIDIA-ra állt át, a VIctory-macOS 11–12 FPS-t közöl M4 Max-en (Series S). A ranglista élén változatlanul a VIctory-NVIDIA áll. Natív PC-bejelentés nem jelent meg. Mind önbejelentett."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -27,7 +27,8 @@
       "A portwatch-vi.xyz tracker-JSON-ja 19:08 UTC állapotú. A közölt FPS-értékek tracker-megjelenítések, a lista csonkolt.",
       "A doesleonidaboot.com szerint a RAZDA4A XEN ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat.",
       "A doesleonidaboot.com szerint több repó (LeonidaReforge, ztrx, Belobug, avatarmanz) november 24–27. között 404-et ad. Az ok nincs megadva.",
-      "A doesleonidaboot.com szerint a VIctory-RDNA 20,8–23,1 FPS mediánt közöl natív 4K-n, a ScarlettPort 22,0 FPS mediánt RX 9060 XT-n. Mindkettő önbejelentett."
+      "A doesleonidaboot.com szerint a VIctory-RDNA 20,8–23,1 FPS mediánt közöl natív 4K-n, a ScarlettPort 22,0 FPS mediánt RX 9060 XT-n. Mindkettő önbejelentett.",
+      "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.17 kiadása megjelent, és a ScarlettPort a VIctory-NVIDIA-ra állt át november 30-án."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
@@ -39,7 +40,7 @@
   "project_analysis": [
     {
       "projekt": "VIctory-NVIDIA",
-      "allapot": "v2026.11.29.04 a legfrissebb kiadás. A jegyzet 25+ FPS-t közöl RTX 5070-en, Series X, DLSS, RT mellett (v.01). Az utóbbi kiadások javítások (villogás, indítási összeomlás). 8 GB VRAM-hiba nyitott.",
+      "allapot": "v2026.11.29.05 (a doesleonidaboot.com szerint) a legfrissebb kiadás. A jegyzet 25+ FPS-t közöl RTX 5070-en, Series X, DLSS, RT mellett (v.01). Az utóbbi kiadások javítások (villogás, indítási összeomlás). 8 GB VRAM-hiba nyitott.",
       "hitelesseg": "Közvetlen fejlesztői közlés"
     },
     {
@@ -90,6 +91,11 @@
     {
       "projekt": "ScarlettPort",
       "allapot": "v0.5.9. 22,0 FPS medián RX 9060 XT-n, korábbi verzióval 12,2–13,6 FPS RTX 3060-on. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "VIctory-macOS",
+      "allapot": "11–12 FPS M4 Max-en, Series S profil. A doesleonidaboot.com közlése, közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
@@ -252,11 +258,10 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com pillanatképét (01:51 UTC), a portwatch-vi.xyz tracker-JSON-t, a Take-Two közleményoldalt és a Rockstar Newswire oldalt kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t a proxy tiltotta, a kiadásokat nem olvastam újra. A többi forrás állapota az előző ellenőrzésből származik.",
-    "Ebben a futásban a doesleonidaboot.com oldalt (04:51 UTC-s állapot), a portwatch-vi.xyz kezdőoldalát (üres, nem betöltött tartalom) és a Rockstar Newswire oldalt kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat nem olvastam újra, a többi forrás állapota az előző ellenőrzésből származik. A ranglistaértékek önbejelentettek.",
     "Ebben a futásban a doesleonidaboot.com oldalt (05:51 UTC-s állapot) olvastam. A Take-Two híroldala 404-et adott, a Rockstar Newswire és a többi forrás állapota az előző ellenőrzésből származik. A hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek.",
     "Ebben a futásban a doesleonidaboot.com oldalt (06:51 UTC-s állapot) olvastam. A Take-Two IR-oldal átirányított, a tartalmát nem olvastam. A Rockstar Newswire és a többi forrás állapota az előző ellenőrzésből származik. A hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek.",
-    "Ebben a futásban a doesleonidaboot.com (07:51 UTC-s állapot), a vuyp.github.io tracker (utolsó frissítése 2026-11-28, már nem frissül) és a Rockstar Newswire oldalát kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra. A ranglistaértékek önbejelentettek. A sémavalidátor (jsonschema) nem volt elérhető, ezért csak a JSON-szintaxist és a mezők megőrzését ellenőriztem."
+    "Ebben a futásban a doesleonidaboot.com (07:51 UTC-s állapot), a vuyp.github.io tracker (utolsó frissítése 2026-11-28, már nem frissül) és a Rockstar Newswire oldalát kérdeztem le. A Newswire tartalma szkriptalapú, a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra. A ranglistaértékek önbejelentettek. A sémavalidátor (jsonschema) nem volt elérhető, ezért csak a JSON-szintaxist és a mezők megőrzését ellenőriztem.",
+    "Ebben a futásban a doesleonidaboot.com pillanatképét (08:51 UTC) olvastam (a végéről kb. 3000 karakter kimaradt). A GitHub-kiadásokat, a Take-Two és a Rockstar oldalakat nem olvastam újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt biztosan elérhető, lásd ellenőrzés."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -535,7 +540,7 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T06:54:25Z",
+        "checked_at": "2026-11-30T08:54:07Z",
         "source_date": "2026-11-30",
         "detail": "Közvetlenül ellenőrizve. A 06:51 UTC-s állapot szerint a ranglista változatlan, a játék nem játszható."
       },
