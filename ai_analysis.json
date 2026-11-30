@@ -1,16 +1,16 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T13:54:20Z",
-  "analyzed_at": "2026-11-30T13:54:20Z",
-  "data_changed": true,
+  "checked_at": "2026-11-30T14:53:53Z",
+  "analyzed_at": "2026-11-30T14:53:53Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
-  "executive_summary": "Kisebb változás: nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "A doesleonidaboot.com (pillanatkép: 2026-11-30 13:51 UTC) és a portwatch-vi.xyz (13:36 UTC) szerint a ranglista élmezőnye változatlan: VIctory-NVIDIA 84%, RAZDA4A XEN 83%, AnyXboxX 83%, KLBF Lab 82% (v26.11.18 RC, v26.11.17 Stable). Új FPS-érték nincs.",
-    "Új részlet: a VIctory-macOS a doesleonidaboot.com szerint a börtön-prológuson túl a zálogházi rablásig és a légcsónakos üldözésig jut 2–5 FPS-sel (M1 Max). Önbejelentett.",
-    "A portwatch-vi.xyz hírei szerint a Belobug-repó és -fiók eltűnt a GitHubról (nov. 27, a tracker szerint ToS-sértés miatt), és elindult a közösségi PortWatch Lab tesztprogram (nov. 29). Mindkettő közvetítői közlés.",
-    "Natív PC-bejelentés nincs. A hivatalos státuszt közvetlenül nem tudtam megerősíteni."
+    "A doesleonidaboot.com pillanatképe (2026-11-30 14:51 UTC) szerint a ranglista élmezőnye változatlan: VIctory-NVIDIA 84% (v2026.11.30.01), RAZDA4A XEN 83%, AnyXboxX 83% (launcher-v0.3.1), KLBF Lab 82% (v26.11.19 RC). Új FPS-rekord nincs; az értékek önbejelentettek.",
+    "Új, kisebb kiadások: VIctory-NVIDIA v2026.11.30.01, AnyXboxX launcher-v0.3.1, KLBF Lab v26.11.19 RC. Teljesítményváltozást a pillanatkép nem jelez.",
+    "A portwatch-vi.xyz oldala ebben a lekérésben csak helyőrző értékeket mutatott, ezért új tracker-adatot nem vettem át.",
+    "A Take-Two közleményét (2026-06-24, előrendelés) újra ellenőriztem: csak PS5-öt és Xbox Series X|S-t nevez meg, PC-t nem. Natív PC-bejelentés nincs; a Rockstar Newswire-t közvetlenül nem tudtam ellenőrizni."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -237,7 +237,7 @@
     "https://www.rockstargames.com/newswire?tag=vi": "no_data",
     "https://ir.take2games.com/node/32311": "ok",
     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "not_checked",
-    "https://portwatch-vi.xyz/data/tracker.json": "ok",
+    "https://portwatch-vi.xyz/data/tracker.json": "no_data",
     "https://doesleonidaboot.com/api/snapshot": "ok",
     "https://gta6-port-timeline.vercel.app/data/timeline.json": "unreachable",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/": "ok",
@@ -267,7 +267,7 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-ját, a Take-Two közleményét és az ufdmedia oldalt kértem le; a Rockstar Newswire oldala JavaScript-alapú, tartalma nem olvasható ki, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t nem értem el. A ranglistaértékek önbejelentettek, a trackerek közvetítők. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
+    "Ebben a futásban a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz főoldalát (csak helyőrző tartalom) és a Take-Two közleményét kértem le; a többi forrást nem ellenőriztem újra. A Rockstar Newswire JavaScript-alapú, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t nem értem el. A ranglistaértékek önbejelentettek, a trackerek közvetítők. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
