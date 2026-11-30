@@ -1,16 +1,14 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T15:54:30Z",
-  "analyzed_at": "2026-11-30T15:54:30Z",
+  "checked_at": "2026-11-30T16:54:03Z",
+  "analyzed_at": "2026-11-30T16:54:03Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
   "executive_summary": "Nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "A doesleonidaboot.com pillanatképe (2026-11-30 15:51 UTC) a korábbi állapothoz képest érdemi változást nem mutat: vezető továbbra is VIctory-NVIDIA (84%, v2026.11.30.01, önbejelentett 26–30 FPS DLSS-sel, natívan ~17,5–18,4 FPS). Új rekord vagy új esemény nincs.",
-    "Új, kisebb kiadások: VIctory-NVIDIA v2026.11.30.01, AnyXboxX launcher-v0.3.1, KLBF Lab v26.11.19 RC. Teljesítményváltozást a pillanatkép nem jelez.",
-    "A portwatch-vi.xyz oldala ebben a lekérésben csak helyőrző értékeket mutatott, ezért új tracker-adatot nem vettem át.",
-    "A Take-Two közleményét (2026-06-24, előrendelés) újra ellenőriztem: csak PS5-öt és Xbox Series X|S-t nevez meg, PC-t nem. Natív PC-bejelentés nincs; a Rockstar Newswire-t közvetlenül nem tudtam ellenőrizni."
+    "A doesleonidaboot.com pillanatképe (2026-11-30 16:51 UTC) az előző ellenőrzés óta érdemi változást nem mutat: vezető továbbra is VIctory-NVIDIA (84%, v2026.11.30.01, önbejelentett 26–30 FPS DLSS-sel). Új rekord vagy új esemény nincs.",
+    "Natív PC-bejelentés nincs; a hivatalos státuszt ebben a futásban nem ellenőriztem újra."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -267,7 +265,7 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban csak a doesleonidaboot.com pillanatképét kértem le újra; a többi forrás állapota az előző ellenőrzésből származik. A Rockstar Newswire JavaScript-alapú, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t nem értem el. A ranglistaértékek önbejelentettek, a trackerek közvetítők. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
+    "Ebben a futásban csak a doesleonidaboot.com pillanatképét kértem le újra; a többi forrás állapota korábbi ellenőrzésből származik. A Rockstar Newswire JavaScript-alapú, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek, a trackerek közvetítők. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -546,9 +544,9 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T15:54:30Z",
+        "checked_at": "2026-11-30T16:54:03Z",
         "source_date": "2026-11-30",
-        "detail": "Pillanatkép 2026-11-30 13:51 UTC. Ranglista élmezőnye változatlan, új FPS-rekord nincs."
+        "detail": "Pillanatkép 2026-11-30 16:51 UTC. Ranglista élmezőnye változatlan, új FPS-rekord nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
