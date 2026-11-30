@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T11:54:16Z",
-  "analyzed_at": "2026-11-30T11:54:16Z",
-  "data_changed": false,
+  "checked_at": "2026-11-30T12:54:02Z",
+  "analyzed_at": "2026-11-30T12:54:02Z",
+  "data_changed": true,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
-  "executive_summary": "Nincs új fejlemény. Vezető: VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Kisebb változás: a KLBF Lab v26.11.18 RC megjelent (Nov 30). Vezető: VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs új fejlemény az előző elemzés óta. A doesleonidaboot.com (frissítve: 2026-11-30 11:51 UTC) ranglistája változatlan: VIctory-NVIDIA (26–30 FPS nyitó termekben és hajózáskor, DLSS, önbejelentve), RAZDA4A XEN, AnyXboxX, victory-fork, Vice-Tay. Natív PC-bejelentés nincs."
+    "A doesleonidaboot.com (frissítve: 2026-11-30 12:51 UTC) szerint a KLBF Lab v26.11.18 RC megjelent (Nov 30), a v26.11.17 marad Stable. KLBF 16–22 FPS (40 FPS képkockagenerálással, AMD), önbejelentve. A ranglista többi része változatlan. Natív PC-bejelentés nincs. A DMCA-leszedés (Nov 24) korábban is szerepelt."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -96,6 +96,11 @@
     {
       "projekt": "VIctory-macOS",
       "allapot": "11–12 FPS M4 Max-en, Series S profil. A doesleonidaboot.com közlése, közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "KLBF Lab",
+      "allapot": "A doesleonidaboot.com szerint v26.11.18 RC (Nov 30), a v26.11.17 Stable. Nyitott világ 16–22 FPS, 40 FPS képkockagenerálással, AMD. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
@@ -225,7 +230,7 @@
     "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9": "not_checked",
     "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md": "not_checked",
     "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions": "not_checked",
-    "https://www.rockstargames.com/newswire?tag=vi": "partial",
+    "https://www.rockstargames.com/newswire?tag=vi": "no_data",
     "https://ir.take2games.com/node/32311": "ok",
     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "not_checked",
     "https://portwatch-vi.xyz/data/tracker.json": "ok",
@@ -258,7 +263,7 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban csak a doesleonidaboot.com főoldalát olvastam újra (11:51 UTC-s állapot). A GitHub-kiadásokat, a trackereket, a Rockstar Newswire-t és a Take-Two közleményeit nem ellenőriztem újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
+    "Ebben a futásban a doesleonidaboot.com főoldalát olvastam újra (12:51 UTC-s állapot). A Rockstar Newswire lekérése üres tartalmat adott, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat, trackereket és a Take-Two közleményeit nem ellenőriztem újra. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -509,9 +514,9 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-11-30T10:54:28Z",
+        "checked_at": "2026-11-30T12:54:02Z",
         "source_date": "2026-11-23",
-        "detail": "Az oldal szkriptalapú, tartalma nem olvasható ki."
+        "detail": "A lekérés üres tartalmat adott, a hivatalos státuszt nem ellenőriztem közvetlenül."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
