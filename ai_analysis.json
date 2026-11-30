@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T09:54:16Z",
-  "analyzed_at": "2026-11-30T09:54:16Z",
-  "data_changed": true,
+  "checked_at": "2026-11-30T10:54:28Z",
+  "analyzed_at": "2026-11-30T10:54:28Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
-  "executive_summary": "Nincs áttörés. Vezető a VIctory-NVIDIA (26–30 FPS nyitó termekben, egy gépen, önbejelentve). Új: KLBF Lab v26.11.17, VIctory-NVIDIA .05 kiadás. Natív PC-kiadásról nincs hír, a Rockstar Newswire tartalmát nem tudtam kiolvasni. A játék nem játszható.",
+  "executive_summary": "Nincs új fejlemény. Vezető: VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Kisebb frissítés a doesleonidaboot.com 09:51 UTC-s állapota szerint: a ProjectLeonida/mandy főágába november 30-án beolvadt a #2662-es PR (shader- és vízjavítások), több projekt (RAZDA4A XEN, AnyXboxX, VI-BR-PORT) kódfrissítést kapott. A ranglista élén változatlanul a VIctory-NVIDIA áll. Új FPS-mérés nem jelent meg, natív PC-bejelentés sincs. Mind önbejelentett."
+    "Nincs új fejlemény az előző elemzés óta. A doesleonidaboot.com (frissítve: 2026-11-30 10:51 UTC) ranglistája változatlan: élen a VIctory-NVIDIA (26–30 FPS nyitó termekben, DLSS, önbejelentve), utána RAZDA4A XEN, AnyXboxX, victory-fork, Vice-Tay. Új FPS-mérés vagy natív PC-bejelentés nincs."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -258,7 +258,8 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com pillanatképét (09:51 UTC) olvastam (a végéről kb. 3000 karakter kimaradt) és a Rockstar Newswire-t kérdeztem le: az oldal szkriptalapú, tartalmát nem tudtam kiolvasni. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt biztosan elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
+    "Ebben a futásban a doesleonidaboot.com pillanatképét (09:51 UTC) olvastam (a végéről kb. 3000 karakter kimaradt) és a Rockstar Newswire-t kérdeztem le: az oldal szkriptalapú, tartalmát nem tudtam kiolvasni. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra, a hivatalos státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt biztosan elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem.",
+    "Ebben a futásban csak a doesleonidaboot.com tartalmát és egy általános webes keresést ellenőriztem. A Rockstar Newswire oldala szkriptalapú, tartalmát nem tudtam kiolvasni, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat és a Take-Two közleményeit nem olvastam újra. A keresési találatok között nem hivatalos PC-kiadási pletykák szerepelnek, ezeket nem tekintem bizonyítéknak. A sémavalidátor nem volt elérhető, a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -509,9 +510,9 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-11-30T04:54:18Z",
+        "checked_at": "2026-11-30T10:54:28Z",
         "source_date": "2026-11-23",
-        "detail": "A Newswire oldal tartalma szkriptalapú, cím és dátum nem volt kiolvasható."
+        "detail": "Az oldal szkriptalapú, tartalma nem olvasható ki."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
@@ -537,9 +538,9 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T08:54:07Z",
+        "checked_at": "2026-11-30T10:54:28Z",
         "source_date": "2026-11-30",
-        "detail": "Közvetlenül ellenőrizve. A 06:51 UTC-s állapot szerint a ranglista változatlan, a játék nem játszható."
+        "detail": "Ranglista olvasva, a forrás szerint 10:51 UTC-kor frissült. Változás nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
