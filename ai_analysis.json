@@ -1,13 +1,16 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T12:54:02Z",
-  "analyzed_at": "2026-11-30T12:54:02Z",
+  "checked_at": "2026-11-30T13:54:20Z",
+  "analyzed_at": "2026-11-30T13:54:20Z",
   "data_changed": true,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (v2026.11.29.05 a forrás szerint). Minden érték önbejelentett",
-  "executive_summary": "Kisebb változás: a KLBF Lab v26.11.18 RC megjelent (Nov 30). Vezető: VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Kisebb változás: nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (26–30 FPS nyitó termekben, önbejelentve). A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "A doesleonidaboot.com (frissítve: 2026-11-30 12:51 UTC) szerint a KLBF Lab v26.11.18 RC megjelent (Nov 30), a v26.11.17 marad Stable. KLBF 16–22 FPS (40 FPS képkockagenerálással, AMD), önbejelentve. A ranglista többi része változatlan. Natív PC-bejelentés nincs. A DMCA-leszedés (Nov 24) korábban is szerepelt."
+    "A doesleonidaboot.com (pillanatkép: 2026-11-30 13:51 UTC) és a portwatch-vi.xyz (13:36 UTC) szerint a ranglista élmezőnye változatlan: VIctory-NVIDIA 84%, RAZDA4A XEN 83%, AnyXboxX 83%, KLBF Lab 82% (v26.11.18 RC, v26.11.17 Stable). Új FPS-érték nincs.",
+    "Új részlet: a VIctory-macOS a doesleonidaboot.com szerint a börtön-prológuson túl a zálogházi rablásig és a légcsónakos üldözésig jut 2–5 FPS-sel (M1 Max). Önbejelentett.",
+    "A portwatch-vi.xyz hírei szerint a Belobug-repó és -fiók eltűnt a GitHubról (nov. 27, a tracker szerint ToS-sértés miatt), és elindult a közösségi PortWatch Lab tesztprogram (nov. 29). Mindkettő közvetítői közlés.",
+    "Natív PC-bejelentés nincs. A hivatalos státuszt közvetlenül nem tudtam megerősíteni."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -28,7 +31,8 @@
       "A doesleonidaboot.com szerint a RAZDA4A XEN ~31 natív FPS-t közöl 7800X3D-s gépen, RX 9060 XT-n 12,9–20 natívat.",
       "A doesleonidaboot.com szerint több repó (LeonidaReforge, ztrx, Belobug, avatarmanz) november 24–27. között 404-et ad. Az ok nincs megadva.",
       "A doesleonidaboot.com szerint a VIctory-RDNA 20,8–23,1 FPS mediánt közöl natív 4K-n, a ScarlettPort 22,0 FPS mediánt RX 9060 XT-n. Mindkettő önbejelentett.",
-      "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.17 kiadása megjelent, és a ScarlettPort a VIctory-NVIDIA-ra állt át november 30-án."
+      "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.17 kiadása megjelent, és a ScarlettPort a VIctory-NVIDIA-ra állt át november 30-án.",
+      "A portwatch-vi.xyz szerint a privát Whiplash-projekt 17 FPS-nél tart (cél: 30 FPS). A build nem nyilvános, ezért nem ellenőrizhető."
     ],
     "own_conclusions": [
       "Az eltérő GPU-kon, konzolprofilokon és jelenetekben közölt számokból nem állapítható meg közös FPS-rekord.",
@@ -95,7 +99,7 @@
     },
     {
       "projekt": "VIctory-macOS",
-      "allapot": "11–12 FPS M4 Max-en, Series S profil. A doesleonidaboot.com közlése, közvetlenül nem ellenőriztem.",
+      "allapot": "2–12 FPS (M1 Max / M4 Max), Series S profil. A doesleonidaboot.com szerint nov. 29–30-án a prológuson túl a zálogházi rablásig és a légcsónakos üldözésig jut. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     },
     {
@@ -263,7 +267,7 @@
     "https://doesleonidaboot.com/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com főoldalát olvastam újra (12:51 UTC-s állapot). A Rockstar Newswire lekérése üres tartalmat adott, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub-kiadásokat, trackereket és a Take-Two közleményeit nem ellenőriztem újra. A ranglistaértékek önbejelentettek. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
+    "Ebben a futásban a doesleonidaboot.com pillanatképét, a portwatch-vi.xyz tracker-JSON-ját, a Take-Two közleményét és az ufdmedia oldalt kértem le; a Rockstar Newswire oldala JavaScript-alapú, tartalma nem olvasható ki, ezért a hivatalos státuszt nem ellenőriztem közvetlenül. A GitHub API-t nem értem el. A ranglistaértékek önbejelentettek, a trackerek közvetítők. A sémavalidátor nem volt elérhető, csak a JSON-szintaxist és a kötelező mezőket ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -514,16 +518,16 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-11-30T12:54:02Z",
+        "checked_at": "2026-11-30T13:54:20Z",
         "source_date": "2026-11-23",
-        "detail": "A lekérés üres tartalmat adott, a hivatalos státuszt nem ellenőriztem közvetlenül."
+        "detail": "Az oldal JavaScript-alapú, a lekérés cikktartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
         "status": "ok",
-        "checked_at": "2026-11-30T02:53:58Z",
+        "checked_at": "2026-11-30T13:54:20Z",
         "source_date": "2026-06-24",
-        "detail": "Legutóbbi sajtóközlemény-cím: 2026-06-24 (előrendelés). PC-említés nincs, a szövegeket nem olvastam."
+        "detail": "Legutóbbi olvasott közlemény: 2026-06-24 (előrendelés), PS5 és Xbox Series X|S platformmal. PC-említés nincs."
       },
       {
         "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
@@ -535,16 +539,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-30T02:53:58Z",
-        "source_date": "2026-11-29",
-        "detail": "Tracker-JSON állapota 2026-11-29T19:08:43Z, a tartalom nagy részét nem olvastam."
+        "checked_at": "2026-11-30T13:54:20Z",
+        "source_date": "2026-11-30",
+        "detail": "Tracker-JSON állapota 2026-11-30T13:36:13Z. Hírek: Belobug-repó eltávolítása (nov. 27), PortWatch Lab (nov. 29)."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T11:54:16Z",
+        "checked_at": "2026-11-30T13:54:20Z",
         "source_date": "2026-11-30",
-        "detail": "A főoldal ranglistáját olvastam, a forrás szerint 11:51 UTC-kor frissült. Változás nincs."
+        "detail": "Pillanatkép 2026-11-30 13:51 UTC. Ranglista élmezőnye változatlan, új FPS-rekord nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
@@ -556,9 +560,9 @@
       {
         "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/",
         "status": "ok",
-        "checked_at": "2026-11-29T15:53:37Z",
-        "source_date": "2026-11-29",
-        "detail": "Szerkesztett projektkövető, amely jelöli a saját fejlesztői beszámolókat."
+        "checked_at": "2026-11-30T13:54:20Z",
+        "source_date": "2026-11-30",
+        "detail": "Az oldal elérhető. Szerkesztett projektkövető, részletes tartalmát nem elemeztem."
       },
       {
         "url": "https://gtapcport.org/",
