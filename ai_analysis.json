@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T12:53:58Z",
-  "analyzed_at": "2026-12-01T12:53:58Z",
+  "checked_at": "2026-12-01T13:54:35Z",
+  "analyzed_at": "2026-12-01T13:54:35Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új fejlemény. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 11:54 UTC) óta. A doesleonidaboot.com (12:51 UTC) továbbra is VIctory-NVIDIA-t mutatja vezetőnek 84%-kal (26–30 FPS DLSS-sel, önbejelentve); a játék nem játszható.",
-    "A portwatch-vi.xyz tracker-JSON-ja 11:26 UTC állapotú. A Rockstar Newswire és a Take-Two közleményoldal elérhető volt, de a tartalmat ebben a futásban nem értelmeztem, ezért hivatalos PC-bejelentést nem állítok és nem zárok ki."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 12:53 UTC) óta. A doesleonidaboot.com pillanatképe (13:51 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal (26–30 FPS DLSS-sel, önbejelentve); a játék nem játszható.",
+    "A portwatch-vi.xyz tracker-JSON-ja továbbra is 11:26 UTC állapotú. Új FPS-rekord vagy új projekt nem azonosítható. A Rockstar és Take-Two hivatalos oldalait ebben a futásban nem ellenőriztem újra."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -267,7 +267,7 @@
     "https://github.com/TaynanGT/Vice-Tay/blob/1c72dda543b485bf425dabe681732e21671b8ef6/docs/tests.md": "not_checked",
     "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions": "not_checked",
     "https://www.rockstargames.com/newswire?tag=vi": "no_data",
-    "https://ir.take2games.com/node/32311": "ok",
+    "https://ir.take2games.com/node/32311": "partial",
     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "not_checked",
     "https://portwatch-vi.xyz/data/tracker.json": "ok",
     "https://doesleonidaboot.com/api/snapshot": "ok",
@@ -301,7 +301,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com főoldal és snapshot, portwatch-vi.xyz tracker-JSON, Take-Two és Rockstar Newswire oldal (utóbbi tartalmát nem értelmeztem). Más forrást nem kérdeztem le újra, ezek állapota az előző futás adata. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép és portwatch-vi.xyz tracker-JSON. A Rockstar és Take-Two oldalait, valamint a többi forrást nem kérdeztem le újra, ezek állapota az előző futás adata. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -591,16 +591,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-12-01T05:54:05Z",
+        "checked_at": "2026-12-01T13:54:35Z",
         "source_date": "2026-12-01",
-        "detail": "Tracker-JSON állapota 2026-12-01T02:03Z. Új projektjelöltek, FPS-rekord nincs."
+        "detail": "Tracker-JSON állapota 2026-12-01T11:26Z, az előző futás óta nem frissült. Új FPS-rekord nincs."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-12-01T07:54:15Z",
+        "checked_at": "2026-12-01T13:54:35Z",
         "source_date": "2026-12-01",
-        "detail": "A főoldal pillanatképe változatlan: vezető VIctory-NVIDIA 84%, 8–30 FPS, önbejelentve. Új FPS-rekord nincs."
+        "detail": "A pillanatkép (13:51 UTC) változatlan: vezető VIctory-NVIDIA 84%, 8–30 FPS, önbejelentve. Új FPS-rekord nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
