@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T14:56:00Z",
-  "analyzed_at": "2026-12-01T14:56:00Z",
-  "data_changed": true,
+  "checked_at": "2026-12-01T15:54:15Z",
+  "analyzed_at": "2026-12-01T15:54:15Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
-  "executive_summary": "Új áttörés nincs. Vezető VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. Kisebb frissítések: RAZDA4A Wave 16, victory-fork, KLBF v26.12.1. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Nincs új érdemi fejlemény az előző elemzés óta. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Kisebb fejlemények a doesleonidaboot.com pillanatképe (14:51 UTC) szerint: a RAZDA4A XEN Wave 16 (dec. 1.) 13,67 natív FPS-t közöl Ryzen 5 5600 + RX 9060 XT gépen (p95 84 ms), önbejelentve.",
-    "A victory-fork dec. 1-jei frissítése alapértelmezetté tette a DXR 1.1 hardveres ray queryt, a megosztott GPU/RAM-használat kb. 2,0 GB-ra csökkent. A KLBF Lab v26.12.1 előzetes kiadása megjelent. A ScarlettPort a VIctory-NVIDIA-ra állt át (kb. 3 FPS-ről 16–17 FPS állva, 11–13 FPS járás közben).",
-    "Vezető továbbra is VIctory-NVIDIA (84%). Új FPS-, stabilitási rekord vagy mérföldkő nem azonosítható. A játék nem játszható. A Rockstar Newswire oldala ismét tartalom nélküli vázat adott, a Take-Two oldalát nem kérdeztem le."
+    "Nem történt új, érdemi fejlemény. A doesleonidaboot.com (15:51 UTC) és a portwatch-vi.xyz (14:21 UTC) adatai a ranglistát nem változtatták: vezető VIctory-NVIDIA 84%.",
+    "A portwatch-vi.xyz új, nem ellenőrzött repókat jelzett (scout-találatok). Ezek mérést nem közöltek, ezért nem minősülnek eredménynek.",
+    "A Rockstar Newswire oldala ismét tartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -303,7 +303,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép és a Rockstar Newswire (nem adott tartalmat). A többi forrás állapota az előző futás adata. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép, portwatch-vi.xyz tracker-JSON és a Rockstar Newswire (nem adott tartalmat). A többi forrás állapota az előző futás adata. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
