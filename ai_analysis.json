@@ -1,14 +1,14 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T06:54:23Z",
-  "analyzed_at": "2026-12-01T06:54:23Z",
+  "checked_at": "2026-12-01T07:54:15Z",
+  "analyzed_at": "2026-12-01T07:54:15Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új fejlemény. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 05:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 06:51 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, 25 aktív és 6 levett projekttel.",
-    "A Rockstar Newswire és a Take-Two közleményoldal elérhető (HTTP 200), de a tartalmukat ebben a futásban nem elemeztem, ezért a hivatalos státuszt nem ellenőriztem közvetlenül."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 06:54 UTC) óta. A doesleonidaboot.com főoldala (2026-12-01 07:54 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, 8–30 FPS közötti önbejelentett értékekkel.",
+    "A portwatch-vi.xyz és a gta6recomp.com elérhető, a gta6recomp.com szerint nincs játszható játék. A Rockstar Newswire JavaScript-alapú, cikktartalom nélkül töltődött be, ezért a hivatalos státuszt nem ellenőriztem közvetlenül."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -301,7 +301,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (ok, változatlan vezető és pontszám), portwatch-vi.xyz főoldal (ok), Rockstar Newswire és Take-Two oldal (csak HTTP-elérhetőség). A többi forrást nem kérdeztem le újra. A GitHub API/MCP ebben a munkamenetben nem volt elérhető. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek."
+    "Ebben a futásban lekértem: doesleonidaboot.com főoldal, portwatch-vi.xyz főoldal, gta6recomp.com főoldal (mind ok), vuyp.github.io, gta6index.wiki és tech.ufdmedia.com (csak HTTP-elérhetőség, tartalmat nem elemeztem), Rockstar Newswire (üres JS-váz), Take-Two közleményoldal (csak elérhetőség). A sixonpc.com nem volt elérhető. A GitHub API/MCP nem volt elérhető. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -570,16 +570,16 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-12-01T00:54:23Z",
+        "checked_at": "2026-12-01T07:54:15Z",
         "source_date": "2026-11-23",
         "detail": "Az oldal JavaScript-alapú, cikktartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
-        "status": "ok",
-        "checked_at": "2026-12-01T05:54:05Z",
+        "status": "partial",
+        "checked_at": "2026-12-01T07:54:15Z",
         "source_date": "2026-11-20",
-        "detail": "Közleményoldal elérhető. PC-bejelentést nem láttam. A teljes közleménylistát nem olvastam végig."
+        "detail": "Az IR oldal elérhető, a tartalmat ebben a futásban nem elemeztem. A hivatalos státuszt nem ellenőriztem közvetlenül."
       },
       {
         "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
@@ -598,9 +598,9 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-12-01T05:54:05Z",
+        "checked_at": "2026-12-01T07:54:15Z",
         "source_date": "2026-12-01",
-        "detail": "Pillanatkép 2026-12-01 03:51 UTC. Élmezőny pontszáma változatlan (84%). Új FPS-rekord nincs."
+        "detail": "A főoldal pillanatképe változatlan: vezető VIctory-NVIDIA 84%, 8–30 FPS, önbejelentve. Új FPS-rekord nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
@@ -636,6 +636,27 @@
         "checked_at": "2026-11-30T18:54:12Z",
         "source_date": null,
         "detail": "A GitHub API-hozzáférés ehhez a tárolóhoz ebben a munkamenetben nincs engedélyezve. A kiadásokat közvetett forrásból (doesleonidaboot.com) ismerem."
+      },
+      {
+        "url": "https://portwatch-vi.xyz/",
+        "status": "ok",
+        "checked_at": "2026-12-01T07:54:15Z",
+        "source_date": "2026-12-01",
+        "detail": "A főoldal elérhető, a hivatalos tartalom szerint még nincs játszható port. Új rekord nem azonosítható."
+      },
+      {
+        "url": "https://gta6recomp.com/",
+        "status": "ok",
+        "checked_at": "2026-12-01T07:54:15Z",
+        "source_date": "2026-12-01",
+        "detail": "Az oldal szerint nincs még játszható játék. Új fejlemény nincs."
+      },
+      {
+        "url": "https://sixonpc.com/",
+        "status": "unreachable",
+        "checked_at": "2026-12-01T07:54:15Z",
+        "source_date": null,
+        "detail": "A lekérés nem sikerült (nincs válasz)."
       }
     ],
     "official_verification": "inconclusive",
