@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T07:54:15Z",
-  "analyzed_at": "2026-12-01T07:54:15Z",
+  "checked_at": "2026-12-01T08:55:00Z",
+  "analyzed_at": "2026-12-01T08:55:00Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új fejlemény. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 06:54 UTC) óta. A doesleonidaboot.com főoldala (2026-12-01 07:54 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, 8–30 FPS közötti önbejelentett értékekkel.",
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 07:54 UTC) óta. A doesleonidaboot.com főoldala (2026-12-01 08:54 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, 8–30 FPS közötti önbejelentett értékekkel.",
     "A portwatch-vi.xyz és a gta6recomp.com elérhető, a gta6recomp.com szerint nincs játszható játék. A Rockstar Newswire JavaScript-alapú, cikktartalom nélkül töltődött be, ezért a hivatalos státuszt nem ellenőriztem közvetlenül."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
