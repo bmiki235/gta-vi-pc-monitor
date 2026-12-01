@@ -1,16 +1,15 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T03:54:43Z",
-  "analyzed_at": "2026-12-01T03:54:43Z",
-  "data_changed": true,
+  "checked_at": "2026-12-01T04:54:50Z",
+  "analyzed_at": "2026-12-01T04:54:50Z",
+  "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
-  "executive_summary": "Nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Nincs új fejlemény. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Kisebb változás az előző elemzés (2026-12-01 02:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 03:51 UTC): a KLBF Lab új jelölt kiadása a v26.11.24 RC (korábban v26.11.21), stabil v26.11.19. A ScarlettPort v0.6.0 (nov. 30) RTX 3060-on 16–17 FPS-t közöl állva, 11–13 FPS-t mozgás közben. Önbejelentett.",
-    "A vezető változatlanul VIctory-NVIDIA 84%, DLSS-sel 26–30 FPS. Új FPS-rekord és a ranglista élén változás nincs. 26 aktív projekt van, egyik sem játszható.",
-    "A portwatch-vi.xyz tracker-JSON-ja 2026-12-01 02:03 UTC állapotú. Új projektjelöltek (pl. XSEmu, VIctory-lap) szerepelnek, ellenőrizetlenek.",
-    "A Take-Two közleményoldala elérhető, PC-bejelentést nem tartalmaz. A Rockstar Newswire ebben a futásban nem volt lekérve, ezért a hivatalos státuszt nem ellenőriztem közvetlenül."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 03:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 04:51 UTC) változatlan ranglistát mutat: vezető VIctory-NVIDIA 84%, 26 aktív és 5 levett projekt.",
+    "A portwatch-vi.xyz tracker-JSON-ja továbbra is a 2026-12-01 02:03 UTC-s állapotot adja. Új FPS-rekord, stabilitási rekord vagy áttörés nem jelent meg.",
+    "A Take-Two közleményoldala elérhető, PC-bejelentést nem tartalmaz. A Rockstar Newswire oldalát elértem, de tartalmát nem tudtam kiolvasni, ezért a hivatalos státuszt közvetlenül nem ellenőriztem."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -303,7 +302,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (ok), portwatch-vi.xyz tracker-JSON (ok), Take-Two közleményoldal (ok, PC-bejelentés nincs). A Rockstar Newswire és a többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem teljes körűen. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A JSON szintaxisát és a kötelező mezőket ellenőriztem, a jsonschema-validátor nem volt elérhető, ezért teljes sémavalidálás nem történt."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (ok), portwatch-vi.xyz tracker-JSON (ok), Take-Two közleményoldal (ok, PC-bejelentés nincs), Rockstar Newswire (elérhető, tartalom nem kiolvasható). A többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem teljes körűen. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A JSON szintaxisát és a kötelező mezőket ellenőriztem, a teljes sémavalidálás a validátor hiányában korlátozott."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -579,7 +578,7 @@
       {
         "url": "https://ir.take2games.com/node/32311",
         "status": "ok",
-        "checked_at": "2026-12-01T03:54:43Z",
+        "checked_at": "2026-12-01T04:54:50Z",
         "source_date": "2026-11-20",
         "detail": "Közleményoldal elérhető. PC-bejelentést nem láttam. A teljes közleménylistát nem olvastam végig."
       },
@@ -593,14 +592,14 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-12-01T03:54:43Z",
+        "checked_at": "2026-12-01T04:54:50Z",
         "source_date": "2026-12-01",
         "detail": "Tracker-JSON állapota 2026-12-01T02:03Z. Új projektjelöltek, FPS-rekord nincs."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-12-01T03:54:43Z",
+        "checked_at": "2026-12-01T04:54:50Z",
         "source_date": "2026-12-01",
         "detail": "Pillanatkép 2026-12-01 03:51 UTC. Élmezőny pontszáma változatlan (84%). Új FPS-rekord nincs."
       },
