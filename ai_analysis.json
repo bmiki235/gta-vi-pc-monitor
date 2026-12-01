@@ -1,15 +1,17 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T15:54:15Z",
-  "analyzed_at": "2026-12-01T15:54:15Z",
-  "data_changed": false,
+  "checked_at": "2026-12-01T16:54:07Z",
+  "analyzed_at": "2026-12-01T16:54:07Z",
+  "data_changed": true,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
-  "executive_summary": "Nincs új érdemi fejlemény az előző elemzés óta. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
+  "executive_summary": "Kisebb frissítések, áttörés nincs. Vezető továbbra is VIctory-NVIDIA (84): DLSS-sel 26–30 FPS, önbejelentve. Új: RAZDA4A Wave 16, KLBF Lab előzetes kiadások, victory-fork natív RT. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nem történt új, érdemi fejlemény. A doesleonidaboot.com (15:51 UTC) és a portwatch-vi.xyz (14:21 UTC) adatai a ranglistát nem változtatták: vezető VIctory-NVIDIA 84%.",
-    "A portwatch-vi.xyz új, nem ellenőrzött repókat jelzett (scout-találatok). Ezek mérést nem közöltek, ezért nem minősülnek eredménynek.",
-    "A Rockstar Newswire oldala ismét tartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
+    "A doesleonidaboot.com (2026-12-01 16:51 UTC) szerint a ranglista élén nincs változás: VIctory-NVIDIA 84, RAZDA4A XEN és AnyXboxX 83.",
+    "Új közlések (önbejelentett): RAZDA4A XEN Wave 16 (13,67 natív FPS Ryzen 5 5600 + RX 9060 XT), victory-fork natív DXR alapértelmezés (8–13 FPS, VRAM-túllépésnél 2–7), KLBF Lab v26.12.1–.3 előzetes kiadások.",
+    "A VItoriaBr offline állapotba került. Nem ellenőrzött, nincs független megerősítés.",
+    "A portwatch-vi.xyz főoldala üres, betöltetlen állapotot mutatott. Ebből új adat nem származik.",
+    "Új rekordot vagy áttörést nem jelentek. Korábban jelentett eseményhez új riasztás nem tartozik."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -280,7 +282,8 @@
     "https://github.com/trustno1-coder/VIctory-NVIDIA/releases": "ok",
     "https://doesleonidaboot.com/": "ok",
     "https://www.rockstargames.com/newswire": "no_data",
-    "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases": "unreachable"
+    "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases": "unreachable",
+    "https://portwatch-vi.xyz/": "partial"
   },
   "sources": [
     "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
@@ -303,7 +306,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép, portwatch-vi.xyz tracker-JSON és a Rockstar Newswire (nem adott tartalmat). A többi forrás állapota az előző futás adata. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép és a portwatch-vi.xyz főoldal. A többi forrás állapota korábbi futásból származik. A ranglistaértékek önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A hivatalos státuszt nem ellenőriztem közvetlenül. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -600,9 +603,9 @@
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-12-01T14:56:00Z",
+        "checked_at": "2026-12-01T16:54:07Z",
         "source_date": "2026-12-01",
-        "detail": "Pillanatkép 14:51 UTC: vezető VIctory-NVIDIA 84%. RAZDA4A Wave 16, victory-fork és KLBF v26.12.1 frissítés. Nincs új rekord."
+        "detail": "Pillanatkép lekérve, 25 aktív és 6 visszavont projekt."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
@@ -641,10 +644,10 @@
       },
       {
         "url": "https://portwatch-vi.xyz/",
-        "status": "ok",
-        "checked_at": "2026-12-01T07:54:15Z",
+        "status": "partial",
+        "checked_at": "2026-12-01T16:54:07Z",
         "source_date": "2026-12-01",
-        "detail": "A főoldal elérhető, a hivatalos tartalom szerint még nincs játszható port. Új rekord nem azonosítható."
+        "detail": "A főoldal betöltetlen, adatot nem közölt."
       },
       {
         "url": "https://gta6recomp.com/",
