@@ -1,15 +1,14 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-11-30T23:53:36Z",
-  "analyzed_at": "2026-11-30T23:53:36Z",
+  "checked_at": "2026-12-01T00:54:23Z",
+  "analyzed_at": "2026-12-01T00:54:23Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-11-30 22:53 UTC) óta. A doesleonidaboot.com pillanatképe (2026-11-30 23:51 UTC): VIctory-NVIDIA 84%, DLSS-sel 26–30 FPS, a játék nem játszható. Új FPS-rekord nincs.",
-    "A KLBF Lab v26.11.24 kiadásjelölt és a VIctory-NVIDIA november 30-i frissítése szerepel a listában, mérési adat nélkül, riasztást nem indokolnak.",
-    "A portwatch-vi.xyz oldala dinamikusan tölt be, a lekért szöveg csak helyőrzőket tartalmazott. A Rockstar Newswire-t ebben a futásban nem ellenőriztem."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-11-30 23:53 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 00:51 UTC): VIctory-NVIDIA 84%, DLSS-sel 26–30 FPS, a játék nem játszható. Új FPS-rekord nincs.",
+    "A portwatch-vi.xyz tracker-JSON-ja 2026-11-30 22:15 UTC állapotú, az előzőnél nem újabb. A Take-Two közleményoldala elérhető, PC-bejelentést nem láttam (legfrissebb szöveg: 2026-11-20). A Rockstar Newswire JavaScript-alapú, cikktartalmat nem adott, ezért hivatalos státuszt közvetlenül nem ellenőriztem."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -269,7 +268,7 @@
     "https://www.rockstargames.com/newswire?tag=vi": "no_data",
     "https://ir.take2games.com/node/32311": "ok",
     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": "not_checked",
-    "https://portwatch-vi.xyz/data/tracker.json": "no_data",
+    "https://portwatch-vi.xyz/data/tracker.json": "ok",
     "https://doesleonidaboot.com/api/snapshot": "ok",
     "https://gta6-port-timeline.vercel.app/data/timeline.json": "unreachable",
     "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/": "ok",
@@ -301,7 +300,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban a doesleonidaboot.com és a portwatch-vi.xyz oldalát kértem le (utóbbi dinamikus, adat nélkül). A többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt ebben a futásban nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A jsonschema-validátor nem volt elérhető, ezért a JSON szintaxisát és a kötelező mezőket kézzel ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép, portwatch-vi.xyz tracker-JSON, Take-Two közleményoldal, Rockstar Newswire (üres váz), ufdmedia tracker (csak lekérve, tartalmát nem értékeltem), GitHub kiadási oldal (403). A többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A jsonschema-validátor nem volt elérhető, ezért a JSON szintaxisát és a kötelező mezőket kézzel ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -570,16 +569,16 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-11-30T19:54:09Z",
+        "checked_at": "2026-12-01T00:54:23Z",
         "source_date": "2026-11-23",
-        "detail": "Az oldal JavaScript-alapú, a lekérés cikktartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
+        "detail": "Az oldal JavaScript-alapú, cikktartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
       },
       {
         "url": "https://ir.take2games.com/node/32311",
         "status": "ok",
-        "checked_at": "2026-11-30T18:54:12Z",
+        "checked_at": "2026-12-01T00:54:23Z",
         "source_date": "2026-11-20",
-        "detail": "Közleményoldal elérhető. A 2026-11-19-i szöveg PS5-öt és Xbox Series X|S-t említ, PC-t nem. PC-bejelentést nem láttam. A teljes közleménylistát nem olvastam végig."
+        "detail": "Közleményoldal elérhető. PC-bejelentést nem láttam. A teljes közleménylistát nem olvastam végig."
       },
       {
         "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
@@ -591,16 +590,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-11-30T18:54:12Z",
+        "checked_at": "2026-12-01T00:54:23Z",
         "source_date": "2026-11-30",
-        "detail": "Tracker-JSON állapota 2026-11-30T16:18:36Z. Új hír nincs az előző ellenőrzés óta (legutóbb PortWatch Lab, nov. 29)."
+        "detail": "Tracker-JSON állapota 2026-11-30T22:15Z. Az előzőnél nem újabb, új hír nincs."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-11-30T18:54:12Z",
-        "source_date": "2026-11-30",
-        "detail": "Pillanatkép 2026-11-30 18:51 UTC. Élmezőny pontszáma változatlan (84%). Új: KLBF Lab v26.11.19 stabil és v26.11.21 RC. Új FPS-rekord nincs."
+        "checked_at": "2026-12-01T00:54:23Z",
+        "source_date": "2026-12-01",
+        "detail": "Pillanatkép 2026-12-01 00:51 UTC. Élmezőny pontszáma változatlan (84%). Új FPS-rekord nincs."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
