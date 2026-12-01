@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T01:54:25Z",
-  "analyzed_at": "2026-12-01T01:54:25Z",
+  "checked_at": "2026-12-01T02:54:11Z",
+  "analyzed_at": "2026-12-01T02:54:11Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új áttörés. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 00:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 01:51 UTC): vezető továbbra is VIctory-NVIDIA 84%, DLSS-sel 26–30 FPS, a játék nem játszható. Új FPS-rekord nincs.",
-    "Apróbb, önbejelentett mozgás: a pillanatkép szerint a Five Star Recomp december 1-jén eljut az első irányítható pillanatig a börtönjelenetben (~5,5 FPS), a KLBF Lab pedig v26.11.24 RC-t közöl. Mindkettő ellenőrizetlen közösségi állítás, nem áttörés.",
-    "A Take-Two közleményoldala elérhető, PC-bejelentést nem láttam. A Rockstar Newswire-t ebben a futásban nem értékeltem, ezért hivatalos státuszt közvetlenül nem ellenőriztem."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 01:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 02:51 UTC): vezető továbbra is VIctory-NVIDIA 84%, DLSS-sel 26–30 FPS, a játék nem játszható. Új FPS-rekord nincs.",
+    "A ranglista 2–5. helye változatlan (RAZDA4A XEN 83%, AnyXboxX 83%, victory-fork 82%, KLBF Lab 82%). Az oldal szerint 26 aktív projekt van, egyik sem játszható. Önbejelentett értékek.",
+    "A Rockstar Newswire oldal ebben a futásban nem adott értékelhető tartalmat, ezért hivatalos PC-bejelentést közvetlenül nem tudtam ellenőrizni."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -301,7 +301,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép, portwatch-vi.xyz (elérhető, tartalmát nem értékeltem újra), Take-Two közleményoldal, ufdmedia tracker (csak lekérve). A többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. Az 1.1-es JSON-sémával jsonschema-validátorral ellenőriztem, hibát nem talált."
+    "Ebben a futásban lekértem: doesleonidaboot.com (ok), Rockstar Newswire (nem adott értékelhető tartalmat). A többi forrás állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem közvetlenül. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A JSON szintaxisát és a kötelező mezőket ellenőriztem, a jsonschema-validátor nem volt elérhető, ezért teljes sémavalidálás nem történt."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
