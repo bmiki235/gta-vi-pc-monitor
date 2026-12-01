@@ -1,15 +1,14 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T05:54:05Z",
-  "analyzed_at": "2026-12-01T05:54:05Z",
+  "checked_at": "2026-12-01T06:54:23Z",
+  "analyzed_at": "2026-12-01T06:54:23Z",
   "data_changed": false,
   "overall_status": "Natív PC-kiadás nincs. A játék a doesleonidaboot.com szerint elindul, de nem játszható. Vezető: VIctory-NVIDIA (84%). Minden érték önbejelentett",
   "executive_summary": "Nincs új fejlemény. Vezető továbbra is VIctory-NVIDIA (84%): DLSS-sel 26–30 FPS, natívan kb. 16–18 FPS, önbejelentve. A játék nem játszható. Natív PC-kiadásról nincs hivatalos hír.",
   "changes_since_last_run": [
-    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 04:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 05:51 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, a levett projektek száma 6, az aktív projektek száma 25 (az előző elemzésben 26 szerepelt, ez a forrás számlálási módosítása lehet).",
-    "A portwatch-vi.xyz tracker-JSON frissítési ideje 2026-12-01 05:17 UTC. Új FPS-rekordot, stabilitási rekordot vagy áttörést nem találtam, a legfrissebb hír november 29-i.",
-    "A Take-Two közleményoldala elérhető, PC-bejelentést nem tartalmaz. A Rockstar Newswire-t ebben a futásban nem kérdeztem le újra, ezért a hivatalos státuszt közvetlenül nem ellenőriztem."
+    "Nincs érdemi új fejlemény az előző elemzés (2026-12-01 05:54 UTC) óta. A doesleonidaboot.com pillanatképe (2026-12-01 06:51 UTC) változatlanul VIctory-NVIDIA-t mutatja vezetőnek 84%-kal, 25 aktív és 6 levett projekttel.",
+    "A Rockstar Newswire és a Take-Two közleményoldal elérhető (HTTP 200), de a tartalmukat ebben a futásban nem elemeztem, ezért a hivatalos státuszt nem ellenőriztem közvetlenül."
   ],
   "development_trend": "A friss fejlesztői közlésekben eltérő hardverre és renderelési profilokra optimalizálnak. Az eredmények jelenet, konzolprofil és RT-beállítás szerint szórnak.",
   "technical_blockers": [
@@ -302,7 +301,7 @@
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (ok), portwatch-vi.xyz tracker-JSON (ok), Take-Two közleményoldal (ok, PC-bejelentés nincs). A Rockstar Newswire-t és a többi forrást nem kérdeztem le újra, azok állapota korábbi ellenőrzésből származik. A hivatalos Rockstar/Take-Two státuszt nem ellenőriztem teljes körűen. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek. A JSON szintaxisát és a kötelező mezőket ellenőriztem, a teljes sémavalidálás a validátor hiányában korlátozott."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (ok, változatlan vezető és pontszám), portwatch-vi.xyz főoldal (ok), Rockstar Newswire és Take-Two oldal (csak HTTP-elérhetőség). A többi forrást nem kérdeztem le újra. A GitHub API/MCP ebben a munkamenetben nem volt elérhető. A ranglistaértékek önbejelentettek, a forrásdátumok pontatlanok lehetnek."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
