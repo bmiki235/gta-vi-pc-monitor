@@ -1,16 +1,15 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T19:54:58Z",
-  "analyzed_at": "2026-12-01T19:54:58Z",
-  "data_changed": true,
-  "overall_status": "Natív PC-kiadás nincs. A Take-Two 2026-12-01-én DMCA-val levetette a VIctory-t, a VIctory-NVIDIA-t és forkhálózataikat. A ranglista éle: foxhound (83). Játszható build nincs",
-  "executive_summary": "Rendkívüli fejlemény: a Take-Two ma esti DMCA-felszólításai nyomán a GitHub letiltotta a VIctory, a VIctory-NVIDIA és a hozzájuk tartozó forkhálózatokat (kb. 7900 tároló). A korábbi éllovas VIctory-NVIDIA offline. Új vezető: foxhound (83), önbejelentve. Játszható build és hivatalos PC-bejelentés nincs.",
+  "checked_at": "2026-12-02T07:54:27Z",
+  "analyzed_at": "2026-12-02T07:54:27Z",
+  "data_changed": false,
+  "overall_status": "Natív PC-kiadás nincs. Az utolsó elemzés óta nincs érdemi új fejlemény. Éllovas: foxhound (83, önbejelentett). Játszható build nincs",
+  "executive_summary": "Nincs új fejlemény az előző elemzés óta. A Take-Two 2026-12-01-i DMCA-hullámának hatása marad: VIctory, VIctory-NVIDIA és forkjaik offline. Éllovas: foxhound (83). Játszható build és hivatalos PC-bejelentés nincs.",
   "changes_since_last_run": [
-    "2026-12-01 18:43–19:00 UTC között a GitHub 11 Take-Two DMCA-felszólítást teljesített: VIctory, VIctory-NVIDIA, victory-fork és forkhálózataik letiltva. A GitHub nyilvános DMCA-naplóját közvetlenül ellenőriztem. A trustno1-coder/VIctory-NVIDIA címe 403-at ad.",
-    "A portwatch-vi.xyz szerint kilenc követett build esett ki, köztük VIctory-NVIDIA, RAZDA4A-XEN, AnyXboxX és DexNom. A doesleonidaboot.com ranglistáján 17 projekt van lehúzva (pulled).",
-    "A ranglista éle megváltozott: foxhound 83 (1440p DLSS, 15–30 FPS, önbejelentett), utána victory-xmem 82 és victory-rdna 82. A korábbi vezető VIctory-NVIDIA már nem elérhető.",
-    "Kelvaroq, XCL és foxhound nem szerepelt a mai letiltásban (portwatch szerint). Új FPS-rekord, játszható verzió vagy hivatalos PC-bejelentés nincs."
+    "Érdemi új fejlemény nincs. A doesleonidaboot.com (2026-12-02T07:51Z) és a portwatch-vi.xyz (2026-12-02T05:21Z) ugyanazt a helyzetet mutatja: foxhound 83, 25 aktív és 17 letiltott projekt.",
+    "Csak rutin fejlesztői aktivitás látszik (foxhound README, XCL, Mandy és Five Star Recomp beolvasztott PR-jei). A portwatch új, nem ellenőrzött jelölteket listáz, ezek nem minősülnek eredménynek.",
+    "Új FPS- vagy stabilitási rekord, játszható verzió, új letiltás és hivatalos Rockstar PC-bejelentés nincs. A korábban jelentett események nem újak."
   ],
   "development_trend": "A fejlesztés jogi nyomás alatt széttöredezik. A legjobb nyilvános építőelemek (VIctory-család) elérhetetlenek, a fejlesztés a megmaradt forkokra (foxhound, xmem, RDNA, Kelvaroq, XCL) és privát építésekre tevődik át. Rövid távon lassulás várható, a hosszabb hatás még nem ítélhető meg.",
   "technical_blockers": [
@@ -337,7 +336,7 @@
     "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (2026-12-01T19:51Z), portwatch-vi.xyz tracker-JSON (2026-12-01T17:02Z), a GitHub DMCA-napló egy bejegyzését, a Take-Two IR-oldalt és a Rockstar Newswire-t. A Newswire tartalmat nem adott, a hivatalos státuszt nem ellenőriztem teljesen közvetlenül. A tárolók állapotát (offline) a trackerek és egy 403-as ellenőrzés alapján állapítottam meg. A korábbi FPS-mérések önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A többi forrás állapota korábbi futásból származik. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (2026-12-02T07:51Z) és portwatch-vi.xyz tracker-JSON (2026-12-02T05:21Z). A Rockstar Newswire HTTP 200-at adott, tartalmat nem elemeztem. A Take-Two IR-oldal átirányított, a GitHub API és a DMCA-napló 403-at adott. A hivatalos státuszt ezért nem ellenőriztem közvetlenül. A projektek FPS-adatai önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A többi forrás állapota korábbi futásból származik. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
