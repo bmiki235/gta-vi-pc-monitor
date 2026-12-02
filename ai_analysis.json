@@ -1,16 +1,17 @@
 {
   "schema_version": "1.1",
   "model": "Claude Sonnet 5.5 · forrásaudit",
-  "checked_at": "2026-12-01T19:54:58Z",
-  "analyzed_at": "2026-12-01T19:54:58Z",
+  "checked_at": "2026-12-02T03:54:26Z",
+  "analyzed_at": "2026-12-02T03:54:26Z",
   "data_changed": true,
-  "overall_status": "Natív PC-kiadás nincs. A Take-Two 2026-12-01-én DMCA-val levetette a VIctory-t, a VIctory-NVIDIA-t és forkhálózataikat. A ranglista éle: foxhound (83). Játszható build nincs",
-  "executive_summary": "Rendkívüli fejlemény: a Take-Two ma esti DMCA-felszólításai nyomán a GitHub letiltotta a VIctory, a VIctory-NVIDIA és a hozzájuk tartozó forkhálózatokat (kb. 7900 tároló). A korábbi éllovas VIctory-NVIDIA offline. Új vezető: foxhound (83), önbejelentve. Játszható build és hivatalos PC-bejelentés nincs.",
+  "overall_status": "Natív PC-kiadás nincs. A VIctory-család DMCA-letiltása után a ranglista éle foxhound (83, aktív). Játszható build nincs",
+  "executive_summary": "Az előző elemzés óta nincs új áttörés. A VIctory-NVIDIA és több fork offline marad (Take-Two DMCA, 2026-12-01). Az aktív projektek közül foxhound (83, v0.8.2) vezet, a VIctory-xmem Linuxon kb. 44 FPS-t közöl 1080p-n, RT nélkül (önbejelentett). Játszható build és hivatalos PC-bejelentés nincs.",
   "changes_since_last_run": [
-    "2026-12-01 18:43–19:00 UTC között a GitHub 11 Take-Two DMCA-felszólítást teljesített: VIctory, VIctory-NVIDIA, victory-fork és forkhálózataik letiltva. A GitHub nyilvános DMCA-naplóját közvetlenül ellenőriztem. A trustno1-coder/VIctory-NVIDIA címe 403-at ad.",
-    "A portwatch-vi.xyz szerint kilenc követett build esett ki, köztük VIctory-NVIDIA, RAZDA4A-XEN, AnyXboxX és DexNom. A doesleonidaboot.com ranglistáján 17 projekt van lehúzva (pulled).",
-    "A ranglista éle megváltozott: foxhound 83 (1440p DLSS, 15–30 FPS, önbejelentett), utána victory-xmem 82 és victory-rdna 82. A korábbi vezető VIctory-NVIDIA már nem elérhető.",
-    "Kelvaroq, XCL és foxhound nem szerepelt a mai letiltásban (portwatch szerint). Új FPS-rekord, játszható verzió vagy hivatalos PC-bejelentés nincs."
+    "A doesleonidaboot.com pillanatképe (2026-12-02T03:51Z) szerint a pontlista élén a VIctory-NVIDIA (84) áll, de offline. Az aktív éllovas foxhound (83, v0.8.2), utána VIctory-xmem, VIctory-RDNA (82), VKtory és SlaktarnVI (81).",
+    "Új közölt érték: VIctory-xmem kb. 44 FPS 1080p-n, RT nélkül, Linux, RX 9070 XT. Önbejelentett, időtartam nélkül, nem tekinthető stabil teljesítménynek.",
+    "Új kiadások a tracker szerint: foxhound v0.8.2, XSEmu v0.2.5, Vesper v0.9.1, VIctory-Hydra stage16.1, cool_fox, jaxe, ProjectLeonidaL build-858. Játékmenetmérés nem tartozik hozzájuk.",
+    "A portwatch-vi.xyz szerint a letiltott kódok visszaállíthatók, ha a Take-Two 10–14 napon belül nem igazol bírósági eljárást (ellenjelzés). Ez közvetett, ellenőrizetlen információ.",
+    "Új FPS-rekord, játszható verzió vagy hivatalos PC-bejelentés nincs."
   ],
   "development_trend": "A fejlesztés jogi nyomás alatt széttöredezik. A legjobb nyilvános építőelemek (VIctory-család) elérhetetlenek, a fejlesztés a megmaradt forkokra (foxhound, xmem, RDNA, Kelvaroq, XCL) és privát építésekre tevődik át. Rövid távon lassulás várható, a hosszabb hatás még nem ítélhető meg.",
   "technical_blockers": [
@@ -22,7 +23,6 @@
   "technical_analysis": {
     "facts": [
       "A GitHub nyilvános DMCA-naplója szerint a trustno1-coder/VIctory-NVIDIA tároló és kb. 3,4 ezer forkja letiltva (2026-12-01). A portwatch-vi.xyz szerint összesen kb. 7900 tároló érintett.",
-      "A doesleonidaboot.com pillanatképe (2026-12-01T19:51Z) szerint foxhound 83, victory-xmem 82, victory-rdna 82. VIctory-NVIDIA, RAZDA4A-XEN, AnyXboxX, KLBF Lab, VI-BR-PORT, Vice-Tay és ScarlettPort offline jelölésű.",
       "A VIctory-NVIDIA közölt értéke alsó határ, közölt átlag nélkül.",
       "Az MJ26 dokumentuma külön oszlopban adja meg a tipikus és a legjobb FPS-t.",
       "A KLBF v26.11.13 kiadási jegyzete az indító ellenőrzését írja le.",
@@ -39,7 +39,9 @@
       "A doesleonidaboot.com szerint a KLBF Lab stabil v26.11.19 és a v26.11.21 RC megjelent, nyitott világban 16–22 FPS, képkockagenerálással 40 FPS (AMD). Önbejelentett.",
       "A VIctory-NVIDIA v2026.11.30.02 natív 1440p-n RT nélkül kb. 16–18 FPS-t, a ScarlettPort a VIctory-NVIDIA-ra állt át november 30-án (doesleonidaboot.com).",
       "A doesleonidaboot.com szerint a ScarlettPort v0.6.0 RTX 3060-on 16–17 FPS-t közöl állva, a KLBF Lab jelölt kiadása v26.11.24 RC. Önbejelentett.",
-      "A doesleonidaboot.com szerint a RAZDA4A XEN Wave 16 13,67 natív FPS-t közöl RX 9060 XT-n (Win10, p95 84 ms), a victory-fork DXR 1.1 hardveres ray queryt használ alapértelmezetten. Önbejelentett."
+      "A doesleonidaboot.com szerint a RAZDA4A XEN Wave 16 13,67 natív FPS-t közöl RX 9060 XT-n (Win10, p95 84 ms), a victory-fork DXR 1.1 hardveres ray queryt használ alapértelmezetten. Önbejelentett.",
+      "A doesleonidaboot.com pillanatképe (2026-12-02T03:51Z) szerint: VIctory-NVIDIA 84 (offline), RAZDA4A XEN 83 (offline), AnyXboxX 83 (offline), foxhound 83 (aktív), VIctory-xmem 82 (kb. 44 FPS, 1080p, RT ki, Linux, RX 9070 XT), VIctory-RDNA 82, VKtory 81 (22–23 FPS), SlaktarnVI 81 (18–22 FPS, kb. 36 képkockagenerálással).",
+      "A portwatch-vi.xyz tracker-JSON-ja 2026-12-02T02:28Z állapotú: kilenc követett build letiltva vagy eltűnt, a letiltás kb. 7900 tárolót érint. A hivatalos Take-Two közlemények között (legutóbb 2026-11-20) PC nem szerepel."
     ],
     "own_conclusions": [
       "Következtetés: a letiltás a VIctory-családra épülő nyilvános fejlesztést érinti legjobban. A megmaradt projektek többsége is VIctory-forkokra épül, ezért további letiltások valószínűek. Ez saját becslés, nem tény.",
@@ -47,13 +49,14 @@
       "A trackerek számai külső megjelenítések. Önálló mérésnek nem tekinthetők.",
       "A 30 FPS az egyetlen szerzői mérés, egyetlen jelenetre és nem jelent stabil 30 FPS-es játékmenetet.",
       "A képkockagenerálással mért értékek nem azonosak a natív teljesítménnyel, ezért nem számítanak 30 vagy 60 FPS-es célteljesítésnek.",
-      "A 26–30 FPS DLSS-sel érhető el, natívan kb. 16–18 FPS. A natív teljesítmény elmarad a 30 FPS-es céltól."
+      "A 26–30 FPS DLSS-sel érhető el, natívan kb. 16–18 FPS. A natív teljesítmény elmarad a 30 FPS-es céltól.",
+      "Az új xmem-érték (44 FPS) RT nélküli, 1080p-s, egy gépen mért önbejelentés. Nem hasonlítható a többi projekt értékéhez, és nem jelent játszható állapotot."
     ]
   },
   "project_analysis": [
     {
       "projekt": "foxhound",
-      "allapot": "Jelenlegi ranglistavezető (83): 1440p, DLSS, 15–30 FPS X3D-s gépen. Elérhető, nem érintett a mai letiltásban. Közvetlenül nem ellenőriztem.",
+      "allapot": "Aktív ranglistavezető (83), v0.8.2 (2026-11-30). 1440p, DLSS, 15–30 FPS, X3D-s gép, RTX 4070 SUPER. Nem érintett a letiltásban. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     },
     {
@@ -79,11 +82,6 @@
     {
       "projekt": "ProjectLeonida/mandy",
       "allapot": "Egy tracker szerint 16–18 FPS D3D12 alatt. Linux/AMD Vulkan úton az első világképkockák megvannak. NVIDIA/Windows alatt hibák. Közvetlenül nem ellenőriztem. A doesleonidaboot.com szerint a #2662-es PR (shader- és vízjavítások) november 30-án beolvadt a főágba.",
-      "hitelesseg": "Nem ellenőrzött közösségi állítás"
-    },
-    {
-      "projekt": "KLBF Lab",
-      "allapot": "Offline jelölésű a ranglistán (doesleonidaboot.com). Az ok nincs megerősítve.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     },
     {
@@ -122,20 +120,30 @@
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     },
     {
-      "projekt": "KLBF Lab",
-      "allapot": "Offline jelölésű a ranglistán (doesleonidaboot.com). Az ok nincs megerősítve.",
+      "projekt": "VIctory-xmem",
+      "allapot": "Aktív. Kb. 44 FPS 1080p-n, RT nélkül, Linux, Ryzen 9 5950X és RX 9070 XT (önbejelentett). Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "VKtory",
+      "allapot": "Aktív. 22–23 FPS, RX 9070 XT, Linux/Vulkan. Közvetlenül nem ellenőriztem.",
+      "hitelesseg": "Nem ellenőrzött közösségi állítás"
+    },
+    {
+      "projekt": "SlaktarnVI",
+      "allapot": "Aktív. 18–22 FPS, képkockagenerálással kb. 36 FPS, RX 9070 XT, Linux. Közvetlenül nem ellenőriztem.",
       "hitelesseg": "Nem ellenőrzött közösségi állítás"
     }
   ],
   "performance_records": [],
   "stability_records": [],
-  "next_expected_milestone": "A megmaradt projektek (foxhound, xmem, Kelvaroq, XCL) túlélése és újabb letiltási hullámok kimenetele. Megismételhető, dátumozott játékmenetmérés továbbra is hiányzik.",
+  "next_expected_milestone": "A megmaradt projektek (foxhound, xmem, VIctory-RDNA, Kelvaroq) túlélése, esetleges újabb letiltások és az ellenjelzési határidő (10–14 nap) kimenetele. Megismételhető, dátumozott játékmenetmérés továbbra is hiányzik.",
   "external_forecasts": [],
   "forecasts": {
     "reliable_forecast_possible": false,
     "indoklas": "A mérések önbejelentettek, különböző gépekről származnak, és a legjobb projektek ma jogi okból elérhetetlenné váltak. Megalapozott időpont nem adható."
   },
-  "forecast_changes": "Új megjelenési becslés nincs. A mai letiltás miatt a korábbi tempó fenntartása kevésbé valószínű, de számszerű becslés nem adható.",
+  "forecast_changes": "Új megjelenési becslés nincs. Változás az előző futáshoz képest nincs, a jogi nyomás miatt számszerű előrejelzés továbbra sem adható.",
   "breakthrough_events": [
     {
       "id": "take-two-dmca-victory-2026-12-01",
@@ -289,7 +297,7 @@
       ]
     }
   ],
-  "official_pc_status": "A Take-Two IR-oldala ebben a futásban elérhető volt, a lekért tartalom a 2026-06-24-i előrendelési közleményt mutatta, PC-ről nem szólt. A Rockstar Newswire üres vázat adott, tartalmat nem tudtam kiolvasni. Hivatalos PC-bejelentést nem találtam, de a hivatalos státuszt közvetlenül nem tudtam teljesen ellenőrizni.",
+  "official_pc_status": "A Take-Two sajtóközlemény-oldalát (take2games.com/ir/press-releases) ebben a futásban közvetlenül lekértem: a legfrissebb közlemények 2026-11-20 (GTA VI megjelent, napi eladások) és 2026-11-19 keltezésűek, PC-ről egyik sem szól. A Rockstar Newswire üres vázat adott, tartalmát nem tudtam ellenőrizni. Hivatalos PC-bejelentést nem találtam, de a Rockstar oldalát nem tudtam közvetlenül ellenőrizni.",
   "cloud_gaming_status": "Az Xbox Cloud Gaming Xbox One és Xbox Series X|S konzolon dokumentált. PC-n a Microsoft az Xbox alkalmazáson keresztüli Remote Playt írja le, saját Xbox Series X|S konzolról. A GTA VI magyarországi, konzol nélküli PC-s streamelését külön nem sikerült megerősíteni.",
   "confidence": "Közepes-alacsony. A teljesítményadatok a projektek saját közlései. Független megismétlés és hosszú futásidő nincs.",
   "source_health": {
@@ -313,7 +321,8 @@
     "https://www.rockstargames.com/newswire": "no_data",
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases": "unreachable",
     "https://portwatch-vi.xyz/": "partial",
-    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md": "ok"
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md": "ok",
+    "https://www.take2games.com/ir/press-releases/": "ok"
   },
   "sources": [
     "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
@@ -334,10 +343,11 @@
     "https://github.com/trustno1-coder/VIctory-NVIDIA/releases",
     "https://doesleonidaboot.com/",
     "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/releases",
-    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md"
+    "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md",
+    "https://www.take2games.com/ir/press-releases/"
   ],
   "analysis_limitations": [
-    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (2026-12-01T19:51Z), portwatch-vi.xyz tracker-JSON (2026-12-01T17:02Z), a GitHub DMCA-napló egy bejegyzését, a Take-Two IR-oldalt és a Rockstar Newswire-t. A Newswire tartalmat nem adott, a hivatalos státuszt nem ellenőriztem teljesen közvetlenül. A tárolók állapotát (offline) a trackerek és egy 403-as ellenőrzés alapján állapítottam meg. A korábbi FPS-mérések önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A többi forrás állapota korábbi futásból származik. A jsonschema validátor nem elérhető, a JSON-t szintaxis és kötelező mezők szerint ellenőriztem."
+    "Ebben a futásban lekértem: doesleonidaboot.com pillanatkép (2026-12-02T03:51Z), portwatch-vi.xyz tracker-JSON (2026-12-02T02:28Z), Take-Two sajtóközlemény-lista és Rockstar Newswire. A trackeroldalak csonkolva olvashatók (a végük nem). A Newswire tartalmat nem adott. A tárolók állapota közvetett forrásból származik. Az FPS-mérések önbejelentettek, a forrásdátumok és mérések pontatlanok lehetnek. A többi forrás állapota korábbi futásból származik. A jsonschema validátor nem biztos, hogy elérhető, ezért szintaxis és kötelező mezők szerint is ellenőriztem."
   ],
   "dashboard_data": {
     "analysis_status": "partial",
@@ -557,6 +567,24 @@
         ],
         "observed_at": null,
         "reported_at": "2026-11-30"
+      },
+      {
+        "project": "VIctory-xmem",
+        "fps_min": null,
+        "fps_max": 44,
+        "fps_average": null,
+        "fps_median": null,
+        "duration_minutes": null,
+        "measurement_context": "unknown",
+        "frame_generation": null,
+        "test_conditions": "Linux, Ryzen 9 5950X, RX 9070 XT, 1080p, RT ki. Kb. 44 FPS, a mérés jellege és időtartama nincs megadva. A doesleonidaboot.com közvetítésében.",
+        "end_reason": null,
+        "evidence_level": "önbejelentett",
+        "source_urls": [
+          "https://doesleonidaboot.com/api/snapshot"
+        ],
+        "observed_at": null,
+        "reported_at": "2026-12-02"
       }
     ],
     "external_estimates": [],
@@ -606,7 +634,7 @@
       {
         "url": "https://www.rockstargames.com/newswire?tag=vi",
         "status": "no_data",
-        "checked_at": "2026-12-01T19:54:58Z",
+        "checked_at": "2026-12-02T03:54:26Z",
         "source_date": "2026-11-23",
         "detail": "Az oldal cikktartalom nélküli vázat adott. A hivatalos státuszt nem ellenőriztem közvetlenül."
       },
@@ -627,16 +655,16 @@
       {
         "url": "https://portwatch-vi.xyz/data/tracker.json",
         "status": "ok",
-        "checked_at": "2026-12-01T19:54:58Z",
-        "source_date": "2026-12-01",
-        "detail": "Tracker-JSON 2026-12-01T17:02Z állapotú, a híreiben a mai DMCA-hullám szerepel (19:25Z). Közvetett forrás."
+        "checked_at": "2026-12-02T03:54:26Z",
+        "source_date": "2026-12-02",
+        "detail": "Tracker-JSON 2026-12-02T02:28Z állapotú, a lekérés csonkolt. Közvetett forrás."
       },
       {
         "url": "https://doesleonidaboot.com/api/snapshot",
         "status": "ok",
-        "checked_at": "2026-12-01T19:54:58Z",
-        "source_date": "2026-12-01",
-        "detail": "Pillanatkép 2026-12-01T19:51Z. Ranglista beolvasva: foxhound vezet (83), 17 projekt offline jelölésű. Közvetett forrás."
+        "checked_at": "2026-12-02T03:54:26Z",
+        "source_date": "2026-12-02",
+        "detail": "Pillanatkép 2026-12-02T03:51Z. Ranglista beolvasva, a lekérés csonkolt. Közvetett forrás."
       },
       {
         "url": "https://gta6-port-timeline.vercel.app/data/timeline.json",
@@ -700,6 +728,13 @@
         "checked_at": "2026-12-01T19:54:58Z",
         "source_date": "2026-12-01",
         "detail": "A GitHub DMCA-naplójának nyers szövegét közvetlenül lekértem. A Take-Two felszólítása a trustno1-coder tárolóra és kb. 3,4 ezer forkra vonatkozik."
+      },
+      {
+        "url": "https://www.take2games.com/ir/press-releases/",
+        "status": "ok",
+        "checked_at": "2026-12-02T03:54:26Z",
+        "source_date": "2026-11-20",
+        "detail": "Közvetlenül lekérve. Legfrissebb közlemények 2026-11-20 és 2026-11-19, PC-ről nem szólnak."
       }
     ],
     "official_verification": "inconclusive",
@@ -707,7 +742,8 @@
       "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions",
       "https://www.rockstargames.com/newswire?tag=vi",
       "https://ir.take2games.com/node/32311",
-      "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
+      "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+      "https://www.take2games.com/ir/press-releases/"
     ]
   }
 }
